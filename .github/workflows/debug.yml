@@ -1,0 +1,24 @@
+name: debug
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe GoatCounter API shapes
+        env:
+          GC_TOKEN: ${{ secrets.GC_TOKEN }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, urllib.request
+          B="https://pizzaalesraa-menu.goatcounter.com/api/v0"
+          T=os.environ["GC_TOKEN"]
+          def get(p, q):
+              r=urllib.request.Request(f"{B}/{p}?{q}", headers={"Authorization":"Bearer "+T})
+              return json.load(urllib.request.urlopen(r, timeout=30))
+          h=get("stats/hits","start=2026-11-26T00:00:00Z&end=2026-12-05T00:00:00Z&daily=true")
+          for hit in h["hits"]:
+              print("HIT", hit["path"], "event=", hit["event"], "count=", hit["count"], "stats_len=", len(hit.get("stats") or []))
+              if hit.get("stats"):
+                  print("  last:", json.dumps(hit["stats"][-1]))
+          PYEOF
