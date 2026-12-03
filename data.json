@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04 00:10",
+ "generated_at": "2026-12-04 00:15",
  "start": "2026-11-26",
  "end": "2026-12-04",
- "today": 4,
+ "today": 5,
  "daily": [
   {
    "day": "2026-11-26",
@@ -38,7 +38,7 @@
   },
   {
    "day": "2026-12-04",
-   "count": 4
+   "count": 5
   }
  ],
  "hourly_by_day": {
@@ -251,7 +251,7 @@
    13
   ],
   "2026-12-04": [
-   4,
+   5,
    0,
    0,
    0,
@@ -344,6 +344,17 @@
    "2026-12-03": 2,
    "2026-12-04": 0
   },
+  "click-reviews": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1,
+   "2026-12-04": 1
+  },
   "search-used": {
    "2026-11-26": 0,
    "2026-11-27": 0,
@@ -356,17 +367,6 @@
    "2026-12-04": 0
   },
   "click-hours": {
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 1,
-   "2026-12-04": 0
-  },
-  "click-reviews": {
    "2026-11-26": 0,
    "2026-11-27": 0,
    "2026-11-28": 0,
@@ -405,8 +405,8 @@
  },
  "presets": {
   "all": {
-   "visits": 609,
-   "clicks": 39,
+   "visits": 611,
+   "clicks": 40,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -441,6 +441,11 @@
      "count": 2
     },
     {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 2
+    },
+    {
      "id": "search-used",
      "label": "البحث في المنيو",
      "count": 2
@@ -448,11 +453,6 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
      "count": 1
     },
     {
@@ -464,7 +464,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 587
+     "count": 589
     },
     {
      "label": "جوجل",
@@ -490,7 +490,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 600
+     "count": 602
     },
     {
      "label": "أمريكا",
@@ -508,7 +508,7 @@
     },
     {
      "label": "iOS",
-     "count": 142
+     "count": 144
     },
     {
      "label": "Windows",
@@ -530,13 +530,13 @@
     },
     {
      "label": "Safari",
-     "count": 144
+     "count": 146
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 584
+     "count": 586
     },
     {
      "label": "تابلت",
@@ -550,10 +550,16 @@
   },
   "today": {
    "visits": 0,
-   "clicks": 0,
+   "clicks": 1,
    "searches": 0,
    "phone_pct": 0,
-   "events": [],
+   "events": [
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 1
+    }
+   ],
    "refs": [],
    "countries": [],
    "systems": [],
@@ -561,8 +567,8 @@
    "sizes": []
   },
   "7d": {
-   "visits": 609,
-   "clicks": 39,
+   "visits": 611,
+   "clicks": 40,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -597,6 +603,11 @@
      "count": 2
     },
     {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 2
+    },
+    {
      "id": "search-used",
      "label": "البحث في المنيو",
      "count": 2
@@ -604,11 +615,6 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
      "count": 1
     },
     {
@@ -620,7 +626,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 587
+     "count": 589
     },
     {
      "label": "جوجل",
@@ -646,7 +652,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 600
+     "count": 602
     },
     {
      "label": "أمريكا",
@@ -664,7 +670,7 @@
     },
     {
      "label": "iOS",
-     "count": 142
+     "count": 144
     },
     {
      "label": "Windows",
@@ -686,13 +692,13 @@
     },
     {
      "label": "Safari",
-     "count": 144
+     "count": 146
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 584
+     "count": 586
     },
     {
      "label": "تابلت",
@@ -705,8 +711,8 @@
    ]
   },
   "30d": {
-   "visits": 609,
-   "clicks": 39,
+   "visits": 611,
+   "clicks": 40,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -741,6 +747,11 @@
      "count": 2
     },
     {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 2
+    },
+    {
      "id": "search-used",
      "label": "البحث في المنيو",
      "count": 2
@@ -748,11 +759,6 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
      "count": 1
     },
     {
@@ -764,7 +770,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 587
+     "count": 589
     },
     {
      "label": "جوجل",
@@ -790,7 +796,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 600
+     "count": 602
     },
     {
      "label": "أمريكا",
@@ -808,7 +814,7 @@
     },
     {
      "label": "iOS",
-     "count": 142
+     "count": 144
     },
     {
      "label": "Windows",
@@ -830,13 +836,13 @@
     },
     {
      "label": "Safari",
-     "count": 144
+     "count": 146
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 584
+     "count": 586
     },
     {
      "label": "تابلت",
