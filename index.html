@@ -65,11 +65,13 @@ header p{margin:0;font-size:14px;opacity:.92}
 .hours2 .p i{flex:1;display:block;border-radius:2px 2px 0 0;min-height:2px}
 .hours2 .p i.a{background:var(--red2)}.hours2 .p i.b{background:#7fb7ff}
 @media print{.tools,.cmpbox,#cmpcard{display:none}.btns,.ranges,.custom,.hint{display:none}body{background:var(--bg)}}
+body.light{--bg:#f7f2f1;--card:#fff;--line:#e6d6d5;--txt:#2a1a1c;--mut:#6b5857;--red2:#c4162d}body.light .bar{background:#eadcdb}body.light .days div.sel{background:#fbe3e6}body.light .btns a{color:#2a1a1c}body.light .custom input{color-scheme:light}body.light .hours div.sel{outline-color:#2a1a1c}body.light .cb{color:#1f6fd1}body.light .hours2 .p i.b{background:#1f6fd1}header{position:relative}#themeBtn{position:absolute;top:12px;left:12px;background:#ffffff2e;border:1px solid #ffffff66;color:#fff;border-radius:20px;padding:6px 12px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}@media print{#themeBtn{display:none}}
 </style>
 </head>
 <body>
+<script>try{if(localStorage.getItem("theme")==="light")document.body.classList.add("light")}catch(e){}</script>
 <div class="wrap">
-<header><h1>تقرير زيارات المنيو</h1><p id="sub">بيتزا الإسراء</p></header>
+<header><button id="themeBtn" type="button"></button><h1>تقرير زيارات المنيو</h1><p id="sub">بيتزا الإسراء</p></header>
 <div class="ranges" id="ranges">
 <button data-r="today">اليوم</button>
 <button data-r="7d">آخر ٧ أيام</button>
@@ -247,5 +249,6 @@ const qp=new URLSearchParams(location.search).get('range');
 if(qp&&SUF[qp]!==undefined){CUR=qp;document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b.dataset.r===CUR))}
 load();setInterval(load,300000);
 </script>
+<script>(function(){var b=document.getElementById("themeBtn");function L(){b.textContent=document.body.classList.contains("light")?"\u{1F319} \u0623\u0633\u0648\u062F":"\u2600\uFE0F \u0623\u0628\u064A\u0636"}L();b.onclick=function(){var l=document.body.classList.toggle("light");try{localStorage.setItem("theme",l?"light":"dark")}catch(e){}L()}})();</script>
 </body>
 </html>
