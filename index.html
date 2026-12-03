@@ -14,9 +14,16 @@ body{margin:0;background:var(--bg);color:var(--txt);font-family:Cairo,Tahoma,san
 header{background:linear-gradient(135deg,#a50f25,#e01e37);border-radius:18px;padding:22px 20px;box-shadow:0 8px 30px #e01e3733}
 header h1{margin:0 0 4px;font-size:24px;font-weight:800}
 header p{margin:0;font-size:14px;opacity:.92}
-.btns{display:flex;gap:10px;margin:14px 0}
-.btns a{flex:1;text-align:center;text-decoration:none;color:#fff;background:var(--card);border:1px solid var(--red);border-radius:12px;padding:12px;font-weight:600;font-size:15px}
+.ranges{display:flex;gap:6px;margin:14px 0 4px;flex-wrap:wrap}
+.ranges button{flex:1;min-width:70px;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:9px 4px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.ranges button.on{background:var(--red);border-color:var(--red);color:#fff}
+.custom{display:none;gap:8px;margin:8px 0 4px;align-items:center;flex-wrap:wrap}
+.custom input{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font-family:inherit;font-size:13px;color-scheme:dark}
+.custom button{background:var(--red);border:none;color:#fff;border-radius:10px;padding:9px 18px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.btns{display:flex;gap:10px;margin:12px 0}
+.btns a{flex:1;text-align:center;text-decoration:none;color:#fff;background:var(--card);border:1px solid var(--red);border-radius:12px;padding:12px;font-weight:600;font-size:15px;cursor:pointer}
 .btns a:active{background:var(--red)}
+.hint{color:var(--mut);font-size:12px;margin:-4px 0 8px;text-align:center;display:none}
 .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
 .kpi b{display:block;font-size:34px;font-weight:800;color:var(--red2);line-height:1.1}
@@ -33,20 +40,35 @@ header p{margin:0;font-size:14px;opacity:.92}
 .hours div{flex:1;background:linear-gradient(0deg,var(--red),var(--red2));border-radius:3px 3px 0 0;min-height:2px}
 .hl{display:flex;justify-content:space-between;direction:ltr;color:var(--mut);font-size:11px;margin-top:4px}
 .days{display:flex;align-items:flex-end;gap:6px;height:130px;direction:ltr}
-.days div{flex:1;text-align:center;font-size:11px;color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.days div{flex:1;text-align:center;font-size:11px;color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;height:100%;min-width:0}
 .days div i{display:block;background:linear-gradient(0deg,var(--red),var(--red2));border-radius:4px 4px 0 0;margin-bottom:3px}
 .note{color:var(--mut);font-size:12px;text-align:center;margin-top:18px}
-@media print{.btns{display:none}body{background:var(--bg)}}
+.muted{color:var(--mut);font-size:13px;text-align:center;padding:6px 0}
+@media print{.btns,.ranges,.custom,.hint{display:none}body{background:var(--bg)}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header><h1>تقرير زيارات المنيو</h1><p id="sub">بيتزا الإسراء</p></header>
-<div class="btns"><a href="menu-stats-report.pdf" download>⬇ تحميل PDF</a><a href="menu-stats-report.xlsx" download>⬇ تحميل Excel</a></div>
+<div class="ranges" id="ranges">
+<button data-r="today">اليوم</button>
+<button data-r="7d">آخر ٧ أيام</button>
+<button data-r="30d">آخر ٣٠ يوم</button>
+<button data-r="all" class="on">كل الفترة</button>
+<button data-r="custom">مخصص</button>
+</div>
+<div class="custom" id="custombox">
+<label style="font-size:13px;color:var(--mut)">من</label><input type="date" id="from">
+<label style="font-size:13px;color:var(--mut)">إلى</label><input type="date" id="to">
+<button id="apply">عرض</button>
+</div>
+<div class="btns"><a id="dlpdf" href="menu-stats-report.pdf" download>⬇ تحميل PDF</a><a id="dlxls" href="menu-stats-report.xlsx" download>⬇ تحميل Excel</a></div>
+<div class="hint" id="dlhint">للفترة المخصصة: الـ PDF هيتعمل من نافذة الطباعة (اختار "حفظ كـ PDF")، والإكسيل نسخة مبسطة</div>
 <div class="kpis" id="kpis"></div>
-<div class="card"><h2>الزيارات كل يوم</h2><div class="days" id="days"></div></div>
-<div class="card" id="hcard"><h2>زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
+<div class="card"><h2 id="daystitle">الزيارات كل يوم</h2><div class="days" id="days"></div></div>
+<div class="card" id="hcard"><h2 id="hourstitle">زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
 <div class="card"><h2>ضغطات الأزرار</h2><div id="events"></div></div>
+<div id="presetonly">
 <div class="card"><h2>مصادر الزيارات</h2><div id="refs"></div></div>
 <div class="cols">
 <div class="card"><h2>الدول</h2><div id="countries"></div></div>
@@ -54,21 +76,116 @@ header p{margin:0;font-size:14px;opacity:.92}
 <div class="card"><h2>نظام التشغيل</h2><div id="systems"></div></div>
 <div class="card"><h2>المتصفح</h2><div id="browsers"></div></div>
 </div>
+</div>
+<div class="card" id="customnote" style="display:none"><div class="muted">المصادر والدول والأجهزة متاحة للفترات الجاهزة بس (اليوم / ٧ أيام / ٣٠ يوم / كل الفترة)</div></div>
 <div class="note" id="foot"></div>
 </div>
 <script>
 const $=id=>document.getElementById(id);
+const SUF={all:'',today:'-today','7d':'-7d','30d':'-30d'};
+let D=null,CUR='all',CUSTOM=null;
 function bars(el,list){const m=Math.max(1,...list.map(x=>x.count));$(el).innerHTML=list.map(x=>`<div class="row"><span>${x.label}</span><div class="bar"><i style="width:${Math.max(3,100*x.count/m)}%"></i></div><em>${x.count}</em></div>`).join('')}
+function rangeDays(){
+ if(CUR==='custom'&&CUSTOM)return D.daily.map(x=>x.day).filter(d=>d>=CUSTOM.from&&d<=CUSTOM.to);
+ if(CUR==='today')return D.daily.map(x=>x.day).slice(-1);
+ if(CUR==='7d')return D.daily.map(x=>x.day).slice(-7);
+ if(CUR==='30d')return D.daily.map(x=>x.day).slice(-30);
+ return D.daily.map(x=>x.day);
+}
+function rangeEvents(days){
+ if(CUR!=='custom')return D.presets[CUR].events;
+ const m={};
+ for(const id in D.events_daily){let c=0;for(const d of days)c+=(D.events_daily[id][d]||0);if(c)m[id]=c}
+ return Object.keys(m).map(id=>({id,label:D.labels[id]||id,count:m[id]})).sort((a,b)=>b.count-a.count);
+}
+function update(){
+ const days=rangeDays();
+ const first=days.length?days[0]:(CUSTOM?CUSTOM.from:D.start), last=days.length?days[days.length-1]:(CUSTOM?CUSTOM.to:D.end);
+ $('sub').textContent=`بيتزا الإسراء • من ${first} إلى ${last}`;
+ const dailyMap={};D.daily.forEach(x=>dailyMap[x.day]=x.count);
+ const ev=rangeEvents(days);
+ const clicks=ev.filter(e=>e.id.startsWith('click-')).reduce((s,e)=>s+e.count,0);
+ let kpis;
+ if(CUR==='custom'){
+  const visits=days.reduce((s,d)=>s+(dailyMap[d]||0),0);
+  kpis=[[visits,'زيارات الفترة'],[D.today,'زيارات النهارده'],[clicks,'ضغطات الأزرار'],[days.length,'عدد الأيام']];
+ }else{
+  const p=D.presets[CUR];
+  kpis=[[p.visits,'إجمالي الزيارات'],[D.today,'زيارات النهارده'],[p.clicks,'ضغطات الأزرار'],[p.phone_pct+'%','من الموبايل']];
+ }
+ $('kpis').innerHTML=kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+ const rows=days.map(d=>({day:d,count:dailyMap[d]||0}));
+ const m=Math.max(1,...rows.map(x=>x.count));
+ $('days').innerHTML=rows.map(x=>`<div>${x.count}<i style="height:${Math.max(2,100*x.count/m*0.8)}%"></i>${x.day.slice(5)}</div>`).join('');
+ const h=new Array(24).fill(0);
+ days.forEach(d=>{const a=D.hourly_by_day[d];if(a)for(let i=0;i<24;i++)h[i]+=a[i]||0});
+ const hm=Math.max(1,...h);
+ $('hours').innerHTML=h.map((v,i)=>`<div title="${i}:00 = ${v}" style="height:${Math.max(2,100*v/hm)}%"></div>`).join('');
+ $('hourstitle').textContent=(CUR==='today')?'زيارات النهارده حسب الساعة':'الزيارات حسب الساعة في الفترة';
+ bars('events',ev);
+ if(CUR==='custom'){
+  $('presetonly').style.display='none';$('customnote').style.display='block';
+ }else{
+  $('presetonly').style.display='block';$('customnote').style.display='none';
+  const p=D.presets[CUR];
+  bars('refs',p.refs);bars('countries',p.countries);bars('sizes',p.sizes);bars('systems',p.systems);bars('browsers',p.browsers);
+ }
+ const pdf=$('dlpdf'),xls=$('dlxls');
+ if(CUR==='custom'){
+  pdf.removeAttribute('href');xls.removeAttribute('href');
+  pdf.onclick=e=>{e.preventDefault();window.print()};
+  xls.onclick=e=>{e.preventDefault();exportXlsx(days,ev)};
+  $('dlhint').style.display='block';
+ }else{
+  pdf.href='menu-stats-report'+SUF[CUR]+'.pdf';xls.href='menu-stats-report'+SUF[CUR]+'.xlsx';
+  pdf.onclick=null;xls.onclick=null;
+  $('dlhint').style.display='none';
+ }
+ document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b.dataset.r===CUR));
+ $('foot').textContent=`آخر تحديث: ${D.generated_at} (بتوقيت القاهرة) • بيتحدث تلقائي كل ~15 دقيقة • زياراتك انت مش محسوبة • Eng. Nasser`;
+}
+function loadXLSX(){return new Promise((res,rej)=>{if(window.XLSX)return res();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+async function exportXlsx(days,ev){
+ try{await loadXLSX()}catch(e){alert('مش قادر يحمّل مكتبة الإكسيل، جرّب تاني');return}
+ const dailyMap={};D.daily.forEach(x=>dailyMap[x.day]=x.count);
+ const visits=days.reduce((s,d)=>s+(dailyMap[d]||0),0);
+ const clicks=ev.filter(e=>e.id.startsWith('click-')).reduce((s,e)=>s+e.count,0);
+ const searches=ev.filter(e=>e.id.startsWith('search-')).reduce((s,e)=>s+e.count,0);
+ const wb=XLSX.utils.book_new();wb.Workbook={Views:[{RTL:true}]};
+ const ws1=XLSX.utils.aoa_to_sheet([['المؤشر','القيمة'],['الفترة',`${CUSTOM.from} إلى ${CUSTOM.to}`],['آخر تحديث',D.generated_at],['إجمالي الزيارات',visits],['زيارات اليوم',D.today],['ضغطات الأزرار',clicks],['عمليات البحث',searches],['عدد الأيام',days.length]]);
+ ws1['!cols']=[{wch:28},{wch:26}];
+ XLSX.utils.book_append_sheet(wb,ws1,'ملخص');
+ const tot=visits||1;
+ const ws2=XLSX.utils.aoa_to_sheet([['اليوم','الزيارات','النسبة'],...days.map(d=>[d,dailyMap[d]||0,((dailyMap[d]||0)/tot)])]);
+ ws2['!cols']=[{wch:16},{wch:12},{wch:10}];
+ XLSX.utils.book_append_sheet(wb,ws2,'الزيارات اليومية');
+ const et=ev.reduce((s,e)=>s+e.count,0)||1;
+ const ws3=XLSX.utils.aoa_to_sheet([['البند','العدد','النسبة'],...ev.map(e=>[e.label,e.count,e.count/et])]);
+ ws3['!cols']=[{wch:26},{wch:10},{wch:10}];
+ XLSX.utils.book_append_sheet(wb,ws3,'الأزرار');
+ XLSX.writeFile(wb,'menu-stats-report-custom.xlsx');
+}
+document.querySelectorAll('#ranges button').forEach(b=>b.onclick=()=>{
+ CUR=b.dataset.r;
+ $('custombox').style.display=(CUR==='custom')?'flex':'none';
+ if(CUR!=='custom')update();
+ else if(CUSTOM)update();
+});
+$('apply').onclick=()=>{
+ let f=$('from').value,t=$('to').value;
+ if(!f||!t)return;
+ if(f>t){const x=f;f=t;t=x}
+ CUSTOM={from:f,to:t};update();
+};
 async function load(){
  const d=await (await fetch('data.json?'+Date.now())).json();
- $('sub').textContent=`بيتزا الإسراء • من ${d.start} إلى ${d.end}`;
- $('kpis').innerHTML=[[d.visits,'إجمالي الزيارات'],[d.today,'زيارات النهارده'],[d.clicks,'ضغطات الأزرار'],[d.phone_pct+'%','من الموبايل']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
- const m=Math.max(1,...d.daily.map(x=>x.count));
- $('days').innerHTML=d.daily.map(x=>`<div>${x.count}<i style="height:${Math.max(2,100*x.count/m*0.8)}%"></i>${x.day.slice(5)}</div>`).join('');
- if(d.hourly_today.length){const hm=Math.max(1,...d.hourly_today);$('hours').innerHTML=d.hourly_today.map((v,i)=>`<div title="${i}:00 = ${v}" style="height:${Math.max(2,100*v/hm)}%"></div>`).join('')}else $('hcard').style.display='none';
- bars('events',d.events);bars('refs',d.refs);bars('countries',d.countries);bars('sizes',d.sizes);bars('systems',d.systems);bars('browsers',d.browsers);
- $('foot').textContent=`آخر تحديث: ${d.generated_at} (بتوقيت القاهرة) • بيتحدث تلقائي كل ~15 دقيقة • زياراتك انت مش محسوبة • Eng. Nasser`;
+ D=d;
+ $('from').min=d.start;$('from').max=d.end;$('to').min=d.start;$('to').max=d.end;
+ if(!$('from').value){$('from').value=d.start;$('to').value=d.end}
+ update();
 }
+const qp=new URLSearchParams(location.search).get('range');
+if(qp&&SUF[qp]!==undefined){CUR=qp;document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b.dataset.r===CUR))}
 load();setInterval(load,300000);
 </script>
 </body>
