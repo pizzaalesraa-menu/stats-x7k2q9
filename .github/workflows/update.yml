@@ -1,10 +1,14 @@
 name: update-stats
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '4,19,34,49 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
+concurrency:
+  group: stats-update
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -14,18 +18,41 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install openpyxl
-      - name: Fetch stats and build xlsx
+      - name: Fetch stats and build xlsx files
         env:
           GC_TOKEN: ${{ secrets.GC_TOKEN }}
         run: python fetch.py
-      - name: Build PDF
+      - name: Build PDFs
         run: |
           python -m http.server 8123 >/dev/null 2>&1 &
           sleep 2
-          google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=menu-stats-report.pdf http://localhost:8123/index.html
+          for R in all today 7d 30d; do
+            S=""
+            if [ "$R" != "all" ]; then S="-$R"; fi
+            google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf="menu-stats-report$S.pdf" "http://localhost:8123/index.html?range=$R"
+          done
       - name: Commit
         run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
-          git add data.json menu-stats-report.xlsx menu-stats-report.pdf
-          git diff --cached --quiet || (git commit -m "update stats" && git push)
+          git add data.json menu-stats-report*.pdf menu-stats-report*.xlsx
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "update stats"
+          for i in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+  chain:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the next run in 15 minutes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 900
+          gh workflow run update.yml
