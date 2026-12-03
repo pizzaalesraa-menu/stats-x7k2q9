@@ -1,0 +1,31 @@
+name: update-stats
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl
+      - name: Fetch stats and build xlsx
+        env:
+          GC_TOKEN: ${{ secrets.GC_TOKEN }}
+        run: python fetch.py
+      - name: Build PDF
+        run: |
+          python -m http.server 8123 >/dev/null 2>&1 &
+          sleep 2
+          google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=menu-stats-report.pdf http://localhost:8123/index.html
+      - name: Commit
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git add data.json menu-stats-report.xlsx menu-stats-report.pdf
+          git diff --cached --quiet || (git commit -m "update stats" && git push)
