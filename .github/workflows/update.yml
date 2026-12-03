@@ -22,7 +22,14 @@ jobs:
         env:
           GC_TOKEN: ${{ secrets.GC_TOKEN }}
         run: python fetch.py
+      - name: Decide if PDF and Excel reports are due (every ~15 min)
+        id: rep
+        run: |
+          last=$(cat reports_at.txt 2>/dev/null || echo 0)
+          now=$(date +%s)
+          if [ $((now - last)) -ge 780 ]; then echo "due=true" >> "$GITHUB_OUTPUT"; echo "$now" > reports_at.txt; else echo "due=false" >> "$GITHUB_OUTPUT"; fi
       - name: Build PDFs
+        if: steps.rep.outputs.due == 'true'
         run: |
           python -m http.server 8123 >/dev/null 2>&1 &
           sleep 2
@@ -35,7 +42,12 @@ jobs:
         run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
-          git add data.json menu-stats-report*.pdf menu-stats-report*.xlsx
+          if [ "${{ steps.rep.outputs.due }}" = "true" ]; then
+            git add data.json reports_at.txt menu-stats-report*.pdf menu-stats-report*.xlsx
+          else
+            git checkout -- 'menu-stats-report*' 2>/dev/null || true
+            git add data.json
+          fi
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "update stats"
           for i in 1 2 3; do
@@ -49,10 +61,10 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger the next run in 15 minutes
+      - name: Trigger the next run in 4 minutes
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
-          sleep 900
+          sleep 240
           gh workflow run update.yml
