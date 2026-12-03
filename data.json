@@ -1,38 +1,8 @@
 {
- "generated_at": "2026-12-03 21:55",
+ "generated_at": "2026-12-03 22:22",
  "start": "2026-11-26",
  "end": "2026-12-03",
- "visits": 578,
- "clicks": 38,
- "searches": 2,
- "phone_pct": 96,
- "today": 227,
- "hourly_today": [
-  16,
-  9,
-  4,
-  2,
-  1,
-  0,
-  0,
-  0,
-  0,
-  4,
-  4,
-  10,
-  7,
-  6,
-  10,
-  16,
-  25,
-  28,
-  23,
-  22,
-  14,
-  26,
-  0,
-  0
- ],
+ "today": 235,
  "daily": [
   {
    "day": "2026-11-26",
@@ -64,145 +34,899 @@
   },
   {
    "day": "2026-12-03",
-   "count": 227
+   "count": 235
   }
  ],
- "events": [
-  {
-   "id": "click-whatsapp",
-   "label": "واتساب",
-   "count": 12
+ "hourly_by_day": {
+  "2026-11-26": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "2026-11-27": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "2026-11-28": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "2026-11-29": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "2026-11-30": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   2,
+   1,
+   0,
+   1,
+   2
+  ],
+  "2026-12-01": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   4,
+   11,
+   14,
+   17,
+   7
+  ],
+  "2026-12-02": [
+   14,
+   13,
+   9,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   3,
+   4,
+   14,
+   5,
+   19,
+   25,
+   14,
+   18,
+   17,
+   7,
+   18,
+   20,
+   19,
+   19
+  ],
+  "2026-12-03": [
+   16,
+   9,
+   4,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   4,
+   4,
+   10,
+   7,
+   6,
+   10,
+   16,
+   25,
+   28,
+   23,
+   22,
+   14,
+   27,
+   7,
+   0
+  ]
+ },
+ "events_daily": {
+  "click-whatsapp": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 12
   },
-  {
-   "id": "click-hotline",
-   "label": "الخط الساخن",
-   "count": 7
+  "click-hotline": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 7
   },
-  {
-   "id": "click-location",
-   "label": "لوكيشن الفرع",
-   "count": 6
+  "click-location": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 6
   },
-  {
-   "id": "click-branch-map",
-   "label": "خريطة الفروع",
-   "count": 4
+  "click-website": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 5
   },
-  {
-   "id": "click-website",
-   "label": "الموقع",
-   "count": 4
+  "click-branch-map": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 4
   },
-  {
-   "id": "click-credit-call",
-   "label": "اتصال (كارت المنيو)",
-   "count": 2
+  "click-credit-call": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 2
   },
-  {
-   "id": "search-used",
-   "label": "البحث في المنيو",
-   "count": 2
+  "search-used": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 2
   },
-  {
-   "id": "click-hours",
-   "label": "مواعيد العمل",
-   "count": 1
+  "click-hours": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1
   },
-  {
-   "id": "click-reviews",
-   "label": "التقييمات",
-   "count": 1
+  "click-reviews": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1
   },
-  {
-   "id": "click-facebook",
-   "label": "فيسبوك",
-   "count": 1
+  "click-facebook": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1
   }
- ],
- "refs": [
-  {
-   "label": "مباشر / غير معروف",
-   "count": 556
+ },
+ "labels": {
+  "click-whatsapp": "واتساب",
+  "click-hotline": "الخط الساخن",
+  "click-location": "لوكيشن الفرع",
+  "click-website": "الموقع",
+  "click-branch-map": "خريطة الفروع",
+  "click-credit-call": "اتصال (كارت المنيو)",
+  "search-used": "البحث في المنيو",
+  "click-hours": "مواعيد العمل",
+  "click-reviews": "التقييمات",
+  "click-facebook": "فيسبوك",
+  "click-instagram": "انستجرام",
+  "click-tiktok": "تيك توك"
+ },
+ "presets": {
+  "all": {
+   "visits": 587,
+   "clicks": 39,
+   "searches": 2,
+   "phone_pct": 96,
+   "events": [
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 12
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 7
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 5
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 4
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 2
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 1
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 565
+    },
+    {
+     "label": "جوجل",
+     "count": 12
+    },
+    {
+     "label": "Bing",
+     "count": 4
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 3
+    },
+    {
+     "label": "فيسبوك",
+     "count": 2
+    },
+    {
+     "label": "Petal",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 578
+    },
+    {
+     "label": "أمريكا",
+     "count": 8
+    },
+    {
+     "label": "إيطاليا",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 427
+    },
+    {
+     "label": "iOS",
+     "count": 137
+    },
+    {
+     "label": "Windows",
+     "count": 19
+    },
+    {
+     "label": "Linux",
+     "count": 2
+    },
+    {
+     "label": "macOS",
+     "count": 2
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 448
+    },
+    {
+     "label": "Safari",
+     "count": 139
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 562
+    },
+    {
+     "label": "تابلت",
+     "count": 5
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 20
+    }
+   ]
   },
-  {
-   "label": "جوجل",
-   "count": 12
+  "today": {
+   "visits": 251,
+   "clicks": 39,
+   "searches": 2,
+   "phone_pct": 98,
+   "events": [
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 12
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 7
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 5
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 4
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 2
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 1
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 244
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 3
+    },
+    {
+     "label": "فيسبوك",
+     "count": 2
+    },
+    {
+     "label": "جوجل",
+     "count": 1
+    },
+    {
+     "label": "Bing",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 249
+    },
+    {
+     "label": "أمريكا",
+     "count": 2
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 189
+    },
+    {
+     "label": "iOS",
+     "count": 57
+    },
+    {
+     "label": "Windows",
+     "count": 4
+    },
+    {
+     "label": "Linux",
+     "count": 1
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 194
+    },
+    {
+     "label": "Safari",
+     "count": 57
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 246
+    },
+    {
+     "label": "تابلت",
+     "count": 1
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 4
+    }
+   ]
   },
-  {
-   "label": "Bing",
-   "count": 4
+  "7d": {
+   "visits": 587,
+   "clicks": 39,
+   "searches": 2,
+   "phone_pct": 96,
+   "events": [
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 12
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 7
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 5
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 4
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 2
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 1
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 565
+    },
+    {
+     "label": "جوجل",
+     "count": 12
+    },
+    {
+     "label": "Bing",
+     "count": 4
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 3
+    },
+    {
+     "label": "فيسبوك",
+     "count": 2
+    },
+    {
+     "label": "Petal",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 578
+    },
+    {
+     "label": "أمريكا",
+     "count": 8
+    },
+    {
+     "label": "إيطاليا",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 427
+    },
+    {
+     "label": "iOS",
+     "count": 137
+    },
+    {
+     "label": "Windows",
+     "count": 19
+    },
+    {
+     "label": "Linux",
+     "count": 2
+    },
+    {
+     "label": "macOS",
+     "count": 2
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 448
+    },
+    {
+     "label": "Safari",
+     "count": 139
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 562
+    },
+    {
+     "label": "تابلت",
+     "count": 5
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 20
+    }
+   ]
   },
-  {
-   "label": "بحث هواوي",
-   "count": 3
-  },
-  {
-   "label": "فيسبوك",
-   "count": 2
-  },
-  {
-   "label": "Petal",
-   "count": 1
+  "30d": {
+   "visits": 587,
+   "clicks": 39,
+   "searches": 2,
+   "phone_pct": 96,
+   "events": [
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 12
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 7
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 5
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 4
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 2
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 1
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 565
+    },
+    {
+     "label": "جوجل",
+     "count": 12
+    },
+    {
+     "label": "Bing",
+     "count": 4
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 3
+    },
+    {
+     "label": "فيسبوك",
+     "count": 2
+    },
+    {
+     "label": "Petal",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 578
+    },
+    {
+     "label": "أمريكا",
+     "count": 8
+    },
+    {
+     "label": "إيطاليا",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 427
+    },
+    {
+     "label": "iOS",
+     "count": 137
+    },
+    {
+     "label": "Windows",
+     "count": 19
+    },
+    {
+     "label": "macOS",
+     "count": 2
+    },
+    {
+     "label": "Linux",
+     "count": 2
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 448
+    },
+    {
+     "label": "Safari",
+     "count": 139
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 562
+    },
+    {
+     "label": "تابلت",
+     "count": 5
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 20
+    }
+   ]
   }
- ],
- "countries": [
-  {
-   "label": "مصر",
-   "count": 569
-  },
-  {
-   "label": "أمريكا",
-   "count": 8
-  },
-  {
-   "label": "إيطاليا",
-   "count": 1
-  }
- ],
- "systems": [
-  {
-   "label": "Android",
-   "count": 421
-  },
-  {
-   "label": "iOS",
-   "count": 135
-  },
-  {
-   "label": "Windows",
-   "count": 18
-  },
-  {
-   "label": "Linux",
-   "count": 2
-  },
-  {
-   "label": "macOS",
-   "count": 2
-  }
- ],
- "browsers": [
-  {
-   "label": "Chrome",
-   "count": 441
-  },
-  {
-   "label": "Safari",
-   "count": 137
-  }
- ],
- "sizes": [
-  {
-   "label": "موبايل",
-   "count": 554
-  },
-  {
-   "label": "تابلت",
-   "count": 5
-  },
-  {
-   "label": "كمبيوتر",
-   "count": 19
-  }
- ]
+ }
 }
