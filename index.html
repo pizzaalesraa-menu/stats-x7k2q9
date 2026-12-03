@@ -44,7 +44,27 @@ header p{margin:0;font-size:14px;opacity:.92}
 .days div i{display:block;background:linear-gradient(0deg,var(--red),var(--red2));border-radius:4px 4px 0 0;margin-bottom:3px}
 .note{color:var(--mut);font-size:12px;text-align:center;margin-top:18px}
 .muted{color:var(--mut);font-size:13px;text-align:center;padding:6px 0}
-@media print{.btns,.ranges,.custom,.hint{display:none}body{background:var(--bg)}}
+.tools{display:flex;gap:6px;margin:6px 0}
+.tools button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:9px 4px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.tools button.on{border-color:var(--red);color:var(--red2)}
+.days div{cursor:pointer;border-radius:6px}
+.days div.sel{background:#3a1a20;outline:1px solid var(--red)}
+.days div b{font-weight:600;font-size:10px;color:var(--mut)}
+.hours div{cursor:pointer}
+.hours div.sel{filter:brightness(1.4);outline:1px solid #fff}
+.hinfo{min-height:20px;text-align:center;font-size:13px;color:var(--red2);margin-top:6px;font-weight:600}
+.cmpbox{display:none;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.cmpbox select{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font-family:inherit;font-size:13px;color-scheme:dark}
+.ca{color:var(--red2)}.cb{color:#7fb7ff}
+.cmpt{width:100%;border-collapse:collapse;font-size:14px}
+.cmpt td,.cmpt th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:center}
+.cmpt th{color:var(--mut);font-weight:600;font-size:12px}
+.cmpt td:first-child{text-align:right}
+.hours2{display:flex;align-items:flex-end;gap:2px;height:110px;direction:ltr}
+.hours2 .p{flex:1;display:flex;align-items:flex-end;gap:1px;height:100%}
+.hours2 .p i{flex:1;display:block;border-radius:2px 2px 0 0;min-height:2px}
+.hours2 .p i.a{background:var(--red2)}.hours2 .p i.b{background:#7fb7ff}
+@media print{.tools,.cmpbox,#cmpcard{display:none}.btns,.ranges,.custom,.hint{display:none}body{background:var(--bg)}}
 </style>
 </head>
 <body>
@@ -62,11 +82,14 @@ header p{margin:0;font-size:14px;opacity:.92}
 <label style="font-size:13px;color:var(--mut)">إلى</label><input type="date" id="to">
 <button id="apply">عرض</button>
 </div>
+<div class="tools"><button id="cmpbtn">⚖ قارن يومين</button><button id="resetbtn">↺ كل الفترة</button></div>
+<div class="cmpbox" id="cmpbox"><span class="ca">●</span><select id="ca"></select><span class="cb">●</span><select id="cb"></select></div>
+<div class="card" id="cmpcard" style="display:none"><h2>مقارنة بين يومين</h2><div id="cmp"></div></div>
 <div class="btns"><a id="dlpdf" href="menu-stats-report.pdf" download>⬇ تحميل PDF</a><a id="dlxls" href="menu-stats-report.xlsx" download>⬇ تحميل Excel</a></div>
 <div class="hint" id="dlhint">للفترة المخصصة: الـ PDF هيتعمل من نافذة الطباعة (اختار "حفظ كـ PDF")، والإكسيل نسخة مبسطة</div>
 <div class="kpis" id="kpis"></div>
-<div class="card"><h2 id="daystitle">الزيارات كل يوم</h2><div class="days" id="days"></div></div>
-<div class="card" id="hcard"><h2 id="hourstitle">زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
+<div class="card"><h2 id="daystitle">الزيارات كل يوم <small style="color:var(--mut);font-weight:400;font-size:12px">(اضغط على يوم تشوف تفاصيله)</small></h2><div class="days" id="days"></div></div>
+<div class="card" id="hcard"><h2 id="hourstitle">زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hinfo" id="hinfo">اضغط على أي ساعة تشوف زياراتها</div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
 <div class="card"><h2>ضغطات الأزرار</h2><div id="events"></div></div>
 <div id="presetonly">
 <div class="card"><h2>مصادر الزيارات</h2><div id="refs"></div></div>
@@ -84,7 +107,7 @@ header p{margin:0;font-size:14px;opacity:.92}
 const $=id=>document.getElementById(id);
 const SUF={all:'',today:'-today','7d':'-7d','30d':'-30d'};
 let D=null,CUR='all',CUSTOM=null;
-function bars(el,list){const m=Math.max(1,...list.map(x=>x.count));$(el).innerHTML=list.map(x=>`<div class="row"><span>${x.label}</span><div class="bar"><i style="width:${Math.max(3,100*x.count/m)}%"></i></div><em>${x.count}</em></div>`).join('')}
+function bars(el,list){if(!list.length){$(el).innerHTML='<div class="muted">مفيش بيانات في الفترة دي</div>';return}const m=Math.max(1,...list.map(x=>x.count));$(el).innerHTML=list.map(x=>`<div class="row"><span>${x.label}</span><div class="bar"><i style="width:${Math.max(3,100*x.count/m)}%"></i></div><em>${x.count}</em></div>`).join('')}
 function rangeDays(){
  if(CUR==='custom'&&CUSTOM)return D.daily.map(x=>x.day).filter(d=>d>=CUSTOM.from&&d<=CUSTOM.to);
  if(CUR==='today')return D.daily.map(x=>x.day).slice(-1);
@@ -105,23 +128,29 @@ function update(){
  const dailyMap={};D.daily.forEach(x=>dailyMap[x.day]=x.count);
  const ev=rangeEvents(days);
  const clicks=ev.filter(e=>e.id.startsWith('click-')).reduce((s,e)=>s+e.count,0);
- let kpis;
- if(CUR==='custom'){
-  const visits=days.reduce((s,d)=>s+(dailyMap[d]||0),0);
-  kpis=[[visits,'زيارات الفترة'],[D.today,'زيارات النهارده'],[clicks,'ضغطات الأزرار'],[days.length,'عدد الأيام']];
- }else{
-  const p=D.presets[CUR];
-  kpis=[[p.visits,'إجمالي الزيارات'],[D.today,'زيارات النهارده'],[p.clicks,'ضغطات الأزرار'],[p.phone_pct+'%','من الموبايل']];
- }
+ const dailyV=days.map(d=>dailyMap[d]||0);
+ const visitsR=dailyV.reduce((a,b)=>a+b,0);
+ const hh=new Array(24).fill(0);
+ days.forEach(d=>{const a=D.hourly_by_day[d];if(a)for(let i=0;i<24;i++)hh[i]+=a[i]||0});
+ const pk=hh.indexOf(Math.max(...hh));
+ const bi=dailyV.indexOf(Math.max(...dailyV));
+ const kp=(CUR==='custom'||CUR==='today')?'زيارات الفترة':'إجمالي الزيارات';
+ const totalV=(CUR==='custom')?visitsR:D.presets[CUR].visits;
+ const kpis=[[totalV,CUR==='today'?'زيارات النهارده':kp],[clicks,'ضغطات الأزرار'],[totalV?Math.round(100*clicks/totalV)+'%':'0%','نسبة الضغط على الأزرار'],[visitsR?pk+':00':'-','ساعة الذروة'],[days.length?Math.round(visitsR/days.length):0,'متوسط الزيارات يوميًا'],[days.length&&visitsR?days[bi].slice(5)+' ('+dailyV[bi]+')':'-','أحسن يوم']];
  $('kpis').innerHTML=kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
  const rows=days.map(d=>({day:d,count:dailyMap[d]||0}));
  const m=Math.max(1,...rows.map(x=>x.count));
- $('days').innerHTML=rows.map(x=>`<div>${x.count}<i style="height:${Math.max(2,100*x.count/m*0.8)}%"></i>${x.day.slice(5)}</div>`).join('');
+ const wd=d=>new Date(d+'T00:00:00').toLocaleDateString('ar-EG',{weekday:'short'});
+ const single=(CUR==='custom'&&CUSTOM&&CUSTOM.from===CUSTOM.to)?CUSTOM.from:null;
+ $('days').innerHTML=D.daily.filter(x=>CUR==='custom'||true).map(x=>`<div data-d="${x.day}" class="${single===x.day?'sel':''}" style="${days.includes(x.day)?'':'opacity:.35'}">${x.count}<i style="height:${Math.max(2,100*x.count/Math.max(1,...D.daily.map(y=>y.count))*0.8)}%"></i>${x.day.slice(5)}<b>${wd(x.day)}</b></div>`).join('');
+ document.querySelectorAll('#days div').forEach(el=>el.onclick=()=>{const d=el.dataset.d;CUR='custom';CUSTOM={from:d,to:d};$('from').value=d;$('to').value=d;$('custombox').style.display='flex';update();});
  const h=new Array(24).fill(0);
  days.forEach(d=>{const a=D.hourly_by_day[d];if(a)for(let i=0;i<24;i++)h[i]+=a[i]||0});
  const hm=Math.max(1,...h);
- $('hours').innerHTML=h.map((v,i)=>`<div title="${i}:00 = ${v}" style="height:${Math.max(2,100*v/hm)}%"></div>`).join('');
- $('hourstitle').textContent=(CUR==='today')?'زيارات النهارده حسب الساعة':'الزيارات حسب الساعة في الفترة';
+ $('hours').innerHTML=h.map((v,i)=>`<div data-h="${i}" title="${i}:00 = ${v}" style="height:${Math.max(2,100*v/hm)}%"></div>`).join('');
+ $('hinfo').textContent='اضغط على أي ساعة تشوف زياراتها';
+ document.querySelectorAll('#hours div').forEach(el=>el.onclick=()=>{document.querySelectorAll('#hours div').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');const i=+el.dataset.h;$('hinfo').textContent=`الساعة ${i}:00 - ${i+1}:00 → ${h[i]} زيارة`});
+ $('hourstitle').textContent=(CUR==='today')?'زيارات النهارده حسب الساعة':(single?'زيارات يوم '+single+' حسب الساعة':'الزيارات حسب الساعة في الفترة');
  bars('events',ev);
  if(CUR==='custom'){
   $('presetonly').style.display='none';$('customnote').style.display='block';
@@ -177,12 +206,42 @@ $('apply').onclick=()=>{
  if(f>t){const x=f;f=t;t=x}
  CUSTOM={from:f,to:t};update();
 };
+function peakOf(d){const a=D.hourly_by_day[d]||[];const m=Math.max(0,...a);return m?a.indexOf(m)+':00':'-'}
+function evOf(d,id){return (D.events_daily[id]&&D.events_daily[id][d])||0}
+function renderCmp(){
+ const a=$('ca').value,b=$('cb').value;
+ const dm={};D.daily.forEach(x=>dm[x.day]=x.count);
+ const ids=Object.keys(D.events_daily).filter(id=>evOf(a,id)||evOf(b,id)).sort((x,y)=>(evOf(b,y)+evOf(a,y))-(evOf(b,x)+evOf(a,x)));
+ const ca=ids.filter(i=>i.startsWith('click-')).reduce((s,i)=>s+evOf(a,i),0),cb=ids.filter(i=>i.startsWith('click-')).reduce((s,i)=>s+evOf(b,i),0);
+ const diff=(x,y)=>{if(!y)return x?'+':'';const p=Math.round(100*(x-y)/y);return (p>0?'▲ ':p<0?'▼ ':'')+Math.abs(p)+'%'};
+ const ha=D.hourly_by_day[a]||new Array(24).fill(0),hb=D.hourly_by_day[b]||new Array(24).fill(0);
+ const mx=Math.max(1,...ha,...hb);
+ let h='<table class="cmpt"><tr><th></th><th class="ca">'+a.slice(5)+'</th><th class="cb">'+b.slice(5)+'</th><th>الفرق</th></tr>';
+ h+=`<tr><td>الزيارات</td><td>${dm[a]||0}</td><td>${dm[b]||0}</td><td>${diff(dm[a]||0,dm[b]||0)}</td></tr>`;
+ h+=`<tr><td>ضغطات الأزرار</td><td>${ca}</td><td>${cb}</td><td>${diff(ca,cb)}</td></tr>`;
+ h+=`<tr><td>ساعة الذروة</td><td>${peakOf(a)}</td><td>${peakOf(b)}</td><td></td></tr>`;
+ ids.forEach(id=>{h+=`<tr><td>${D.labels[id]||id}</td><td>${evOf(a,id)}</td><td>${evOf(b,id)}</td><td></td></tr>`});
+ h+='</table><div style="margin-top:14px;font-size:13px;color:var(--mut)">الزيارات حسب الساعة</div><div class="hours2">'+ha.map((v,i)=>`<div class="p"><i class="a" style="height:${Math.max(2,100*v/mx)}%"></i><i class="b" style="height:${Math.max(2,100*hb[i]/mx)}%"></i></div>`).join('')+'</div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div>';
+ $('cmp').innerHTML=h;
+}
+function openCmp(){
+ const ds=D.daily.map(x=>x.day).slice().reverse();
+ const opt=ds.map(d=>`<option value="${d}">${d}</option>`).join('');
+ $('ca').innerHTML=opt;$('cb').innerHTML=opt;
+ if(!CMPINIT){$('ca').value=ds[0];$('cb').value=ds[1]||ds[0];CMPINIT=true}
+ renderCmp();
+}
+let CMPINIT=false;
+$('cmpbtn').onclick=()=>{const on=$('cmpbox').style.display!=='flex';$('cmpbox').style.display=on?'flex':'none';$('cmpcard').style.display=on?'block':'none';$('cmpbtn').classList.toggle('on',on);if(on){openCmp();$('cmpcard').scrollIntoView({behavior:'smooth'})}};
+$('ca').onchange=renderCmp;$('cb').onchange=renderCmp;
+$('resetbtn').onclick=()=>{CUR='all';CUSTOM=null;$('custombox').style.display='none';update();window.scrollTo({top:0,behavior:'smooth'})};
 async function load(){
  const d=await (await fetch('data.json?'+Date.now())).json();
  D=d;
  $('from').min=d.start;$('from').max=d.end;$('to').min=d.start;$('to').max=d.end;
  if(!$('from').value){$('from').value=d.start;$('to').value=d.end}
  update();
+ if($('cmpcard').style.display==='block'){const a=$('ca').value,b=$('cb').value;openCmp();$('ca').value=a;$('cb').value=b;renderCmp()}
 }
 const qp=new URLSearchParams(location.search).get('range');
 if(qp&&SUF[qp]!==undefined){CUR=qp;document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b.dataset.r===CUR))}
