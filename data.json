@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03 23:08",
+ "generated_at": "2026-12-03 23:13",
  "start": "2026-11-26",
  "end": "2026-12-03",
- "today": 240,
+ "today": 243,
  "daily": [
   {
    "day": "2026-11-26",
@@ -34,7 +34,7 @@
   },
   {
    "day": "2026-12-03",
-   "count": 240
+   "count": 243
   }
  ],
  "hourly_by_day": {
@@ -244,7 +244,7 @@
    14,
    27,
    12,
-   0
+   3
   ]
  },
  "events_daily": {
@@ -365,7 +365,7 @@
  },
  "presets": {
   "all": {
-   "visits": 592,
+   "visits": 595,
    "clicks": 39,
    "searches": 2,
    "phone_pct": 96,
@@ -424,7 +424,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 570
+     "count": 573
     },
     {
      "label": "جوجل",
@@ -450,7 +450,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 583
+     "count": 586
     },
     {
      "label": "أمريكا",
@@ -464,11 +464,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 431
+     "count": 433
     },
     {
      "label": "iOS",
-     "count": 138
+     "count": 139
     },
     {
      "label": "Windows",
@@ -486,17 +486,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 452
+     "count": 454
     },
     {
      "label": "Safari",
-     "count": 140
+     "count": 141
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 567
+     "count": 570
     },
     {
      "label": "تابلت",
@@ -509,7 +509,7 @@
    ]
   },
   "today": {
-   "visits": 256,
+   "visits": 259,
    "clicks": 39,
    "searches": 2,
    "phone_pct": 98,
@@ -568,7 +568,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 249
+     "count": 252
     },
     {
      "label": "بحث هواوي",
@@ -590,7 +590,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 254
+     "count": 257
     },
     {
      "label": "أمريكا",
@@ -600,11 +600,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 193
+     "count": 195
     },
     {
      "label": "iOS",
-     "count": 58
+     "count": 59
     },
     {
      "label": "Windows",
@@ -618,17 +618,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 198
+     "count": 200
     },
     {
      "label": "Safari",
-     "count": 58
+     "count": 59
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 251
+     "count": 254
     },
     {
      "label": "تابلت",
@@ -641,7 +641,7 @@
    ]
   },
   "7d": {
-   "visits": 592,
+   "visits": 595,
    "clicks": 39,
    "searches": 2,
    "phone_pct": 96,
@@ -700,7 +700,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 570
+     "count": 573
     },
     {
      "label": "جوجل",
@@ -726,7 +726,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 583
+     "count": 586
     },
     {
      "label": "أمريكا",
@@ -740,11 +740,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 431
+     "count": 433
     },
     {
      "label": "iOS",
-     "count": 138
+     "count": 139
     },
     {
      "label": "Windows",
@@ -762,17 +762,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 452
+     "count": 454
     },
     {
      "label": "Safari",
-     "count": 140
+     "count": 141
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 567
+     "count": 570
     },
     {
      "label": "تابلت",
@@ -785,7 +785,7 @@
    ]
   },
   "30d": {
-   "visits": 592,
+   "visits": 595,
    "clicks": 39,
    "searches": 2,
    "phone_pct": 96,
@@ -844,7 +844,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 570
+     "count": 573
     },
     {
      "label": "جوجل",
@@ -870,7 +870,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 583
+     "count": 586
     },
     {
      "label": "أمريكا",
@@ -884,11 +884,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 431
+     "count": 433
     },
     {
      "label": "iOS",
-     "count": 138
+     "count": 139
     },
     {
      "label": "Windows",
@@ -906,17 +906,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 452
+     "count": 454
     },
     {
      "label": "Safari",
-     "count": 140
+     "count": 141
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 567
+     "count": 570
     },
     {
      "label": "تابلت",
