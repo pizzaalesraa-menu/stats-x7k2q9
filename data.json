@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 01:43",
+ "generated_at": "2026-12-04 01:48",
  "start": "2026-11-26",
  "end": "2026-12-04",
  "today": 24,
@@ -344,6 +344,17 @@
    "2026-12-03": 2,
    "2026-12-04": 0
   },
+  "click-hours": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1,
+   "2026-12-04": 1
+  },
   "click-reviews": {
    "2026-11-26": 0,
    "2026-11-27": 0,
@@ -364,17 +375,6 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 0
-  },
-  "click-hours": {
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 1,
    "2026-12-04": 0
   },
   "click-facebook": {
@@ -405,8 +405,8 @@
  },
  "presets": {
   "all": {
-   "visits": 633,
-   "clicks": 43,
+   "visits": 634,
+   "clicks": 44,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -441,6 +441,11 @@
      "count": 2
     },
     {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
+    },
+    {
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 2
@@ -451,11 +456,6 @@
      "count": 2
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -464,7 +464,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 611
+     "count": 612
     },
     {
      "label": "جوجل",
@@ -490,7 +490,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 624
+     "count": 625
     },
     {
      "label": "أمريكا",
@@ -512,7 +512,7 @@
     },
     {
      "label": "Windows",
-     "count": 19
+     "count": 20
     },
     {
      "label": "Linux",
@@ -526,7 +526,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 476
+     "count": 477
     },
     {
      "label": "Safari",
@@ -544,13 +544,13 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 20
+     "count": 21
     }
    ]
   },
   "today": {
    "visits": 0,
-   "clicks": 4,
+   "clicks": 5,
    "searches": 0,
    "phone_pct": 0,
    "events": [
@@ -570,6 +570,11 @@
      "count": 1
     },
     {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 1
@@ -582,8 +587,8 @@
    "sizes": []
   },
   "7d": {
-   "visits": 633,
-   "clicks": 43,
+   "visits": 634,
+   "clicks": 44,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -618,6 +623,11 @@
      "count": 2
     },
     {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
+    },
+    {
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 2
@@ -628,11 +638,6 @@
      "count": 2
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -641,7 +646,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 611
+     "count": 612
     },
     {
      "label": "جوجل",
@@ -667,7 +672,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 624
+     "count": 625
     },
     {
      "label": "أمريكا",
@@ -689,7 +694,7 @@
     },
     {
      "label": "Windows",
-     "count": 19
+     "count": 20
     },
     {
      "label": "Linux",
@@ -703,7 +708,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 476
+     "count": 477
     },
     {
      "label": "Safari",
@@ -721,13 +726,13 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 20
+     "count": 21
     }
    ]
   },
   "30d": {
-   "visits": 633,
-   "clicks": 43,
+   "visits": 634,
+   "clicks": 44,
    "searches": 2,
    "phone_pct": 96,
    "events": [
@@ -762,6 +767,11 @@
      "count": 2
     },
     {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
+    },
+    {
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 2
@@ -772,11 +782,6 @@
      "count": 2
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -785,7 +790,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 611
+     "count": 612
     },
     {
      "label": "جوجل",
@@ -811,7 +816,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 624
+     "count": 625
     },
     {
      "label": "أمريكا",
@@ -833,7 +838,7 @@
     },
     {
      "label": "Windows",
-     "count": 19
+     "count": 20
     },
     {
      "label": "macOS",
@@ -847,7 +852,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 476
+     "count": 477
     },
     {
      "label": "Safari",
@@ -865,7 +870,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 20
+     "count": 21
     }
    ]
   }
