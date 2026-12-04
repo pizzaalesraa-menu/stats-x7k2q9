@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04 12:50",
- "generated_ts": 1796381424,
+ "generated_at": "2026-12-04 12:55",
+ "generated_ts": 1796381707,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 48 — أمس لحد نفس الوقت 57، ومتوسط الأيام اللي فاتت 28\n• ضغطات الأزرار: 6 — أعلاها لوكيشن الفرع (1)\n• نسبة الضغط: 12.5 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (20 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 49 — أمس لحد نفس الوقت 57، ومتوسط الأيام اللي فاتت 28\n• ضغطات الأزرار: 6 — أعلاها لوكيشن الفرع (1)\n• نسبة الضغط: 12.2 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (20 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-04",
- "today": 48,
+ "today": 49,
  "daily": [
   {
    "day": "2026-11-26",
@@ -46,7 +46,7 @@
   },
   {
    "day": "2026-12-04",
-   "count": 48
+   "count": 49
   }
  ],
  "hourly_by_day": {
@@ -271,7 +271,7 @@
    0,
    5,
    3,
-   5,
+   6,
    0,
    0,
    0,
@@ -361,7 +361,7 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 1
+   "2026-12-04": 3
   },
   "click-hours": {
    "2026-11-26": 0,
@@ -413,9 +413,9 @@
  },
  "presets": {
   "all": {
-   "visits": 660,
+   "visits": 663,
    "clicks": 45,
-   "searches": 3,
+   "searches": 5,
    "phone_pct": 96,
    "events": [
     {
@@ -444,13 +444,13 @@
      "count": 5
     },
     {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 3
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 5
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
      "count": 3
     },
     {
@@ -472,7 +472,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 638
+     "count": 641
     },
     {
      "label": "جوجل",
@@ -498,7 +498,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 650
+     "count": 653
     },
     {
      "label": "أمريكا",
@@ -512,7 +512,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 471
+     "count": 474
     },
     {
      "label": "iOS",
@@ -534,7 +534,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 494
+     "count": 497
     },
     {
      "label": "Safari",
@@ -544,7 +544,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 633
+     "count": 636
     },
     {
      "label": "تابلت",
@@ -555,15 +555,29 @@
      "count": 22
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تشيلي",
+     "count": 1
+    },
+    {
+     "term": "تش",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "today": {
-   "visits": 23,
+   "visits": 26,
    "clicks": 6,
-   "searches": 1,
+   "searches": 3,
    "phone_pct": 96,
    "events": [
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 3
+    },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
@@ -585,11 +599,6 @@
      "count": 1
     },
     {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 1
-    },
-    {
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 1
@@ -603,13 +612,13 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 23
+     "count": 26
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 22
+     "count": 25
     },
     {
      "label": "أمريكا",
@@ -619,7 +628,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 13
+     "count": 16
     },
     {
      "label": "iOS",
@@ -633,7 +642,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 14
+     "count": 17
     },
     {
      "label": "Safari",
@@ -643,20 +652,29 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 22
+     "count": 25
     },
     {
      "label": "كمبيوتر",
      "count": 1
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تشيلي",
+     "count": 1
+    },
+    {
+     "term": "تش",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "7d": {
-   "visits": 660,
+   "visits": 663,
    "clicks": 45,
-   "searches": 3,
+   "searches": 5,
    "phone_pct": 96,
    "events": [
     {
@@ -685,13 +703,13 @@
      "count": 5
     },
     {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 3
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 5
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
      "count": 3
     },
     {
@@ -713,7 +731,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 638
+     "count": 641
     },
     {
      "label": "جوجل",
@@ -739,7 +757,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 650
+     "count": 653
     },
     {
      "label": "أمريكا",
@@ -753,7 +771,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 471
+     "count": 474
     },
     {
      "label": "iOS",
@@ -775,7 +793,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 494
+     "count": 497
     },
     {
      "label": "Safari",
@@ -785,7 +803,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 633
+     "count": 636
     },
     {
      "label": "تابلت",
@@ -796,13 +814,22 @@
      "count": 22
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تشيلي",
+     "count": 1
+    },
+    {
+     "term": "تش",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "30d": {
-   "visits": 660,
+   "visits": 663,
    "clicks": 45,
-   "searches": 3,
+   "searches": 5,
    "phone_pct": 96,
    "events": [
     {
@@ -831,13 +858,13 @@
      "count": 5
     },
     {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 3
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 5
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
      "count": 3
     },
     {
@@ -859,7 +886,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 638
+     "count": 641
     },
     {
      "label": "جوجل",
@@ -885,7 +912,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 650
+     "count": 653
     },
     {
      "label": "أمريكا",
@@ -899,7 +926,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 471
+     "count": 474
     },
     {
      "label": "iOS",
@@ -921,7 +948,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 494
+     "count": 497
     },
     {
      "label": "Safari",
@@ -931,7 +958,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 633
+     "count": 636
     },
     {
      "label": "تابلت",
@@ -942,7 +969,16 @@
      "count": 22
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تشيلي",
+     "count": 1
+    },
+    {
+     "term": "تش",
+     "count": 1
+    }
+   ],
    "search_none": []
   }
  }
