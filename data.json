@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04 18:09",
- "generated_ts": 1796400576,
+ "generated_at": "2026-12-04 18:14",
+ "generated_ts": 1796400853,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
@@ -612,7 +612,7 @@
    "visits": 158,
    "clicks": 39,
    "searches": 5,
-   "phone_pct": 98,
+   "phone_pct": 99,
    "events": [
     {
      "id": "click-website",
@@ -707,7 +707,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 127
+     "count": 128
     },
     {
      "label": "Safari",
@@ -717,7 +717,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 155
+     "count": 156
     },
     {
      "label": "تابلت",
@@ -750,7 +750,7 @@
    ]
   },
   "7d": {
-   "visits": 795,
+   "visits": 796,
    "clicks": 78,
    "searches": 7,
    "phone_pct": 96,
@@ -819,7 +819,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 771
+     "count": 772
     },
     {
      "label": "جوجل",
@@ -845,7 +845,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 785
+     "count": 786
     },
     {
      "label": "أمريكا",
@@ -859,7 +859,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 583
+     "count": 584
     },
     {
      "label": "iOS",
@@ -881,7 +881,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 607
+     "count": 608
     },
     {
      "label": "Safari",
@@ -891,7 +891,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 766
+     "count": 767
     },
     {
      "label": "تابلت",
@@ -924,7 +924,7 @@
    ]
   },
   "30d": {
-   "visits": 795,
+   "visits": 796,
    "clicks": 78,
    "searches": 7,
    "phone_pct": 96,
@@ -993,7 +993,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 771
+     "count": 772
     },
     {
      "label": "جوجل",
@@ -1019,7 +1019,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 785
+     "count": 786
     },
     {
      "label": "أمريكا",
@@ -1033,7 +1033,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 583
+     "count": 584
     },
     {
      "label": "iOS",
@@ -1055,7 +1055,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 607
+     "count": 608
     },
     {
      "label": "Safari",
@@ -1065,7 +1065,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 766
+     "count": 767
     },
     {
      "label": "تابلت",
