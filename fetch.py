@@ -154,10 +154,18 @@ insights = [f"{WD_AR[wd]} {hour_lab(hh)} — {v} زيارة" for (wd, hh), v in 
 
 h_now = now.hour
 alerts = []
+first_visit_day = next((x["day"] for x in daily if x["count"] > 0), None)
+
+def cum(d, upto):
+    return sum(hourly_of(d)[:upto + 1])
+
+def active(d):
+    return first_visit_day is None or d >= first_visit_day
+
 prev_days = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(1, 8)]
-prev_days = [d for d in prev_days if d in hourly_by_day]
+prev_days = [d for d in prev_days if d in hourly_by_day and active(d)]
 if prev_days and h_now >= 1:
-    base = sum(sum(hourly_of(d)[:h_now + 1]) for d in prev_days) / len(prev_days)
+    base = sum(cum(d, h_now) for d in prev_days) / len(prev_days)
     today_cum = sum(hourly_of(today_s)[:h_now + 1])
     if base >= 15 and today_cum < 0.4 * base:
         alerts.append({"level": "warn", "text": f"الزيارات النهارده لحد {h_now}:00 أقل من المعتاد: {today_cum} مقابل متوسط {round(base)} في نفس الوقت من آخر {len(prev_days)} يوم."})
@@ -176,8 +184,9 @@ if 11 <= h_now <= 23 and sum(today_hours) > 0 and sum(today_hours[max(0, h_now -
 alerts = alerts[:4]
 
 yest = (now.date() - datetime.timedelta(days=1)).isoformat()
-p7v = [daily_map[d] for d in last7 if d in daily_map]
-avg7 = round(sum(p7v) / len(p7v)) if p7v else 0
+active7 = [d for d in last7 if d in hourly_by_day and active(d)]
+avg7 = round(sum(cum(d, h_now) for d in active7) / len(active7)) if active7 else 0
+yest_cum = cum(yest, h_now) if yest in hourly_by_day else None
 today_v = daily_map.get(today_s, 0)
 today_ev = {eid: ed.get(today_s, 0) for eid, ed in events_daily.items()}
 today_clicks = sum(v for k, v in today_ev.items() if k.startswith("click-"))
@@ -186,10 +195,10 @@ conv = round(100 * today_clicks / today_v, 1) if today_v else 0
 top_h = max(range(24), key=lambda i: today_hours[i]) if today_v else None
 
 S = [f"📊 ملخص منيو الإسراء — {WD_AR[now.weekday()]} {now.day} {MON_AR[now.month - 1]}"]
-if yest in daily_map:
-    S.append(f"• الزيارات: {today_v} (أمس {daily_map[yest]}، متوسط آخر ٧ أيام {avg7})")
+if yest_cum is not None:
+    S.append(f"• الزيارات: {today_v} — أمس لحد نفس الوقت {yest_cum}، ومتوسط الأيام اللي فاتت {avg7}")
 else:
-    S.append(f"• الزيارات: {today_v} (متوسط آخر ٧ أيام {avg7})")
+    S.append(f"• الزيارات: {today_v} — متوسط الأيام اللي فاتت {avg7}")
 if today_clicks:
     S.append(f"• ضغطات الأزرار: {today_clicks} — أعلاها {today_top[0]} ({today_top[1]})")
     S.append(f"• نسبة الضغط: {conv} من كل 100 زائر")
