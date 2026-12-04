@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04 14:59",
- "generated_ts": 1796389192,
+ "generated_at": "2026-12-04 15:04",
+ "generated_ts": 1796389463,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 86 — أمس لحد نفس الوقت 73، ومتوسط الأيام اللي فاتت 41\n• ضغطات الأزرار: 13 — أعلاها الموقع (3)\n• نسبة الضغط: 15.1 من كل 100 زائر\n• أعلى ساعة: 2 م - 3 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 87 — أمس لحد نفس الوقت 89، ومتوسط الأيام اللي فاتت 48\n• ضغطات الأزرار: 18 — أعلاها الموقع (4)\n• نسبة الضغط: 20.7 من كل 100 زائر\n• أعلى ساعة: 2 م - 3 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-04",
- "today": 86,
+ "today": 87,
  "daily": [
   {
    "day": "2026-11-26",
@@ -46,7 +46,7 @@
   },
   {
    "day": "2026-12-04",
-   "count": 86
+   "count": 87
   }
  ],
  "hourly_by_day": {
@@ -274,7 +274,7 @@
    11,
    9,
    23,
-   0,
+   1,
    0,
    0,
    0,
@@ -295,9 +295,9 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 12,
-   "2026-12-04": 0
+   "2026-12-04": 1
   },
-  "click-location": {
+  "click-hotline": {
    "2026-11-26": 0,
    "2026-11-27": 0,
    "2026-11-28": 0,
@@ -305,7 +305,7 @@
    "2026-11-30": 0,
    "2026-12-01": 0,
    "2026-12-02": 0,
-   "2026-12-03": 6,
+   "2026-12-03": 7,
    "2026-12-04": 2
   },
   "click-website": {
@@ -317,9 +317,9 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 5,
-   "2026-12-04": 3
+   "2026-12-04": 4
   },
-  "click-hotline": {
+  "click-location": {
    "2026-11-26": 0,
    "2026-11-27": 0,
    "2026-11-28": 0,
@@ -327,8 +327,8 @@
    "2026-11-30": 0,
    "2026-12-01": 0,
    "2026-12-02": 0,
-   "2026-12-03": 7,
-   "2026-12-04": 0
+   "2026-12-03": 6,
+   "2026-12-04": 2
   },
   "click-branch-map": {
    "2026-11-26": 0,
@@ -361,7 +361,7 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 1,
-   "2026-12-04": 2
+   "2026-12-04": 3
   },
   "search-used": {
    "2026-11-26": 0,
@@ -424,30 +424,30 @@
  },
  "presets": {
   "all": {
-   "visits": 707,
-   "clicks": 52,
+   "visits": 713,
+   "clicks": 57,
    "searches": 5,
    "phone_pct": 96,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 12
+     "count": 13
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 9
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 9
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 8
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 8
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 7
     },
     {
      "id": "click-branch-map",
@@ -467,7 +467,7 @@
     {
      "id": "click-reviews",
      "label": "التقييمات",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-hours",
@@ -488,7 +488,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 684
+     "count": 690
     },
     {
      "label": "جوجل",
@@ -514,7 +514,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 697
+     "count": 703
     },
     {
      "label": "أمريكا",
@@ -528,11 +528,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 508
+     "count": 513
     },
     {
      "label": "iOS",
-     "count": 173
+     "count": 174
     },
     {
      "label": "Windows",
@@ -550,17 +550,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 532
+     "count": 537
     },
     {
      "label": "Safari",
-     "count": 175
+     "count": 176
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 679
+     "count": 685
     },
     {
      "label": "تابلت",
@@ -584,20 +584,30 @@
    "search_none": []
   },
   "today": {
-   "visits": 70,
-   "clicks": 13,
+   "visits": 76,
+   "clicks": 18,
    "searches": 3,
    "phone_pct": 97,
    "events": [
     {
      "id": "click-website",
      "label": "الموقع",
+     "count": 4
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
      "count": 3
     },
     {
      "id": "search-used",
      "label": "البحث في المنيو",
      "count": 3
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 2
     },
     {
      "id": "click-location",
@@ -615,9 +625,9 @@
      "count": 2
     },
     {
-     "id": "click-reviews",
-     "label": "التقييمات",
-     "count": 2
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 1
     },
     {
      "id": "click-hours",
@@ -633,7 +643,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 69
+     "count": 75
     },
     {
      "label": "جوجل",
@@ -643,7 +653,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 69
+     "count": 75
     },
     {
      "label": "أمريكا",
@@ -653,11 +663,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 50
+     "count": 55
     },
     {
      "label": "iOS",
-     "count": 18
+     "count": 19
     },
     {
      "label": "Windows",
@@ -667,17 +677,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 52
+     "count": 57
     },
     {
      "label": "Safari",
-     "count": 18
+     "count": 19
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 68
+     "count": 74
     },
     {
      "label": "كمبيوتر",
@@ -697,30 +707,30 @@
    "search_none": []
   },
   "7d": {
-   "visits": 707,
-   "clicks": 52,
+   "visits": 713,
+   "clicks": 57,
    "searches": 5,
    "phone_pct": 96,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 12
+     "count": 13
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 9
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 9
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 8
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 8
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 7
     },
     {
      "id": "click-branch-map",
@@ -740,7 +750,7 @@
     {
      "id": "click-reviews",
      "label": "التقييمات",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-hours",
@@ -761,7 +771,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 684
+     "count": 690
     },
     {
      "label": "جوجل",
@@ -787,7 +797,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 697
+     "count": 703
     },
     {
      "label": "أمريكا",
@@ -801,11 +811,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 508
+     "count": 513
     },
     {
      "label": "iOS",
-     "count": 173
+     "count": 174
     },
     {
      "label": "Windows",
@@ -823,17 +833,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 532
+     "count": 537
     },
     {
      "label": "Safari",
-     "count": 175
+     "count": 176
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 679
+     "count": 685
     },
     {
      "label": "تابلت",
@@ -857,30 +867,30 @@
    "search_none": []
   },
   "30d": {
-   "visits": 707,
-   "clicks": 52,
+   "visits": 713,
+   "clicks": 57,
    "searches": 5,
    "phone_pct": 96,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 12
+     "count": 13
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 9
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 9
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 8
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 8
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 7
     },
     {
      "id": "click-branch-map",
@@ -900,7 +910,7 @@
     {
      "id": "click-reviews",
      "label": "التقييمات",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-hours",
@@ -921,7 +931,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 684
+     "count": 690
     },
     {
      "label": "جوجل",
@@ -947,7 +957,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 697
+     "count": 703
     },
     {
      "label": "أمريكا",
@@ -961,11 +971,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 508
+     "count": 513
     },
     {
      "label": "iOS",
-     "count": 173
+     "count": 174
     },
     {
      "label": "Windows",
@@ -983,17 +993,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 532
+     "count": 537
     },
     {
      "label": "Safari",
-     "count": 175
+     "count": 176
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 679
+     "count": 685
     },
     {
      "label": "تابلت",
