@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04 15:22",
- "generated_ts": 1796390572,
+ "generated_at": "2026-12-04 15:27",
+ "generated_ts": 1796390860,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 94 — أمس لحد نفس الوقت 89، ومتوسط الأيام اللي فاتت 50\n• ضغطات الأزرار: 18 — أعلاها الموقع (4)\n• نسبة الضغط: 19.1 من كل 100 زائر\n• أعلى ساعة: 2 م - 3 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الجمعة 4 ديسمبر\n• الزيارات: 98 — أمس لحد نفس الوقت 89، ومتوسط الأيام اللي فاتت 50\n• ضغطات الأزرار: 19 — أعلاها الموقع (4)\n• نسبة الضغط: 19.4 من كل 100 زائر\n• أعلى ساعة: 2 م - 3 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-04",
- "today": 94,
+ "today": 98,
  "daily": [
   {
    "day": "2026-11-26",
@@ -46,7 +46,7 @@
   },
   {
    "day": "2026-12-04",
-   "count": 94
+   "count": 98
   }
  ],
  "hourly_by_day": {
@@ -274,7 +274,7 @@
    11,
    9,
    23,
-   8,
+   12,
    0,
    0,
    0,
@@ -372,18 +372,7 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 3
-  },
-  "click-hours": {
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 1,
-   "2026-12-04": 1
+   "2026-12-04": 5
   },
   "click-credit-whatsapp": {
    "2026-11-26": 0,
@@ -394,6 +383,17 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 0,
+   "2026-12-04": 2
+  },
+  "click-hours": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1,
    "2026-12-04": 1
   },
   "click-facebook": {
@@ -424,9 +424,9 @@
  },
  "presets": {
   "all": {
-   "visits": 720,
-   "clicks": 57,
-   "searches": 5,
+   "visits": 727,
+   "clicks": 58,
+   "searches": 7,
    "phone_pct": 96,
    "events": [
     {
@@ -450,14 +450,14 @@
      "count": 8
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 7
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 6
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 5
     },
     {
      "id": "click-credit-call",
@@ -470,14 +470,14 @@
      "count": 4
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
+     "id": "click-credit-whatsapp",
+     "label": "click-credit-whatsapp",
      "count": 2
     },
     {
-     "id": "click-credit-whatsapp",
-     "label": "click-credit-whatsapp",
-     "count": 1
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
     },
     {
      "id": "click-facebook",
@@ -488,7 +488,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 697
+     "count": 704
     },
     {
      "label": "جوجل",
@@ -514,7 +514,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 710
+     "count": 717
     },
     {
      "label": "أمريكا",
@@ -528,11 +528,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 517
+     "count": 523
     },
     {
      "label": "iOS",
-     "count": 177
+     "count": 178
     },
     {
      "label": "Windows",
@@ -550,21 +550,21 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 541
+     "count": 547
     },
     {
      "label": "Safari",
-     "count": 179
+     "count": 180
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 692
+     "count": 698
     },
     {
      "label": "تابلت",
-     "count": 5
+     "count": 6
     },
     {
      "label": "كمبيوتر",
@@ -581,14 +581,28 @@
      "count": 1
     }
    ],
-   "search_none": []
+   "search_none": [
+    {
+     "term": "بيتزا دجاج أول صنف",
+     "count": 1
+    },
+    {
+     "term": "بيتزا دجاج أزل صنف",
+     "count": 1
+    }
+   ]
   },
   "today": {
-   "visits": 83,
-   "clicks": 18,
-   "searches": 3,
-   "phone_pct": 98,
+   "visits": 90,
+   "clicks": 19,
+   "searches": 5,
+   "phone_pct": 97,
    "events": [
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 5
+    },
     {
      "id": "click-website",
      "label": "الموقع",
@@ -597,11 +611,6 @@
     {
      "id": "click-reviews",
      "label": "التقييمات",
-     "count": 3
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
      "count": 3
     },
     {
@@ -625,6 +634,11 @@
      "count": 2
     },
     {
+     "id": "click-credit-whatsapp",
+     "label": "click-credit-whatsapp",
+     "count": 2
+    },
+    {
      "id": "click-whatsapp",
      "label": "واتساب",
      "count": 1
@@ -633,17 +647,12 @@
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 1
-    },
-    {
-     "id": "click-credit-whatsapp",
-     "label": "click-credit-whatsapp",
-     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 82
+     "count": 89
     },
     {
      "label": "جوجل",
@@ -653,7 +662,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 82
+     "count": 89
     },
     {
      "label": "أمريكا",
@@ -663,11 +672,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 59
+     "count": 65
     },
     {
      "label": "iOS",
-     "count": 22
+     "count": 23
     },
     {
      "label": "Windows",
@@ -677,17 +686,21 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 61
+     "count": 67
     },
     {
      "label": "Safari",
-     "count": 22
+     "count": 23
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 81
+     "count": 87
+    },
+    {
+     "label": "تابلت",
+     "count": 1
     },
     {
      "label": "كمبيوتر",
@@ -704,12 +717,21 @@
      "count": 1
     }
    ],
-   "search_none": []
+   "search_none": [
+    {
+     "term": "بيتزا دجاج أول صنف",
+     "count": 1
+    },
+    {
+     "term": "بيتزا دجاج أزل صنف",
+     "count": 1
+    }
+   ]
   },
   "7d": {
-   "visits": 720,
-   "clicks": 57,
-   "searches": 5,
+   "visits": 727,
+   "clicks": 58,
+   "searches": 7,
    "phone_pct": 96,
    "events": [
     {
@@ -733,14 +755,14 @@
      "count": 8
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 7
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 6
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 5
     },
     {
      "id": "click-credit-call",
@@ -753,14 +775,14 @@
      "count": 4
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
+     "id": "click-credit-whatsapp",
+     "label": "click-credit-whatsapp",
      "count": 2
     },
     {
-     "id": "click-credit-whatsapp",
-     "label": "click-credit-whatsapp",
-     "count": 1
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
     },
     {
      "id": "click-facebook",
@@ -771,7 +793,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 697
+     "count": 704
     },
     {
      "label": "جوجل",
@@ -797,7 +819,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 710
+     "count": 717
     },
     {
      "label": "أمريكا",
@@ -811,11 +833,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 517
+     "count": 523
     },
     {
      "label": "iOS",
-     "count": 177
+     "count": 178
     },
     {
      "label": "Windows",
@@ -833,21 +855,21 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 541
+     "count": 547
     },
     {
      "label": "Safari",
-     "count": 179
+     "count": 180
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 692
+     "count": 698
     },
     {
      "label": "تابلت",
-     "count": 5
+     "count": 6
     },
     {
      "label": "كمبيوتر",
@@ -864,12 +886,21 @@
      "count": 1
     }
    ],
-   "search_none": []
+   "search_none": [
+    {
+     "term": "بيتزا دجاج أول صنف",
+     "count": 1
+    },
+    {
+     "term": "بيتزا دجاج أزل صنف",
+     "count": 1
+    }
+   ]
   },
   "30d": {
-   "visits": 720,
-   "clicks": 57,
-   "searches": 5,
+   "visits": 727,
+   "clicks": 58,
+   "searches": 7,
    "phone_pct": 96,
    "events": [
     {
@@ -893,14 +924,14 @@
      "count": 8
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 7
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 6
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 5
     },
     {
      "id": "click-credit-call",
@@ -913,14 +944,14 @@
      "count": 4
     },
     {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
+     "id": "click-credit-whatsapp",
+     "label": "click-credit-whatsapp",
      "count": 2
     },
     {
-     "id": "click-credit-whatsapp",
-     "label": "click-credit-whatsapp",
-     "count": 1
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
     },
     {
      "id": "click-facebook",
@@ -931,7 +962,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 697
+     "count": 704
     },
     {
      "label": "جوجل",
@@ -957,7 +988,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 710
+     "count": 717
     },
     {
      "label": "أمريكا",
@@ -971,11 +1002,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 517
+     "count": 523
     },
     {
      "label": "iOS",
-     "count": 177
+     "count": 178
     },
     {
      "label": "Windows",
@@ -993,21 +1024,21 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 541
+     "count": 547
     },
     {
      "label": "Safari",
-     "count": 179
+     "count": 180
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 692
+     "count": 698
     },
     {
      "label": "تابلت",
-     "count": 5
+     "count": 6
     },
     {
      "label": "كمبيوتر",
@@ -1024,7 +1055,16 @@
      "count": 1
     }
    ],
-   "search_none": []
+   "search_none": [
+    {
+     "term": "بيتزا دجاج أول صنف",
+     "count": 1
+    },
+    {
+     "term": "بيتزا دجاج أزل صنف",
+     "count": 1
+    }
+   ]
   }
  }
 }
