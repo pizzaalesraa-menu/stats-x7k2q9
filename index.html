@@ -274,7 +274,7 @@ function renderSearch(){
  if(CUR==='custom'){$('sterms').innerHTML='<div class="muted">اختار فترة جاهزة (اليوم / ٧ أيام / ٣٠ يوم / كل الفترة) عشان تشوف كلمات البحث</div>';return}
  const p=D.presets[CUR]||{},terms=p.search_terms||[],none=p.search_none||[];
  if(!terms.length&&!none.length){
-  $('sterms').innerHTML='<div class="muted">لسه مفيش كلمات بحث مسجلة.<br><span style="font-size:12px">التتبع ده بيتفعل بعد ما نضيفه في المنيو نفسه (التعديل جاهز كمعاينة ومستني موافقتك).</span></div>';return}
+  $('sterms').innerHTML='<div class="muted">لسه مفيش كلمات بحث مسجلة.<br><span style="font-size:12px">التتبع اتفعل في المنيو، وأول ما حد يكتب في البحث هتظهر الكلمات هنا (خلال ~5 دقايق).</span></div>';return}
  let h='';
  if(terms.length)h+='<div class="sub">أكتر اللي بيدوروا عليه</div><div class="st">'+terms.map(t=>`<span><i>${t.count}</i>${esc(t.term)}</span>`).join('')+'</div>';
  if(none.length)h+='<div class="sub">دوروا عليه ومش لاقيينه (دي الحاجات الناقصة في المنيو)</div><div class="st none">'+none.map(t=>`<span><i>${t.count}</i>${esc(t.term)}</span>`).join('')+'</div>';
