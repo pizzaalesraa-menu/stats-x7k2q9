@@ -1,4 +1,4 @@
-import json, os, urllib.request, datetime
+import json, os, urllib.request, urllib.parse, unicodedata, datetime
 from zoneinfo import ZoneInfo
 B = "https://pizzaalesraa-menu.goatcounter.com/api/v0"
 T = os.environ["GC_TOKEN"]
@@ -26,10 +26,50 @@ byday = {s["day"]: s for s in stats}
 days = sorted(byday)
 daily = [{"day": d, "count": byday[d]["daily"]} for d in days]
 hourly_by_day = {d: byday[d]["hourly"] for d in days}
+SEARCH_P = "search-used:"
+NONE_P = "search-none:"
+
+def _norm(t):
+    t = unicodedata.normalize("NFKC", t or "").strip().lower()
+    for a, b in (("أ", "ا"), ("إ", "ا"), ("آ", "ا"), ("ة", "ه"), ("ى", "ي")):
+        t = t.replace(a, b)
+    t = "".join(ch for ch in t if not ("\u064B" <= ch <= "\u0652") and ch != "\u0640")
+    return " ".join(t.split())
+
+def _term(path, prefix):
+    try:
+        t = urllib.parse.unquote(path[len(prefix):])
+    except Exception:
+        t = path[len(prefix):]
+    return " ".join(t.split())[:40]
+
+def _merge(dst, src):
+    for d, c in src.items():
+        dst[d] = dst.get(d, 0) + c
+    return dst
+
 events_daily = {}
+search_daily = {}
+search_none_daily = {}
 for h in hits["hits"]:
-    if h["event"]:
-        events_daily[h["path"]] = {s["day"]: s["daily"] for s in (h.get("stats") or []) if s["day"] <= today_s}
+    if not h["event"]:
+        continue
+    path = h.get("path") or ""
+    per = {s["day"]: s["daily"] for s in (h.get("stats") or []) if s["day"] <= today_s}
+    low = path.lower()
+    is_none = low.startswith(NONE_P)
+    if is_none or low.startswith(SEARCH_P):
+        term = _term(path, NONE_P if is_none else SEARCH_P)
+        if term:
+            bucket = search_none_daily if is_none else search_daily
+            k = _norm(term)
+            agg = bucket.setdefault(k, {"term": term, "days": {}})
+            _merge(agg["days"], per)
+        _merge(events_daily.setdefault("search-used", {}), per)
+    elif path in events_daily:
+        _merge(events_daily[path], per)
+    else:
+        events_daily[path] = per
 
 def day_n(n):
     return (now.date() - datetime.timedelta(days=n-1)).isoformat()
@@ -46,6 +86,15 @@ def preset_events(pdays):
         if c:
             ev[eid] = c
     return sorted([{"id": k, "label": LABELS.get(k, k), "count": v} for k, v in ev.items()], key=lambda e: -e["count"])
+
+def terms_for(bucket, st, limit=15):
+    out = []
+    for agg in bucket.values():
+        c = sum(v for d, v in agg["days"].items() if d >= st)
+        if c:
+            out.append({"term": agg["term"], "count": c})
+    out.sort(key=lambda x: -x["count"])
+    return out[:limit]
 
 presets = {}
 for key, st in PRESETS.items():
@@ -70,10 +119,98 @@ for key, st in PRESETS.items():
         "systems": [{"label": s["name"], "count": s["count"]} for s in systems],
         "browsers": [{"label": s["name"], "count": s["count"]} for s in browsers],
         "sizes": [{"label": SZ.get(s["id"], s["id"]), "count": s["count"]} for s in sizes if s["count"]],
+        "search_terms": terms_for(search_daily, st),
+        "search_none": terms_for(search_none_daily, st),
     }
+
+WD_AR = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
+MON_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+
+def hour_lab(h):
+    def f(x):
+        x %= 24
+        if x == 0:
+            return "12 ص"
+        if x < 12:
+            return f"{x} ص"
+        if x == 12:
+            return "12 م"
+        return f"{x - 12} م"
+    return f"{f(h)} - {f(h + 1)}"
+
+daily_map = {x["day"]: x["count"] for x in daily}
+
+def hourly_of(d):
+    return hourly_by_day.get(d) or [0] * 24
+
+# strongest weekday x hour slots
+slots = {}
+for d, arr in hourly_by_day.items():
+    wd = datetime.date.fromisoformat(d).weekday()
+    for i, v in enumerate(arr or []):
+        slots[(wd, i)] = slots.get((wd, i), 0) + (v or 0)
+top_slots = sorted(slots.items(), key=lambda kv: -kv[1])[:3]
+insights = [f"{WD_AR[wd]} {hour_lab(hh)} — {v} زيارة" for (wd, hh), v in top_slots if v]
+
+h_now = now.hour
+alerts = []
+prev_days = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(1, 8)]
+prev_days = [d for d in prev_days if d in hourly_by_day]
+if prev_days and h_now >= 1:
+    base = sum(sum(hourly_of(d)[:h_now + 1]) for d in prev_days) / len(prev_days)
+    today_cum = sum(hourly_of(today_s)[:h_now + 1])
+    if base >= 15 and today_cum < 0.4 * base:
+        alerts.append({"level": "warn", "text": f"الزيارات النهارده لحد {h_now}:00 أقل من المعتاد: {today_cum} مقابل متوسط {round(base)} في نفس الوقت من آخر {len(prev_days)} يوم."})
+last7 = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(7)]
+last2 = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(2)]
+for eid, ed in events_daily.items():
+    if not eid.startswith("click-"):
+        continue
+    c7 = sum(ed.get(d, 0) for d in last7)
+    c2 = sum(ed.get(d, 0) for d in last2)
+    if c7 >= 5 and c2 == 0:
+        alerts.append({"level": "warn", "text": f"زرار {LABELS.get(eid, eid)} مش بيتضغط من يومين (كان {c7} ضغطة في آخر ٧ أيام). جرّب تضغطه بنفسك وتتأكد إنه شغال."})
+today_hours = hourly_of(today_s)
+if 11 <= h_now <= 23 and sum(today_hours) > 0 and sum(today_hours[max(0, h_now - 1):h_now + 1]) == 0:
+    alerts.append({"level": "bad", "text": "مفيش زيارات خالص في آخر ساعتين."})
+alerts = alerts[:4]
+
+yest = (now.date() - datetime.timedelta(days=1)).isoformat()
+p7v = [daily_map[d] for d in last7 if d in daily_map]
+avg7 = round(sum(p7v) / len(p7v)) if p7v else 0
+today_v = daily_map.get(today_s, 0)
+today_ev = {eid: ed.get(today_s, 0) for eid, ed in events_daily.items()}
+today_clicks = sum(v for k, v in today_ev.items() if k.startswith("click-"))
+today_top = max(((LABELS.get(k, k), v) for k, v in today_ev.items() if k.startswith("click-")), key=lambda x: x[1], default=None)
+conv = round(100 * today_clicks / today_v, 1) if today_v else 0
+top_h = max(range(24), key=lambda i: today_hours[i]) if today_v else None
+
+S = [f"📊 ملخص منيو الإسراء — {WD_AR[now.weekday()]} {now.day} {MON_AR[now.month - 1]}"]
+if yest in daily_map:
+    S.append(f"• الزيارات: {today_v} (أمس {daily_map[yest]}، متوسط آخر ٧ أيام {avg7})")
+else:
+    S.append(f"• الزيارات: {today_v} (متوسط آخر ٧ أيام {avg7})")
+if today_clicks:
+    S.append(f"• ضغطات الأزرار: {today_clicks} — أعلاها {today_top[0]} ({today_top[1]})")
+    S.append(f"• نسبة الضغط: {conv} من كل 100 زائر")
+else:
+    S.append("• مفيش ضغطات أزرار النهارده لحد دلوقتي")
+if today_v and top_h is not None:
+    S.append(f"• أعلى ساعة: {hour_lab(top_h)} ({today_hours[top_h]} زيارة)")
+if insights:
+    S.append("• أعلى وقت في الأسبوع: " + insights[0])
+for a in alerts[:3]:
+    S.append("⚠️ " + a["text"])
+if not alerts:
+    S.append("✅ مفيش تنبيهات")
+summary = "\n".join(S)
 
 data = {
     "generated_at": now.strftime("%Y-%m-%d %H:%M"),
+    "generated_ts": int(now.timestamp()),
+    "insights": insights,
+    "alerts": alerts,
+    "summary": summary,
     "start": START, "end": today_s,
     "today": byday.get(today_s, {}).get("daily", 0),
     "daily": daily,
