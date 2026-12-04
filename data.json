@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04 01:58",
+ "generated_at": "2026-12-04 02:02",
  "start": "2026-11-26",
  "end": "2026-12-04",
- "today": 25,
+ "today": 26,
  "daily": [
   {
    "day": "2026-11-26",
@@ -38,7 +38,7 @@
   },
   {
    "day": "2026-12-04",
-   "count": 25
+   "count": 26
   }
  ],
  "hourly_by_day": {
@@ -252,7 +252,7 @@
   ],
   "2026-12-04": [
    20,
-   5,
+   6,
    0,
    0,
    0,
@@ -342,7 +342,18 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 0
+   "2026-12-04": 1
+  },
+  "search-used": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 2,
+   "2026-12-04": 1
   },
   "click-hours": {
    "2026-11-26": 0,
@@ -365,17 +376,6 @@
    "2026-12-02": 0,
    "2026-12-03": 1,
    "2026-12-04": 1
-  },
-  "search-used": {
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 2,
-   "2026-12-04": 0
   },
   "click-facebook": {
    "2026-11-26": 0,
@@ -405,9 +405,9 @@
  },
  "presets": {
   "all": {
-   "visits": 635,
-   "clicks": 44,
-   "searches": 2,
+   "visits": 638,
+   "clicks": 45,
+   "searches": 3,
    "phone_pct": 96,
    "events": [
     {
@@ -438,7 +438,12 @@
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 2
+     "count": 3
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 3
     },
     {
      "id": "click-hours",
@@ -451,11 +456,6 @@
      "count": 2
     },
     {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 2
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -464,7 +464,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 613
+     "count": 616
     },
     {
      "label": "جوجل",
@@ -490,7 +490,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 626
+     "count": 629
     },
     {
      "label": "أمريكا",
@@ -504,7 +504,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 456
+     "count": 459
     },
     {
      "label": "iOS",
@@ -526,7 +526,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 478
+     "count": 481
     },
     {
      "label": "Safari",
@@ -536,7 +536,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 609
+     "count": 612
     },
     {
      "label": "تابلت",
@@ -549,10 +549,10 @@
    ]
   },
   "today": {
-   "visits": 0,
-   "clicks": 5,
-   "searches": 0,
-   "phone_pct": 0,
+   "visits": 1,
+   "clicks": 6,
+   "searches": 1,
+   "phone_pct": 100,
    "events": [
     {
      "id": "click-location",
@@ -570,6 +570,16 @@
      "count": 1
     },
     {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 1
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 1
+    },
+    {
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 1
@@ -580,16 +590,41 @@
      "count": 1
     }
    ],
-   "refs": [],
-   "countries": [],
-   "systems": [],
-   "browsers": [],
-   "sizes": []
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 1
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 1
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 1
+    }
+   ]
   },
   "7d": {
-   "visits": 635,
-   "clicks": 44,
-   "searches": 2,
+   "visits": 638,
+   "clicks": 45,
+   "searches": 3,
    "phone_pct": 96,
    "events": [
     {
@@ -620,7 +655,12 @@
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 2
+     "count": 3
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 3
     },
     {
      "id": "click-hours",
@@ -633,11 +673,6 @@
      "count": 2
     },
     {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 2
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -646,7 +681,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 613
+     "count": 616
     },
     {
      "label": "جوجل",
@@ -672,7 +707,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 626
+     "count": 629
     },
     {
      "label": "أمريكا",
@@ -686,7 +721,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 456
+     "count": 459
     },
     {
      "label": "iOS",
@@ -708,7 +743,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 478
+     "count": 481
     },
     {
      "label": "Safari",
@@ -718,7 +753,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 609
+     "count": 612
     },
     {
      "label": "تابلت",
@@ -731,9 +766,9 @@
    ]
   },
   "30d": {
-   "visits": 635,
-   "clicks": 44,
-   "searches": 2,
+   "visits": 638,
+   "clicks": 45,
+   "searches": 3,
    "phone_pct": 96,
    "events": [
     {
@@ -764,7 +799,12 @@
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 2
+     "count": 3
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 3
     },
     {
      "id": "click-hours",
@@ -777,11 +817,6 @@
      "count": 2
     },
     {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 2
-    },
-    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -790,7 +825,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 613
+     "count": 616
     },
     {
      "label": "جوجل",
@@ -816,7 +851,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 626
+     "count": 629
     },
     {
      "label": "أمريكا",
@@ -830,7 +865,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 456
+     "count": 459
     },
     {
      "label": "iOS",
@@ -852,7 +887,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 478
+     "count": 481
     },
     {
      "label": "Safari",
@@ -862,7 +897,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 609
+     "count": 612
     },
     {
      "label": "تابلت",
