@@ -68,6 +68,41 @@ header p{margin:0;font-size:14px;opacity:.92}
 body.light header,body.light header h1,body.light header p{color:#fff}
 body.light{--bg:#f7f2f1;--card:#fff;--line:#e6d6d5;--txt:#2a1a1c;--mut:#6b5857;--red2:#c4162d}body.light .bar{background:#eadcdb}body.light .days div.sel{background:#fbe3e6}body.light .btns a{color:#2a1a1c}body.light .custom input{color-scheme:light}body.light .hours div.sel{outline-color:#2a1a1c}body.light .cb{color:#1f6fd1}body.light .hours2 .p i.b{background:#1f6fd1}header{position:relative}#themeBtn{position:absolute;top:12px;left:12px;background:#ffffff2e;border:1px solid #ffffff66;color:#fff;border-radius:20px;padding:6px 12px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}@media print{#themeBtn{display:none}}
 body.light header,body.light header h1,body.light header p{color:#fff}
+
+/* ==== heatmap ==== */
+.hm{display:grid;grid-template-columns:42px repeat(24,1fr);gap:2px;direction:ltr;margin-top:4px;overflow:hidden}
+.hm .hh{font-size:9px;color:var(--mut);text-align:center;line-height:1;overflow:hidden}
+.hm .hw{font-size:11px;color:var(--mut);display:flex;align-items:center;justify-content:flex-end;padding-left:3px;direction:rtl;white-space:nowrap}
+.hm .c{height:13px;border-radius:3px;background:rgba(224,30,55,.07);cursor:pointer;min-width:0}
+@media(min-width:700px){.hm{grid-template-columns:52px repeat(24,1fr)}.hm .c{height:18px}.hm .hh{font-size:10.5px}}
+.hm .c.pk{outline:2px solid var(--red2)}
+body.light .hm .c.pk{outline-color:#2a1a1c}
+.hinfo2{min-height:18px;text-align:center;font-size:12.5px;color:var(--red2);margin-top:8px;font-weight:600}
+/* ==== conversion ==== */
+.cv{display:grid;grid-template-columns:1fr 88px;gap:4px 10px;align-items:center;font-size:13.5px;margin:8px 0}
+.cv .l{display:flex;align-items:center;gap:8px;min-width:0}
+.cv .l span{min-width:78px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cv .b{flex:1;height:9px;background:#2a1a1c;border-radius:6px;overflow:hidden}
+body.light .cv .b{background:#eadcdb}
+.cv .b i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--red2));border-radius:6px}
+.cv .n{text-align:left;direction:ltr;font-variant-numeric:tabular-nums;color:var(--mut);font-size:12px;white-space:nowrap}
+.cv .n b{color:var(--red2);font-size:13.5px}
+/* ==== alerts ==== */
+.al{border-radius:12px;padding:10px 12px;margin:8px 0;font-size:13.5px;line-height:1.6;border:1px solid var(--line);background:#2a1618}
+body.light .al{background:#fdeceb}
+.al.bad{border-color:var(--red);border-width:1.5px}
+/* ==== search terms ==== */
+.st{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.st span{background:#2a1a1c;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px}
+body.light .st span{background:#f7eeee}
+.st span i{font-style:normal;color:var(--red2);font-weight:800;margin-left:7px}
+.st.none span{border-color:var(--red)}
+.sub{color:var(--mut);font-size:12.5px;margin:2px 0 6px;line-height:1.6}
+/* ==== daily summary ==== */
+#sumtext{white-space:pre-wrap;font-size:13.5px;line-height:1.75;background:#2a1a1c;border:1px solid var(--line);border-radius:12px;padding:12px;direction:rtl;font-family:inherit}
+body.light #sumtext{background:#f7eeee}
+#copybtn{margin-top:10px;background:var(--red);border:none;color:#fff;border-radius:10px;padding:9px 16px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}
+@media print{#sumcard,#copybtn{display:none}}
 </style>
 </head>
 <body>
@@ -92,9 +127,13 @@ body.light header,body.light header h1,body.light header p{color:#fff}
 <div class="btns"><a id="dlpdf" href="menu-stats-report.pdf" download>⬇ تحميل PDF</a><a id="dlxls" href="menu-stats-report.xlsx" download>⬇ تحميل Excel</a></div>
 <div class="hint" id="dlhint">للفترة المخصصة: الـ PDF هيتعمل من نافذة الطباعة (اختار "حفظ كـ PDF")، والإكسيل نسخة مبسطة</div>
 <div class="kpis" id="kpis"></div>
+<div id="alertcard"></div>
+<div class="card"><h2>خريطة الأوقات <small style="color:var(--mut);font-weight:400;font-size:12px">(أي يوم وأي ساعة الزباين بتفتح المنيو)</small></h2><div class="hm" id="hm"></div><div class="hinfo2" id="hminfo">اضغط على أي مربع تشوف تفاصيله</div><div class="sub" id="hmins" style="text-align:center;margin-top:6px"></div></div>
 <div class="card"><h2 id="daystitle">الزيارات كل يوم <small style="color:var(--mut);font-weight:400;font-size:12px">(اضغط على يوم تشوف تفاصيله)</small></h2><div class="days" id="days"></div></div>
 <div class="card" id="hcard"><h2 id="hourstitle">زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hinfo" id="hinfo">اضغط على أي ساعة تشوف زياراتها</div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
 <div class="card"><h2>ضغطات الأزرار</h2><div id="events"></div></div>
+<div class="card"><h2>نسبة التحويل لكل زرار</h2><div class="sub" id="convsub"></div><div id="conv"></div></div>
+<div class="card"><h2>كلمات البحث في المنيو</h2><div id="sterms"></div></div>
 <div id="presetonly">
 <div class="card"><h2>مصادر الزيارات</h2><div id="refs"></div></div>
 <div class="cols">
@@ -105,6 +144,7 @@ body.light header,body.light header h1,body.light header p{color:#fff}
 </div>
 </div>
 <div class="card" id="customnote" style="display:none"><div class="muted">المصادر والدول والأجهزة متاحة للفترات الجاهزة بس (اليوم / ٧ أيام / ٣٠ يوم / كل الفترة)</div></div>
+<div class="card" id="sumcard"><h2>ملخص النهارده <small style="color:var(--mut);font-weight:400;font-size:12px">(جاهز للواتساب)</small></h2><div id="sumtext"></div><button id="copybtn" type="button">📋 نسخ الملخص</button></div>
 <div class="note" id="foot"></div>
 </div>
 <script>
@@ -156,6 +196,7 @@ function update(){
  document.querySelectorAll('#hours div').forEach(el=>el.onclick=()=>{document.querySelectorAll('#hours div').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');const i=+el.dataset.h;$('hinfo').textContent=`الساعة ${i}:00 - ${i+1}:00 → ${h[i]} زيارة`});
  $('hourstitle').textContent=(CUR==='today')?'زيارات النهارده حسب الساعة':(single?'زيارات يوم '+single+' حسب الساعة':'الزيارات حسب الساعة في الفترة');
  bars('events',ev);
+ renderAlerts();renderHeat(days);renderConv(ev,visitsR);renderSearch();renderSummary();
  if(CUR==='custom'){
   $('presetonly').style.display='none';$('customnote').style.display='block';
  }else{
@@ -177,6 +218,77 @@ function update(){
  document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b.dataset.r===CUR));
  $('foot').textContent=`آخر تحديث: ${D.generated_at} (بتوقيت القاهرة) • بيتحدث تلقائي كل ~15 دقيقة • زياراتك انت مش محسوبة • Eng. Nasser`;
 }
+const WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const WORDER=[6,0,1,2,3,4,5];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function hLab(h){const f=x=>{x=((x%24)+24)%24;return x===0?'12 ص':x<12?x+' ص':x===12?'12 م':(x-12)+' م'};return f(h)+' - '+f(h+1)}
+function renderAlerts(){
+ const a=(D.alerts||[]).slice();
+ if(D.generated_ts){
+  const age=Math.round(Date.now()/1000-D.generated_ts);
+  if(age>1800)a.unshift({level:'bad',text:`التحديث واقف من ${Math.round(age/60)} دقيقة (آخر تحديث ${D.generated_at}).`});
+ }
+ $('alertcard').innerHTML=a.length?('<div class="card" style="border-color:var(--red)"><h2>⚠️ تنبيهات</h2>'+a.map(x=>`<div class="al ${x.level==='bad'?'bad':''}">${esc(x.text)}</div>`).join('')+'</div>'):'';
+}
+function renderHeat(days){
+ const set=new Set(days),tot={},occ={};
+ for(const d in D.hourly_by_day){
+  if(!set.has(d))continue;
+  const w=new Date(d+'T00:00:00').getDay();occ[w]=(occ[w]||0)+1;
+  const a=D.hourly_by_day[d]||[];
+  for(let h=0;h<24;h++){const k=w+'_'+h;tot[k]=(tot[k]||0)+(a[h]||0)}
+ }
+ const vals=Object.values(tot),mx=Math.max(1,...vals);
+ let html='<div class="hw"></div>';
+ for(let h=0;h<24;h++)html+=`<div class="hh">${h%6===0?h:''}</div>`;
+ const peaks=[];
+ WORDER.forEach(w=>{
+  html+=`<div class="hw">${WD[w]}</div>`;
+  for(let h=0;h<24;h++){
+   const v=tot[w+'_'+h]||0,al=v?0.14+0.86*v/mx:0;
+   if(v)peaks.push({w,h,v});
+   html+=`<div class="c" data-w="${w}" data-h="${h}" title="${WD[w]} ${hLab(h)}: ${v}" style="${v?'background:rgba(224,30,55,'+al.toFixed(2)+')':''}"></div>`;
+  }
+ });
+ $('hm').innerHTML=html;
+ peaks.sort((a,b)=>b.v-a.v);
+ const top=peaks.slice(0,3);
+ $('hmins').innerHTML=top.length?('أعلى أوقات: '+top.map(p=>`${WD[p.w]} ${hLab(p.h)} (${p.v})`).join(' • ')):'<span class="muted">مفيش بيانات في الفترة دي</span>';
+ const pk=top[0];
+ document.querySelectorAll('#hm .c').forEach(el=>{
+  if(pk&&+el.dataset.w===pk.w&&+el.dataset.h===pk.h)el.classList.add('pk');
+  el.onclick=()=>{const w=+el.dataset.w,h=+el.dataset.h,v=tot[w+'_'+h]||0,o=occ[w]||0;
+   $('hminfo').textContent=`${WD[w]} ${hLab(h)}: ${v} زيارة`+(o>1?` (متوسط ${(v/o).toFixed(1)} في كل ${WD[w]})`:'');};
+ });
+}
+function renderConv(ev,visits){
+ const clicks=ev.filter(e=>e.id.startsWith('click-'));
+ const total=clicks.reduce((s,e)=>s+e.count,0);
+ if(!clicks.length||!visits){$('convsub').textContent='';$('conv').innerHTML='<div class="muted">مفيش ضغطات في الفترة دي</div>';return}
+ const rows=clicks.map(e=>({label:e.label,count:e.count,rate:100*e.count/visits})).sort((a,b)=>b.rate-a.rate);
+ const mr=Math.max(...rows.map(r=>r.rate));
+ $('convsub').innerHTML=`من كل 100 زائر، <b style="color:var(--red2)">${(100*total/visits).toFixed(1)}</b> ضغطوا زرار (إجمالي ${total} ضغطة من ${visits} زيارة)`;
+ $('conv').innerHTML=rows.map(r=>`<div class="cv"><div class="l"><span>${esc(r.label)}</span><div class="b"><i style="width:${Math.max(2,100*r.rate/mr)}%"></i></div></div><div class="n"><b>${r.rate.toFixed(1)}%</b> · ${r.count}</div></div>`).join('');
+}
+function renderSearch(){
+ if(CUR==='custom'){$('sterms').innerHTML='<div class="muted">اختار فترة جاهزة (اليوم / ٧ أيام / ٣٠ يوم / كل الفترة) عشان تشوف كلمات البحث</div>';return}
+ const p=D.presets[CUR]||{},terms=p.search_terms||[],none=p.search_none||[];
+ if(!terms.length&&!none.length){
+  $('sterms').innerHTML='<div class="muted">لسه مفيش كلمات بحث مسجلة.<br><span style="font-size:12px">التتبع ده بيتفعل بعد ما نضيفه في المنيو نفسه (التعديل جاهز كمعاينة ومستني موافقتك).</span></div>';return}
+ let h='';
+ if(terms.length)h+='<div class="sub">أكتر اللي بيدوروا عليه</div><div class="st">'+terms.map(t=>`<span><i>${t.count}</i>${esc(t.term)}</span>`).join('')+'</div>';
+ if(none.length)h+='<div class="sub">دوروا عليه ومش لاقيينه (دي الحاجات الناقصة في المنيو)</div><div class="st none">'+none.map(t=>`<span><i>${t.count}</i>${esc(t.term)}</span>`).join('')+'</div>';
+ $('sterms').innerHTML=h;
+}
+function renderSummary(){
+ $('sumtext').textContent=D.summary||'لسه مفيش ملخص جاهز، هيظهر مع أول تحديث للبيانات.';
+}
+$('copybtn').onclick=async()=>{
+ const t=D&&D.summary?D.summary:'';
+ try{await navigator.clipboard.writeText(t);$('copybtn').textContent='✅ اتنسخ';}
+ catch(e){const r=document.createRange();r.selectNodeContents($('sumtext'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);$('copybtn').textContent='اتحدد — اضغط نسخ';}
+ setTimeout(()=>{$('copybtn').textContent='📋 نسخ الملخص'},1800);
+};
 function loadXLSX(){return new Promise((res,rej)=>{if(window.XLSX)return res();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 async function exportXlsx(days,ev){
  try{await loadXLSX()}catch(e){alert('مش قادر يحمّل مكتبة الإكسيل، جرّب تاني');return}
