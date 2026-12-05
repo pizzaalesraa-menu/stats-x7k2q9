@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05 21:45",
- "generated_ts": 1796499959,
+ "generated_at": "2026-12-05 22:34",
+ "generated_ts": 1796502877,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 141 — أمس لحد نفس الوقت 215، ومتوسط الأيام اللي فاتت 118\n• ضغطات الأزرار: 23 — أعلاها واتساب (5)\n• نسبة الضغط: 16.3 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 147 — أمس لحد نفس الوقت 234، ومتوسط الأيام اللي فاتت 129\n• ضغطات الأزرار: 25 — أعلاها لوكيشن الفرع (6)\n• نسبة الضغط: 17.0 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-05",
- "today": 141,
+ "today": 147,
  "daily": [
   {
    "day": "2026-11-26",
@@ -50,7 +50,7 @@
   },
   {
    "day": "2026-12-05",
-   "count": 141
+   "count": 147
   }
  ],
  "hourly_by_day": {
@@ -310,8 +310,8 @@
    11,
    7,
    11,
-   8,
-   0,
+   9,
+   5,
    0
   ]
  },
@@ -362,7 +362,7 @@
    "2026-12-02": 0,
    "2026-12-03": 6,
    "2026-12-04": 7,
-   "2026-12-05": 5
+   "2026-12-05": 6
   },
   "click-branch-map": {
    "2026-11-26": 0,
@@ -374,7 +374,7 @@
    "2026-12-02": 0,
    "2026-12-03": 4,
    "2026-12-04": 5,
-   "2026-12-05": 3
+   "2026-12-05": 4
   },
   "click-reviews": {
    "2026-11-26": 0,
@@ -465,10 +465,10 @@
  },
  "presets": {
   "all": {
-   "visits": 1101,
-   "clicks": 127,
+   "visits": 1109,
+   "clicks": 129,
    "searches": 14,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "click-whatsapp",
@@ -488,7 +488,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 18
+     "count": 19
     },
     {
      "id": "search-used",
@@ -498,7 +498,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 12
+     "count": 13
     },
     {
      "id": "click-reviews",
@@ -529,7 +529,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "جوجل",
@@ -555,7 +555,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1096
+     "count": 1106
     },
     {
      "label": "أمريكا",
@@ -569,7 +569,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 818
+     "count": 828
     },
     {
      "label": "iOS",
@@ -591,7 +591,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 848
+     "count": 858
     },
     {
      "label": "Safari",
@@ -601,7 +601,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "تابلت",
@@ -628,17 +628,17 @@
     {
      "term": "كريبات",
      "count": 1
-    },
-    {
-     "term": "كر",
-     "count": 1
-    },
-    {
-     "term": "تكس",
-     "count": 1
     }
    ],
    "search_none": [
+    {
+     "term": "اغلي بيتزا",
+     "count": 1
+    },
+    {
+     "term": "اعلي اوردر بكام",
+     "count": 1
+    },
     {
      "term": "بيتزا لحمه",
      "count": 1
@@ -650,8 +650,8 @@
    ]
   },
   "today": {
-   "visits": 160,
-   "clicks": 23,
+   "visits": 170,
+   "clicks": 25,
    "searches": 8,
    "phone_pct": 96,
    "events": [
@@ -661,13 +661,13 @@
      "count": 8
     },
     {
-     "id": "click-whatsapp",
-     "label": "واتساب",
-     "count": 5
-    },
-    {
      "id": "click-location",
      "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
      "count": 5
     },
     {
@@ -676,13 +676,13 @@
      "count": 4
     },
     {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 3
-    },
-    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
+     "count": 4
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
      "count": 3
     },
     {
@@ -699,7 +699,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 155
+     "count": 165
     },
     {
      "label": "جوجل",
@@ -713,7 +713,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 158
+     "count": 168
     },
     {
      "label": "أمريكا",
@@ -723,7 +723,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 121
+     "count": 131
     },
     {
      "label": "iOS",
@@ -737,7 +737,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 127
+     "count": 137
     },
     {
      "label": "Safari",
@@ -747,7 +747,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 154
+     "count": 164
     },
     {
      "label": "كمبيوتر",
@@ -766,17 +766,17 @@
     {
      "term": "كريبات",
      "count": 1
-    },
-    {
-     "term": "كر",
-     "count": 1
-    },
-    {
-     "term": "تكس",
-     "count": 1
     }
    ],
    "search_none": [
+    {
+     "term": "اغلي بيتزا",
+     "count": 1
+    },
+    {
+     "term": "اعلي اوردر بكام",
+     "count": 1
+    },
     {
      "term": "بيتزا لحمه",
      "count": 1
@@ -788,10 +788,10 @@
    ]
   },
   "7d": {
-   "visits": 1101,
-   "clicks": 127,
+   "visits": 1109,
+   "clicks": 129,
    "searches": 14,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "click-whatsapp",
@@ -811,7 +811,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 18
+     "count": 19
     },
     {
      "id": "search-used",
@@ -821,7 +821,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 12
+     "count": 13
     },
     {
      "id": "click-reviews",
@@ -852,7 +852,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "جوجل",
@@ -878,7 +878,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1096
+     "count": 1106
     },
     {
      "label": "أمريكا",
@@ -892,7 +892,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 818
+     "count": 828
     },
     {
      "label": "iOS",
@@ -914,7 +914,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 848
+     "count": 858
     },
     {
      "label": "Safari",
@@ -924,7 +924,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "تابلت",
@@ -951,17 +951,17 @@
     {
      "term": "كريبات",
      "count": 1
-    },
-    {
-     "term": "كر",
-     "count": 1
-    },
-    {
-     "term": "تكس",
-     "count": 1
     }
    ],
    "search_none": [
+    {
+     "term": "اغلي بيتزا",
+     "count": 1
+    },
+    {
+     "term": "اعلي اوردر بكام",
+     "count": 1
+    },
     {
      "term": "بيتزا لحمه",
      "count": 1
@@ -973,10 +973,10 @@
    ]
   },
   "30d": {
-   "visits": 1101,
-   "clicks": 127,
+   "visits": 1109,
+   "clicks": 129,
    "searches": 14,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "click-whatsapp",
@@ -996,7 +996,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 18
+     "count": 19
     },
     {
      "id": "search-used",
@@ -1006,7 +1006,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 12
+     "count": 13
     },
     {
      "id": "click-reviews",
@@ -1037,7 +1037,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "جوجل",
@@ -1063,7 +1063,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1096
+     "count": 1106
     },
     {
      "label": "أمريكا",
@@ -1077,7 +1077,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 818
+     "count": 828
     },
     {
      "label": "iOS",
@@ -1099,7 +1099,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 848
+     "count": 858
     },
     {
      "label": "Safari",
@@ -1109,7 +1109,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1073
+     "count": 1083
     },
     {
      "label": "تابلت",
@@ -1136,17 +1136,17 @@
     {
      "term": "كريبات",
      "count": 1
-    },
-    {
-     "term": "كر",
-     "count": 1
-    },
-    {
-     "term": "تكس",
-     "count": 1
     }
    ],
    "search_none": [
+    {
+     "term": "اغلي بيتزا",
+     "count": 1
+    },
+    {
+     "term": "اعلي اوردر بكام",
+     "count": 1
+    },
     {
      "term": "بيتزا لحمه",
      "count": 1
