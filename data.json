@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05 10:16",
- "generated_ts": 1796458570,
+ "generated_at": "2026-12-05 10:20",
+ "generated_ts": 1796458847,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 26 — أمس لحد نفس الوقت 40، ومتوسط الأيام اللي فاتت 21\n• ضغطات الأزرار: 2 — أعلاها واتساب (2)\n• نسبة الضغط: 7.7 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 27 — أمس لحد نفس الوقت 40، ومتوسط الأيام اللي فاتت 22\n• ضغطات الأزرار: 2 — أعلاها واتساب (2)\n• نسبة الضغط: 7.4 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-05",
- "today": 26,
+ "today": 27,
  "daily": [
   {
    "day": "2026-11-26",
@@ -50,7 +50,7 @@
   },
   {
    "day": "2026-12-05",
-   "count": 26
+   "count": 27
   }
  ],
  "hourly_by_day": {
@@ -299,7 +299,7 @@
    1,
    0,
    5,
-   1,
+   2,
    0,
    0,
    0,
@@ -421,8 +421,8 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 10,
-   "2026-12-05": 0
+   "2026-12-04": 9,
+   "2026-12-05": 1
   },
   "click-hours": {
    "2026-11-26": 0,
@@ -465,7 +465,7 @@
  },
  "presets": {
   "all": {
-   "visits": 963,
+   "visits": 964,
    "clicks": 106,
    "searches": 12,
    "phone_pct": 97,
@@ -529,7 +529,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 933
+     "count": 935
     },
     {
      "label": "جوجل",
@@ -555,7 +555,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 953
+     "count": 955
     },
     {
      "label": "أمريكا",
@@ -569,7 +569,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 707
+     "count": 708
     },
     {
      "label": "iOS",
@@ -577,7 +577,7 @@
     },
     {
      "label": "Windows",
-     "count": 24
+     "count": 25
     },
     {
      "label": "Linux",
@@ -591,7 +591,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 733
+     "count": 735
     },
     {
      "label": "Safari",
@@ -601,7 +601,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 933
+     "count": 934
     },
     {
      "label": "تابلت",
@@ -609,7 +609,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 25
+     "count": 26
     }
    ],
    "search_terms": [
@@ -618,15 +618,15 @@
      "count": 2
     },
     {
+     "term": "تكس",
+     "count": 1
+    },
+    {
      "term": "بيتزا",
      "count": 1
     },
     {
      "term": "تشيكن رانش",
-     "count": 1
-    },
-    {
-     "term": "تشيلي",
      "count": 1
     }
    ],
@@ -650,21 +650,26 @@
    ]
   },
   "today": {
-   "visits": 16,
+   "visits": 18,
    "clicks": 2,
-   "searches": 0,
-   "phone_pct": 88,
+   "searches": 1,
+   "phone_pct": 83,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
      "count": 2
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 15
+     "count": 17
     },
     {
      "label": "Bing",
@@ -674,7 +679,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 15
+     "count": 17
     },
     {
      "label": "أمريكا",
@@ -684,7 +689,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 10
+     "count": 11
     },
     {
      "label": "iOS",
@@ -692,13 +697,13 @@
     },
     {
      "label": "Windows",
-     "count": 2
+     "count": 3
     }
    ],
    "browsers": [
     {
      "label": "Chrome",
-     "count": 12
+     "count": 14
     },
     {
      "label": "Safari",
@@ -708,18 +713,23 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 14
+     "count": 15
     },
     {
      "label": "كمبيوتر",
-     "count": 2
+     "count": 3
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تكس",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "7d": {
-   "visits": 963,
+   "visits": 964,
    "clicks": 106,
    "searches": 12,
    "phone_pct": 97,
@@ -783,7 +793,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 933
+     "count": 935
     },
     {
      "label": "جوجل",
@@ -809,7 +819,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 953
+     "count": 955
     },
     {
      "label": "أمريكا",
@@ -823,7 +833,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 707
+     "count": 708
     },
     {
      "label": "iOS",
@@ -831,7 +841,7 @@
     },
     {
      "label": "Windows",
-     "count": 24
+     "count": 25
     },
     {
      "label": "Linux",
@@ -845,7 +855,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 733
+     "count": 735
     },
     {
      "label": "Safari",
@@ -855,7 +865,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 933
+     "count": 934
     },
     {
      "label": "تابلت",
@@ -863,7 +873,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 25
+     "count": 26
     }
    ],
    "search_terms": [
@@ -872,15 +882,15 @@
      "count": 2
     },
     {
+     "term": "تكس",
+     "count": 1
+    },
+    {
      "term": "بيتزا",
      "count": 1
     },
     {
      "term": "تشيكن رانش",
-     "count": 1
-    },
-    {
-     "term": "تشيلي",
      "count": 1
     }
    ],
@@ -904,7 +914,7 @@
    ]
   },
   "30d": {
-   "visits": 963,
+   "visits": 964,
    "clicks": 106,
    "searches": 12,
    "phone_pct": 97,
@@ -968,7 +978,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 933
+     "count": 935
     },
     {
      "label": "جوجل",
@@ -994,7 +1004,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 953
+     "count": 955
     },
     {
      "label": "أمريكا",
@@ -1008,7 +1018,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 707
+     "count": 708
     },
     {
      "label": "iOS",
@@ -1016,7 +1026,7 @@
     },
     {
      "label": "Windows",
-     "count": 24
+     "count": 25
     },
     {
      "label": "macOS",
@@ -1030,7 +1040,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 733
+     "count": 735
     },
     {
      "label": "Safari",
@@ -1040,7 +1050,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 933
+     "count": 934
     },
     {
      "label": "تابلت",
@@ -1048,7 +1058,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 25
+     "count": 26
     }
    ],
    "search_terms": [
@@ -1057,15 +1067,15 @@
      "count": 2
     },
     {
+     "term": "تكس",
+     "count": 1
+    },
+    {
      "term": "بيتزا",
      "count": 1
     },
     {
      "term": "تشيكن رانش",
-     "count": 1
-    },
-    {
-     "term": "تشيلي",
      "count": 1
     }
    ],
