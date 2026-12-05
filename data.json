@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05 10:20",
- "generated_ts": 1796458847,
+ "generated_at": "2026-12-05 10:25",
+ "generated_ts": 1796459112,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 27 — أمس لحد نفس الوقت 40، ومتوسط الأيام اللي فاتت 22\n• ضغطات الأزرار: 2 — أعلاها واتساب (2)\n• نسبة الضغط: 7.4 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 27 — أمس لحد نفس الوقت 40، ومتوسط الأيام اللي فاتت 22\n• ضغطات الأزرار: 4 — أعلاها واتساب (3)\n• نسبة الضغط: 14.8 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-05",
  "today": 27,
@@ -326,7 +326,7 @@
    "2026-12-02": 0,
    "2026-12-03": 12,
    "2026-12-04": 16,
-   "2026-12-05": 2
+   "2026-12-05": 3
   },
   "click-hotline": {
    "2026-11-26": 0,
@@ -362,7 +362,7 @@
    "2026-12-02": 0,
    "2026-12-03": 6,
    "2026-12-04": 7,
-   "2026-12-05": 0
+   "2026-12-05": 1
   },
   "click-branch-map": {
    "2026-11-26": 0,
@@ -465,15 +465,15 @@
  },
  "presets": {
   "all": {
-   "visits": 964,
-   "clicks": 106,
+   "visits": 966,
+   "clicks": 108,
    "searches": 12,
    "phone_pct": 97,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 30
+     "count": 31
     },
     {
      "id": "click-hotline",
@@ -488,7 +488,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 13
+     "count": 14
     },
     {
      "id": "search-used",
@@ -529,7 +529,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 935
+     "count": 937
     },
     {
      "label": "جوجل",
@@ -555,7 +555,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 955
+     "count": 957
     },
     {
      "label": "أمريكا",
@@ -569,7 +569,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 708
+     "count": 710
     },
     {
      "label": "iOS",
@@ -591,7 +591,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 735
+     "count": 737
     },
     {
      "label": "Safari",
@@ -601,7 +601,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 934
+     "count": 936
     },
     {
      "label": "تابلت",
@@ -650,15 +650,20 @@
    ]
   },
   "today": {
-   "visits": 18,
-   "clicks": 2,
+   "visits": 20,
+   "clicks": 4,
    "searches": 1,
-   "phone_pct": 83,
+   "phone_pct": 85,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 2
+     "count": 3
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 1
     },
     {
      "id": "search-used",
@@ -669,7 +674,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 17
+     "count": 19
     },
     {
      "label": "Bing",
@@ -679,7 +684,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 17
+     "count": 19
     },
     {
      "label": "أمريكا",
@@ -689,7 +694,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 11
+     "count": 13
     },
     {
      "label": "iOS",
@@ -703,7 +708,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 14
+     "count": 16
     },
     {
      "label": "Safari",
@@ -713,7 +718,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 15
+     "count": 17
     },
     {
      "label": "كمبيوتر",
@@ -729,15 +734,15 @@
    "search_none": []
   },
   "7d": {
-   "visits": 964,
-   "clicks": 106,
+   "visits": 966,
+   "clicks": 108,
    "searches": 12,
    "phone_pct": 97,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 30
+     "count": 31
     },
     {
      "id": "click-hotline",
@@ -752,7 +757,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 13
+     "count": 14
     },
     {
      "id": "search-used",
@@ -793,7 +798,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 935
+     "count": 937
     },
     {
      "label": "جوجل",
@@ -819,7 +824,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 955
+     "count": 957
     },
     {
      "label": "أمريكا",
@@ -833,7 +838,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 708
+     "count": 710
     },
     {
      "label": "iOS",
@@ -855,7 +860,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 735
+     "count": 737
     },
     {
      "label": "Safari",
@@ -865,7 +870,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 934
+     "count": 936
     },
     {
      "label": "تابلت",
@@ -914,15 +919,15 @@
    ]
   },
   "30d": {
-   "visits": 964,
-   "clicks": 106,
+   "visits": 966,
+   "clicks": 108,
    "searches": 12,
    "phone_pct": 97,
    "events": [
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 30
+     "count": 31
     },
     {
      "id": "click-hotline",
@@ -937,7 +942,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 13
+     "count": 14
     },
     {
      "id": "search-used",
@@ -978,7 +983,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 935
+     "count": 937
     },
     {
      "label": "جوجل",
@@ -1004,7 +1009,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 955
+     "count": 957
     },
     {
      "label": "أمريكا",
@@ -1018,7 +1023,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 708
+     "count": 710
     },
     {
      "label": "iOS",
@@ -1040,7 +1045,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 735
+     "count": 737
     },
     {
      "label": "Safari",
@@ -1050,7 +1055,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 934
+     "count": 936
     },
     {
      "label": "تابلت",
