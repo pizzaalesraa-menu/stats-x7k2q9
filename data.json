@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05 17:33",
- "generated_ts": 1796484783,
+ "generated_at": "2026-12-05 17:37",
+ "generated_ts": 1796485057,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 98 — أمس لحد نفس الوقت 146، ومتوسط الأيام اللي فاتت 76\n• ضغطات الأزرار: 14 — أعلاها واتساب (4)\n• نسبة الضغط: 14.3 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 99 — أمس لحد نفس الوقت 146، ومتوسط الأيام اللي فاتت 77\n• ضغطات الأزرار: 15 — أعلاها واتساب (4)\n• نسبة الضغط: 15.2 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (23 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-05",
- "today": 98,
+ "today": 99,
  "daily": [
   {
    "day": "2026-11-26",
@@ -50,7 +50,7 @@
   },
   {
    "day": "2026-12-05",
-   "count": 98
+   "count": 99
   }
  ],
  "hourly_by_day": {
@@ -306,7 +306,7 @@
    7,
    23,
    9,
-   11,
+   12,
    0,
    0,
    0,
@@ -421,7 +421,7 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 7,
+   "2026-12-04": 6,
    "2026-12-05": 5
   },
   "click-hours": {
@@ -435,6 +435,18 @@
    "2026-12-03": 1,
    "2026-12-04": 1,
    "2026-12-05": 0
+  },
+  "click-facebook": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 1,
+   "2026-12-04": 0,
+   "2026-12-05": 1
   }
  },
  "labels": {
@@ -453,9 +465,9 @@
  },
  "presets": {
   "all": {
-   "visits": 1048,
-   "clicks": 117,
-   "searches": 14,
+   "visits": 1050,
+   "clicks": 119,
+   "searches": 13,
    "phone_pct": 97,
    "events": [
     {
@@ -481,7 +493,7 @@
     {
      "id": "search-used",
      "label": "البحث في المنيو",
-     "count": 14
+     "count": 13
     },
     {
      "id": "click-branch-map",
@@ -507,12 +519,17 @@
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 2
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 2
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1020
+     "count": 1022
     },
     {
      "label": "جوجل",
@@ -538,7 +555,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1041
+     "count": 1043
     },
     {
      "label": "أمريكا",
@@ -552,11 +569,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 776
+     "count": 777
     },
     {
      "label": "iOS",
-     "count": 245
+     "count": 246
     },
     {
      "label": "Windows",
@@ -574,17 +591,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 806
+     "count": 807
     },
     {
      "label": "Safari",
-     "count": 247
+     "count": 248
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1018
+     "count": 1020
     },
     {
      "label": "تابلت",
@@ -619,10 +636,6 @@
     {
      "term": "بيتزا",
      "count": 1
-    },
-    {
-     "term": "تشيكن رانش",
-     "count": 1
     }
    ],
    "search_none": [
@@ -637,8 +650,8 @@
    ]
   },
   "today": {
-   "visits": 105,
-   "clicks": 14,
+   "visits": 107,
+   "clicks": 15,
    "searches": 5,
    "phone_pct": 94,
    "events": [
@@ -676,12 +689,17 @@
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 1
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 102
+     "count": 104
     },
     {
      "label": "Bing",
@@ -695,7 +713,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 103
+     "count": 105
     },
     {
      "label": "أمريكا",
@@ -705,11 +723,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 79
+     "count": 80
     },
     {
      "label": "iOS",
-     "count": 20
+     "count": 21
     },
     {
      "label": "Windows",
@@ -719,17 +737,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 85
+     "count": 86
     },
     {
      "label": "Safari",
-     "count": 20
+     "count": 21
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 99
+     "count": 101
     },
     {
      "label": "كمبيوتر",
@@ -757,9 +775,9 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1048,
-   "clicks": 117,
-   "searches": 14,
+   "visits": 1050,
+   "clicks": 119,
+   "searches": 13,
    "phone_pct": 97,
    "events": [
     {
@@ -785,7 +803,7 @@
     {
      "id": "search-used",
      "label": "البحث في المنيو",
-     "count": 14
+     "count": 13
     },
     {
      "id": "click-branch-map",
@@ -811,12 +829,17 @@
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 2
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 2
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1020
+     "count": 1022
     },
     {
      "label": "جوجل",
@@ -842,7 +865,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1041
+     "count": 1043
     },
     {
      "label": "أمريكا",
@@ -856,11 +879,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 776
+     "count": 777
     },
     {
      "label": "iOS",
-     "count": 245
+     "count": 246
     },
     {
      "label": "Windows",
@@ -878,17 +901,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 806
+     "count": 807
     },
     {
      "label": "Safari",
-     "count": 247
+     "count": 248
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1018
+     "count": 1020
     },
     {
      "label": "تابلت",
@@ -922,10 +945,6 @@
     },
     {
      "term": "بيتزا",
-     "count": 1
-    },
-    {
-     "term": "تشيكن رانش",
      "count": 1
     }
    ],
@@ -941,9 +960,9 @@
    ]
   },
   "30d": {
-   "visits": 1048,
-   "clicks": 117,
-   "searches": 14,
+   "visits": 1050,
+   "clicks": 119,
+   "searches": 13,
    "phone_pct": 97,
    "events": [
     {
@@ -969,7 +988,7 @@
     {
      "id": "search-used",
      "label": "البحث في المنيو",
-     "count": 14
+     "count": 13
     },
     {
      "id": "click-branch-map",
@@ -995,12 +1014,17 @@
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 2
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 2
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1020
+     "count": 1022
     },
     {
      "label": "جوجل",
@@ -1026,7 +1050,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1041
+     "count": 1043
     },
     {
      "label": "أمريكا",
@@ -1040,11 +1064,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 776
+     "count": 777
     },
     {
      "label": "iOS",
-     "count": 245
+     "count": 246
     },
     {
      "label": "Windows",
@@ -1062,17 +1086,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 806
+     "count": 807
     },
     {
      "label": "Safari",
-     "count": 247
+     "count": 248
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1018
+     "count": 1020
     },
     {
      "label": "تابلت",
@@ -1106,10 +1130,6 @@
     },
     {
      "term": "بيتزا",
-     "count": 1
-    },
-    {
-     "term": "تشيكن رانش",
      "count": 1
     }
    ],
