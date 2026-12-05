@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05 12:34",
- "generated_ts": 1796466862,
+ "generated_at": "2026-12-05 12:38",
+ "generated_ts": 1796467137,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 38 — أمس لحد نفس الوقت 54، ومتوسط الأيام اللي فاتت 30\n• ضغطات الأزرار: 9 — أعلاها واتساب (3)\n• نسبة الضغط: 23.7 من كل 100 زائر\n• أعلى ساعة: 10 ص - 11 ص (9 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — السبت 5 ديسمبر\n• الزيارات: 39 — أمس لحد نفس الوقت 54، ومتوسط الأيام اللي فاتت 30\n• ضغطات الأزرار: 9 — أعلاها واتساب (3)\n• نسبة الضغط: 23.1 من كل 100 زائر\n• أعلى ساعة: 10 ص - 11 ص (9 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-05",
- "today": 38,
+ "today": 39,
  "daily": [
   {
    "day": "2026-11-26",
@@ -50,7 +50,7 @@
   },
   {
    "day": "2026-12-05",
-   "count": 38
+   "count": 39
   }
  ],
  "hourly_by_day": {
@@ -301,7 +301,7 @@
    5,
    9,
    2,
-   2,
+   3,
    0,
    0,
    0,
@@ -465,7 +465,7 @@
  },
  "presets": {
   "all": {
-   "visits": 982,
+   "visits": 983,
    "clicks": 113,
    "searches": 12,
    "phone_pct": 97,
@@ -537,7 +537,7 @@
     },
     {
      "label": "Bing",
-     "count": 5
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -559,7 +559,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 10
+     "count": 11
     },
     {
      "label": "إيطاليا",
@@ -577,7 +577,7 @@
     },
     {
      "label": "Windows",
-     "count": 26
+     "count": 27
     },
     {
      "label": "Linux",
@@ -591,7 +591,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 753
+     "count": 754
     },
     {
      "label": "Safari",
@@ -609,7 +609,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 27
+     "count": 28
     }
    ],
    "search_terms": [
@@ -650,10 +650,10 @@
    ]
   },
   "today": {
-   "visits": 37,
+   "visits": 38,
    "clicks": 9,
    "searches": 2,
-   "phone_pct": 89,
+   "phone_pct": 87,
    "events": [
     {
      "id": "click-whatsapp",
@@ -688,7 +688,7 @@
     },
     {
      "label": "Bing",
-     "count": 1
+     "count": 2
     }
    ],
    "countries": [
@@ -698,7 +698,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 1
+     "count": 2
     }
    ],
    "systems": [
@@ -712,13 +712,13 @@
     },
     {
      "label": "Windows",
-     "count": 4
+     "count": 5
     }
    ],
    "browsers": [
     {
      "label": "Chrome",
-     "count": 32
+     "count": 33
     },
     {
      "label": "Safari",
@@ -732,7 +732,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 4
+     "count": 5
     }
    ],
    "search_terms": [
@@ -748,7 +748,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 982,
+   "visits": 983,
    "clicks": 113,
    "searches": 12,
    "phone_pct": 97,
@@ -820,7 +820,7 @@
     },
     {
      "label": "Bing",
-     "count": 5
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -842,7 +842,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 10
+     "count": 11
     },
     {
      "label": "إيطاليا",
@@ -860,7 +860,7 @@
     },
     {
      "label": "Windows",
-     "count": 26
+     "count": 27
     },
     {
      "label": "Linux",
@@ -874,7 +874,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 753
+     "count": 754
     },
     {
      "label": "Safari",
@@ -892,7 +892,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 27
+     "count": 28
     }
    ],
    "search_terms": [
@@ -933,7 +933,7 @@
    ]
   },
   "30d": {
-   "visits": 982,
+   "visits": 983,
    "clicks": 113,
    "searches": 12,
    "phone_pct": 97,
@@ -1005,7 +1005,7 @@
     },
     {
      "label": "Bing",
-     "count": 5
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -1027,7 +1027,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 10
+     "count": 11
     },
     {
      "label": "إيطاليا",
@@ -1045,7 +1045,7 @@
     },
     {
      "label": "Windows",
-     "count": 26
+     "count": 27
     },
     {
      "label": "macOS",
@@ -1059,7 +1059,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 753
+     "count": 754
     },
     {
      "label": "Safari",
@@ -1077,7 +1077,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 27
+     "count": 28
     }
    ],
    "search_terms": [
