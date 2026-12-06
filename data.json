@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06 23:17",
- "generated_ts": 1796591850,
+ "generated_at": "2026-12-06 23:22",
+ "generated_ts": 1796592132,
  "insights": [
   "الأحد 7 م - 8 م — 37 زيارة",
   "الخميس 5 م - 6 م — 28 زيارة",
@@ -902,7 +902,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1364
+     "count": 1367
     },
     {
      "label": "جوجل",
@@ -928,7 +928,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1393
+     "count": 1396
     },
     {
      "label": "أمريكا",
@@ -946,11 +946,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1060
+     "count": 1062
     },
     {
      "label": "iOS",
-     "count": 311
+     "count": 312
     },
     {
      "label": "Windows",
@@ -968,17 +968,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1090
+     "count": 1092
     },
     {
      "label": "Safari",
-     "count": 313
+     "count": 314
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1367
+     "count": 1370
     },
     {
      "label": "تابلت",
@@ -1023,7 +1023,7 @@
    ]
   },
   "30d": {
-   "visits": 1398,
+   "visits": 1401,
    "clicks": 189,
    "searches": 13,
    "phone_pct": 98,
@@ -1092,7 +1092,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1367
+     "count": 1370
     },
     {
      "label": "جوجل",
@@ -1118,7 +1118,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1395
+     "count": 1398
     },
     {
      "label": "أمريكا",
@@ -1136,11 +1136,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1060
+     "count": 1062
     },
     {
      "label": "iOS",
-     "count": 312
+     "count": 313
     },
     {
      "label": "Windows",
@@ -1158,17 +1158,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1094
+     "count": 1096
     },
     {
      "label": "Safari",
-     "count": 314
+     "count": 315
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1368
+     "count": 1371
     },
     {
      "label": "تابلت",
