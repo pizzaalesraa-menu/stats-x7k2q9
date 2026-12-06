@@ -13,7 +13,7 @@ def get(p, start, extra=""):
     r = urllib.request.Request(f"{B}/{p}?{q}", headers={"Authorization": "Bearer " + T, "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(r, timeout=30))
 
-LABELS = {"click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك"}
+LABELS = {"click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","click-credit-whatsapp":"واتساب (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك"}
 RN = {"":"مباشر / غير معروف","Google":"جوجل","www.bing.com":"Bing","search-dra.dt.dbankcloud.com":"بحث هواوي","www.facebook.com":"فيسبوك","www.petalsearch.com":"Petal"}
 CN = {"Egypt":"مصر","United States":"أمريكا","Italy":"إيطاليا"}
 SZ = {"phone":"موبايل","tablet":"تابلت","desktop":"كمبيوتر","desktophd":"كمبيوتر HD","unknown":"غير معروف"}
@@ -169,15 +169,53 @@ if prev_days and h_now >= 1:
     today_cum = sum(hourly_of(today_s)[:h_now + 1])
     if base >= 15 and today_cum < 0.4 * base:
         alerts.append({"level": "warn", "text": f"الزيارات النهارده لحد {h_now}:00 أقل من المعتاد: {today_cum} مقابل متوسط {round(base)} في نفس الوقت من آخر {len(prev_days)} يوم."})
+# --- button_alerts: زرار اتقفل خالص؟ أيام كاملة بس، ومقارنة بعدد الزيارات ---
+def button_alerts(events_daily, daily_map, days, today_s):
+    """A button that normally gets real clicks but records none for a run of
+    complete days (today never counts, it is still running). The bar is the
+    number of clicks we expected over that run at the same traffic, so a rare
+    bottom-of-page button needs a much longer silence than WhatsApp or the
+    hotline before it is worth a warning."""
+    MIN_STREAK = 3         # complete days in a row with zero clicks
+    BASE_DAYS = 14         # how far back the button's normal rate is measured
+    MIN_BASE_DAYS = 2      # need at least this much history before judging
+    MIN_BASE_VISITS = 100  # ...and at least this much traffic in it
+    MIN_EXPECTED = 10      # expected clicks over the silent run before silence means anything
+    tracked_from = min((d for ed in events_daily.values() for d, c in ed.items() if c), default=None)
+    if tracked_from is None:
+        return []
+    complete = [d for d in days if tracked_from <= d < today_s]
+    hits = []
+    for eid in sorted(events_daily):
+        if not eid.startswith("click-"):
+            continue
+        ed = events_daily[eid]
+        streak = 0
+        for d in reversed(complete):
+            if ed.get(d, 0) > 0:
+                break
+            streak += 1
+        if streak < MIN_STREAK:
+            continue
+        silent_days = complete[-streak:]
+        base_days = complete[:-streak][-BASE_DAYS:]
+        if len(base_days) < MIN_BASE_DAYS:
+            continue
+        base_visits = sum(daily_map.get(d, 0) for d in base_days)
+        base_clicks = sum(ed.get(d, 0) for d in base_days)
+        if base_visits < MIN_BASE_VISITS or base_clicks == 0:
+            continue
+        silent_visits = sum(daily_map.get(d, 0) for d in silent_days)
+        expected = base_clicks / base_visits * silent_visits
+        if expected < MIN_EXPECTED:
+            continue
+        hits.append((expected, {"level": "warn", "text": f"زرار {LABELS.get(eid, eid)} من غير ولا ضغطة من {streak} أيام كاملة، والطبيعي إنه يتضغط حوالي {round(expected)} مرة في نفس عدد الزيارات. جرّب تضغطه بنفسك وتتأكد إنه شغال."}))
+    hits.sort(key=lambda x: -x[0])   # الأهم (أكبر فرق عن المتوقع) الأول
+    return [h[1] for h in hits]
+# --- end button_alerts ---
+
 last7 = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(7)]
-last2 = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(2)]
-for eid, ed in events_daily.items():
-    if not eid.startswith("click-"):
-        continue
-    c7 = sum(ed.get(d, 0) for d in last7)
-    c2 = sum(ed.get(d, 0) for d in last2)
-    if c7 >= 5 and c2 == 0:
-        alerts.append({"level": "warn", "text": f"زرار {LABELS.get(eid, eid)} مش بيتضغط من يومين (كان {c7} ضغطة في آخر ٧ أيام). جرّب تضغطه بنفسك وتتأكد إنه شغال."})
+alerts.extend(button_alerts(events_daily, daily_map, days, today_s))
 today_hours = hourly_of(today_s)
 if 11 <= h_now <= 23 and sum(today_hours) > 0 and sum(today_hours[max(0, h_now - 1):h_now + 1]) == 0:
     alerts.append({"level": "bad", "text": "مفيش زيارات خالص في آخر ساعتين."})
