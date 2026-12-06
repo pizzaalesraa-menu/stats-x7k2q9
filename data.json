@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06 17:41",
- "generated_ts": 1796571717,
+ "generated_at": "2026-12-06 17:46",
+ "generated_ts": 1796572004,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأحد 6 ديسمبر\n• الزيارات: 105 — أمس لحد نفس الوقت 104، ومتوسط الأيام اللي فاتت 92\n• ضغطات الأزرار: 22 — أعلاها لوكيشن الفرع (6)\n• نسبة الضغط: 21.0 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (17 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأحد 6 ديسمبر\n• الزيارات: 105 — أمس لحد نفس الوقت 104، ومتوسط الأيام اللي فاتت 92\n• ضغطات الأزرار: 25 — أعلاها لوكيشن الفرع (7)\n• نسبة الضغط: 23.8 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (17 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-06",
  "today": 105,
@@ -370,7 +370,7 @@
    "2026-12-03": 6,
    "2026-12-04": 7,
    "2026-12-05": 6,
-   "2026-12-06": 6
+   "2026-12-06": 7
   },
   "click-website": {
    "2026-11-26": 0,
@@ -383,7 +383,7 @@
    "2026-12-03": 5,
    "2026-12-04": 12,
    "2026-12-05": 3,
-   "2026-12-06": 5
+   "2026-12-06": 6
   },
   "click-hotline": {
    "2026-11-26": 0,
@@ -409,7 +409,7 @@
    "2026-12-03": 4,
    "2026-12-04": 5,
    "2026-12-05": 4,
-   "2026-12-06": 3
+   "2026-12-06": 4
   },
   "click-reviews": {
    "2026-11-26": 0,
@@ -460,8 +460,8 @@
    "2026-12-02": 0,
    "2026-12-03": 2,
    "2026-12-04": 4,
-   "2026-12-05": 8,
-   "2026-12-06": 0
+   "2026-12-05": 7,
+   "2026-12-06": 1
   },
   "click-hours": {
    "2026-11-26": 0,
@@ -507,8 +507,8 @@
  },
  "presets": {
   "all": {
-   "visits": 1247,
-   "clicks": 152,
+   "visits": 1250,
+   "clicks": 155,
    "searches": 14,
    "phone_pct": 98,
    "events": [
@@ -520,12 +520,12 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-hotline",
@@ -535,7 +535,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 16
+     "count": 17
     },
     {
      "id": "search-used",
@@ -571,7 +571,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1220
+     "count": 1224
     },
     {
      "label": "جوجل",
@@ -597,7 +597,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1243
+     "count": 1247
     },
     {
      "label": "أمريكا",
@@ -615,11 +615,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 934
+     "count": 936
     },
     {
      "label": "iOS",
-     "count": 286
+     "count": 288
     },
     {
      "label": "Windows",
@@ -637,17 +637,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 968
+     "count": 970
     },
     {
      "label": "Safari",
-     "count": 288
+     "count": 290
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1217
+     "count": 1221
     },
     {
      "label": "تابلت",
@@ -672,7 +672,7 @@
      "count": 2
     },
     {
-     "term": "كريبات",
+     "term": "هوت",
      "count": 1
     }
    ],
@@ -696,20 +696,25 @@
    ]
   },
   "today": {
-   "visits": 111,
-   "clicks": 22,
-   "searches": 0,
-   "phone_pct": 96,
+   "visits": 115,
+   "clicks": 25,
+   "searches": 1,
+   "phone_pct": 97,
    "events": [
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 6
+     "count": 7
     },
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 5
+     "count": 6
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 4
     },
     {
      "id": "click-reviews",
@@ -722,26 +727,26 @@
      "count": 3
     },
     {
-     "id": "click-branch-map",
-     "label": "خريطة الفروع",
-     "count": 3
-    },
-    {
      "id": "click-whatsapp",
      "label": "واتساب",
+     "count": 1
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
      "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 111
+     "count": 115
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 110
+     "count": 114
     },
     {
      "label": "Sweden",
@@ -751,11 +756,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 85
+     "count": 87
     },
     {
      "label": "iOS",
-     "count": 22
+     "count": 24
     },
     {
      "label": "Windows",
@@ -765,29 +770,34 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 89
+     "count": 91
     },
     {
      "label": "Safari",
-     "count": 22
+     "count": 24
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 107
+     "count": 111
     },
     {
      "label": "كمبيوتر",
      "count": 4
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "هوت",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "7d": {
-   "visits": 1242,
-   "clicks": 152,
+   "visits": 1245,
+   "clicks": 155,
    "searches": 14,
    "phone_pct": 98,
    "events": [
@@ -799,12 +809,12 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-hotline",
@@ -814,7 +824,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 16
+     "count": 17
     },
     {
      "id": "search-used",
@@ -850,7 +860,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1217
+     "count": 1221
     },
     {
      "label": "جوجل",
@@ -876,7 +886,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1241
+     "count": 1245
     },
     {
      "label": "أمريكا",
@@ -894,11 +904,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 934
+     "count": 936
     },
     {
      "label": "iOS",
-     "count": 285
+     "count": 287
     },
     {
      "label": "Windows",
@@ -916,17 +926,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 964
+     "count": 966
     },
     {
      "label": "Safari",
-     "count": 287
+     "count": 289
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1216
+     "count": 1220
     },
     {
      "label": "تابلت",
@@ -951,7 +961,7 @@
      "count": 2
     },
     {
-     "term": "كريبات",
+     "term": "هوت",
      "count": 1
     }
    ],
@@ -975,8 +985,8 @@
    ]
   },
   "30d": {
-   "visits": 1247,
-   "clicks": 152,
+   "visits": 1250,
+   "clicks": 155,
    "searches": 14,
    "phone_pct": 98,
    "events": [
@@ -988,12 +998,12 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 25
+     "count": 26
     },
     {
      "id": "click-hotline",
@@ -1003,7 +1013,7 @@
     {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
-     "count": 16
+     "count": 17
     },
     {
      "id": "search-used",
@@ -1039,7 +1049,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1220
+     "count": 1224
     },
     {
      "label": "جوجل",
@@ -1065,7 +1075,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1243
+     "count": 1247
     },
     {
      "label": "أمريكا",
@@ -1083,11 +1093,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 934
+     "count": 936
     },
     {
      "label": "iOS",
-     "count": 286
+     "count": 288
     },
     {
      "label": "Windows",
@@ -1105,17 +1115,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 968
+     "count": 970
     },
     {
      "label": "Safari",
-     "count": 288
+     "count": 290
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1217
+     "count": 1221
     },
     {
      "label": "تابلت",
@@ -1140,7 +1150,7 @@
      "count": 2
     },
     {
-     "term": "كريبات",
+     "term": "هوت",
      "count": 1
     }
    ],
