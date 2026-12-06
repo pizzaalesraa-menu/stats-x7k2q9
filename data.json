@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-06 17:37",
- "generated_ts": 1796571449,
+ "generated_at": "2026-12-06 17:41",
+ "generated_ts": 1796571717,
  "insights": [
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة",
   "الخميس 4 م - 5 م — 25 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأحد 6 ديسمبر\n• الزيارات: 102 — أمس لحد نفس الوقت 104، ومتوسط الأيام اللي فاتت 91\n• ضغطات الأزرار: 22 — أعلاها لوكيشن الفرع (6)\n• نسبة الضغط: 21.6 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (17 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأحد 6 ديسمبر\n• الزيارات: 105 — أمس لحد نفس الوقت 104، ومتوسط الأيام اللي فاتت 92\n• ضغطات الأزرار: 22 — أعلاها لوكيشن الفرع (6)\n• نسبة الضغط: 21.0 من كل 100 زائر\n• أعلى ساعة: 3 م - 4 م (17 زيارة)\n• أعلى وقت في الأسبوع: الخميس 5 م - 6 م — 28 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-06",
- "today": 102,
+ "today": 105,
  "daily": [
   {
    "day": "2026-11-26",
@@ -54,7 +54,7 @@
   },
   {
    "day": "2026-12-06",
-   "count": 102
+   "count": 105
   }
  ],
  "hourly_by_day": {
@@ -336,7 +336,7 @@
    8,
    17,
    14,
-   10,
+   13,
    0,
    0,
    0,
@@ -507,7 +507,7 @@
  },
  "presets": {
   "all": {
-   "visits": 1244,
+   "visits": 1247,
    "clicks": 152,
    "searches": 14,
    "phone_pct": 98,
@@ -571,7 +571,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1217
+     "count": 1220
     },
     {
      "label": "جوجل",
@@ -597,7 +597,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1240
+     "count": 1243
     },
     {
      "label": "أمريكا",
@@ -615,15 +615,15 @@
    "systems": [
     {
      "label": "Android",
-     "count": 933
+     "count": 934
     },
     {
      "label": "iOS",
-     "count": 285
+     "count": 286
     },
     {
      "label": "Windows",
-     "count": 31
+     "count": 32
     },
     {
      "label": "Linux",
@@ -637,17 +637,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 966
+     "count": 968
     },
     {
      "label": "Safari",
-     "count": 287
+     "count": 288
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1215
+     "count": 1217
     },
     {
      "label": "تابلت",
@@ -655,7 +655,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 32
+     "count": 33
     }
    ],
    "search_terms": [
@@ -696,10 +696,10 @@
    ]
   },
   "today": {
-   "visits": 108,
+   "visits": 111,
    "clicks": 22,
    "searches": 0,
-   "phone_pct": 97,
+   "phone_pct": 96,
    "events": [
     {
      "id": "click-location",
@@ -735,13 +735,13 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 108
+     "count": 111
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 107
+     "count": 110
     },
     {
      "label": "Sweden",
@@ -751,231 +751,42 @@
    "systems": [
     {
      "label": "Android",
-     "count": 84
+     "count": 85
     },
     {
      "label": "iOS",
-     "count": 21
+     "count": 22
     },
     {
      "label": "Windows",
-     "count": 3
+     "count": 4
     }
    ],
    "browsers": [
     {
      "label": "Chrome",
-     "count": 87
+     "count": 89
     },
     {
      "label": "Safari",
-     "count": 21
+     "count": 22
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 105
+     "count": 107
     },
     {
      "label": "كمبيوتر",
-     "count": 3
+     "count": 4
     }
    ],
    "search_terms": [],
    "search_none": []
   },
   "7d": {
-   "visits": 1239,
-   "clicks": 152,
-   "searches": 14,
-   "phone_pct": 98,
-   "events": [
-    {
-     "id": "click-whatsapp",
-     "label": "واتساب",
-     "count": 35
-    },
-    {
-     "id": "click-location",
-     "label": "لوكيشن الفرع",
-     "count": 25
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 25
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 24
-    },
-    {
-     "id": "click-branch-map",
-     "label": "خريطة الفروع",
-     "count": 16
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 14
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
-     "count": 13
-    },
-    {
-     "id": "click-credit-whatsapp",
-     "label": "واتساب (كارت المنيو)",
-     "count": 6
-    },
-    {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 4
-    },
-    {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 2
-    },
-    {
-     "id": "click-facebook",
-     "label": "فيسبوك",
-     "count": 2
-    }
-   ],
-   "refs": [
-    {
-     "label": "مباشر / غير معروف",
-     "count": 1214
-    },
-    {
-     "label": "جوجل",
-     "count": 23
-    },
-    {
-     "label": "Bing",
-     "count": 5
-    },
-    {
-     "label": "بحث هواوي",
-     "count": 3
-    },
-    {
-     "label": "فيسبوك",
-     "count": 2
-    },
-    {
-     "label": "Petal",
-     "count": 1
-    }
-   ],
-   "countries": [
-    {
-     "label": "مصر",
-     "count": 1238
-    },
-    {
-     "label": "أمريكا",
-     "count": 8
-    },
-    {
-     "label": "إيطاليا",
-     "count": 1
-    },
-    {
-     "label": "Sweden",
-     "count": 1
-    }
-   ],
-   "systems": [
-    {
-     "label": "Android",
-     "count": 933
-    },
-    {
-     "label": "iOS",
-     "count": 284
-    },
-    {
-     "label": "Windows",
-     "count": 28
-    },
-    {
-     "label": "macOS",
-     "count": 2
-    },
-    {
-     "label": "Linux",
-     "count": 1
-    }
-   ],
-   "browsers": [
-    {
-     "label": "Chrome",
-     "count": 962
-    },
-    {
-     "label": "Safari",
-     "count": 286
-    }
-   ],
-   "sizes": [
-    {
-     "label": "موبايل",
-     "count": 1214
-    },
-    {
-     "label": "تابلت",
-     "count": 6
-    },
-    {
-     "label": "كمبيوتر",
-     "count": 28
-    }
-   ],
-   "search_terms": [
-    {
-     "term": "كريب",
-     "count": 2
-    },
-    {
-     "term": "بيتزا",
-     "count": 2
-    },
-    {
-     "term": "تش",
-     "count": 2
-    },
-    {
-     "term": "كريبات",
-     "count": 1
-    }
-   ],
-   "search_none": [
-    {
-     "term": "اغلي بيتزا",
-     "count": 1
-    },
-    {
-     "term": "اعلي اوردر بكام",
-     "count": 1
-    },
-    {
-     "term": "بيتزا لحمه",
-     "count": 1
-    },
-    {
-     "term": "بيتزا فراخ",
-     "count": 1
-    }
-   ]
-  },
-  "30d": {
-   "visits": 1244,
+   "visits": 1242,
    "clicks": 152,
    "searches": 14,
    "phone_pct": 98,
@@ -1043,6 +854,195 @@
     },
     {
      "label": "جوجل",
+     "count": 23
+    },
+    {
+     "label": "Bing",
+     "count": 5
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 3
+    },
+    {
+     "label": "فيسبوك",
+     "count": 2
+    },
+    {
+     "label": "Petal",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 1241
+    },
+    {
+     "label": "أمريكا",
+     "count": 8
+    },
+    {
+     "label": "إيطاليا",
+     "count": 1
+    },
+    {
+     "label": "Sweden",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 934
+    },
+    {
+     "label": "iOS",
+     "count": 285
+    },
+    {
+     "label": "Windows",
+     "count": 29
+    },
+    {
+     "label": "macOS",
+     "count": 2
+    },
+    {
+     "label": "Linux",
+     "count": 1
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 964
+    },
+    {
+     "label": "Safari",
+     "count": 287
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 1216
+    },
+    {
+     "label": "تابلت",
+     "count": 6
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 29
+    }
+   ],
+   "search_terms": [
+    {
+     "term": "كريب",
+     "count": 2
+    },
+    {
+     "term": "بيتزا",
+     "count": 2
+    },
+    {
+     "term": "تش",
+     "count": 2
+    },
+    {
+     "term": "كريبات",
+     "count": 1
+    }
+   ],
+   "search_none": [
+    {
+     "term": "اغلي بيتزا",
+     "count": 1
+    },
+    {
+     "term": "اعلي اوردر بكام",
+     "count": 1
+    },
+    {
+     "term": "بيتزا لحمه",
+     "count": 1
+    },
+    {
+     "term": "بيتزا فراخ",
+     "count": 1
+    }
+   ]
+  },
+  "30d": {
+   "visits": 1247,
+   "clicks": 152,
+   "searches": 14,
+   "phone_pct": 98,
+   "events": [
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 35
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 25
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 25
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 24
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 16
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 14
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 13
+    },
+    {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
+     "count": 6
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 4
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 2
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 2
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 1220
+    },
+    {
+     "label": "جوجل",
      "count": 24
     },
     {
@@ -1065,7 +1065,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1240
+     "count": 1243
     },
     {
      "label": "أمريكا",
@@ -1083,15 +1083,15 @@
    "systems": [
     {
      "label": "Android",
-     "count": 933
+     "count": 934
     },
     {
      "label": "iOS",
-     "count": 285
+     "count": 286
     },
     {
      "label": "Windows",
-     "count": 31
+     "count": 32
     },
     {
      "label": "macOS",
@@ -1105,17 +1105,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 966
+     "count": 968
     },
     {
      "label": "Safari",
-     "count": 287
+     "count": 288
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1215
+     "count": 1217
     },
     {
      "label": "تابلت",
@@ -1123,7 +1123,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 32
+     "count": 33
     }
    ],
    "search_terms": [
