@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-07 21:10",
- "generated_ts": 1796670659,
+ "generated_at": "2026-12-07 22:28",
+ "generated_ts": 1796675295,
  "insights": [
   "الأحد 7 م - 8 م — 37 زيارة",
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الاثنين 7 ديسمبر\n• الزيارات: 200 — أمس لحد نفس الوقت 199، ومتوسط الأيام اللي فاتت 174\n• ضغطات الأزرار: 45 — أعلاها التقييمات (16)\n• نسبة الضغط: 22.5 من كل 100 زائر\n• الفيديو: 17 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 0 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 3 مرة\n• أعلى ساعة: 8 م - 9 م (22 زيارة)\n• أعلى وقت في الأسبوع: الأحد 7 م - 8 م — 37 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الاثنين 7 ديسمبر\n• الزيارات: 229 — أمس لحد نفس الوقت 217، ومتوسط الأيام اللي فاتت 191\n• ضغطات الأزرار: 47 — أعلاها التقييمات (16)\n• نسبة الضغط: 20.5 من كل 100 زائر\n• الفيديو: 22 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 0 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 8 م - 9 م (22 زيارة)\n• أعلى وقت في الأسبوع: الأحد 7 م - 8 م — 37 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-07",
- "today": 200,
+ "today": 229,
  "daily": [
   {
    "day": "2026-11-26",
@@ -58,7 +58,7 @@
   },
   {
    "day": "2026-12-07",
-   "count": 200
+   "count": 229
   }
  ],
  "hourly_by_day": {
@@ -370,8 +370,8 @@
    17,
    18,
    22,
-   1,
-   0,
+   19,
+   11,
    0
   ]
  },
@@ -430,7 +430,7 @@
    "2026-12-04": 7,
    "2026-12-05": 6,
    "2026-12-06": 10,
-   "2026-12-07": 4
+   "2026-12-07": 6
   },
   "click-hotline": {
    "2026-11-26": 0,
@@ -446,6 +446,20 @@
    "2026-12-06": 7,
    "2026-12-07": 3
   },
+  "video-play": {
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 0,
+   "2026-12-04": 0,
+   "2026-12-05": 0,
+   "2026-12-06": 0,
+   "2026-12-07": 22
+  },
   "click-branch-map": {
    "2026-11-26": 0,
    "2026-11-27": 0,
@@ -459,20 +473,6 @@
    "2026-12-05": 4,
    "2026-12-06": 6,
    "2026-12-07": 1
-  },
-  "video-play": {
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 0,
-   "2026-12-04": 0,
-   "2026-12-05": 0,
-   "2026-12-06": 0,
-   "2026-12-07": 17
   },
   "click-credit-whatsapp": {
    "2026-11-26": 0,
@@ -528,7 +528,7 @@
    "2026-12-04": 0,
    "2026-12-05": 0,
    "2026-12-06": 0,
-   "2026-12-07": 3
+   "2026-12-07": 4
   },
   "click-tiktok": {
    "2026-11-26": 0,
@@ -593,16 +593,16 @@
  },
  "app": {
   "installs_today": 0,
-  "opens_today": 3,
+  "opens_today": 4,
   "installs_total": 0,
-  "opens_total": 3,
+  "opens_total": 4,
   "first_day": "2026-12-07",
   "note": "التثبيت بيتحسب لما المتصفح يخلّص تثبيت الأيقونة، والفتح بيتحسب لما المنيو يتفتح من الأيقونة نفسها. العدّ بدأ 7 ديسمبر 2026، فأي تثبيت قبل كده مش محسوب."
  },
  "presets": {
   "all": {
-   "visits": 1677,
-   "clicks": 237,
+   "visits": 1714,
+   "clicks": 239,
    "searches": 11,
    "phone_pct": 97,
    "events": [
@@ -624,7 +624,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 33
+     "count": 35
     },
     {
      "id": "click-hotline",
@@ -632,14 +632,14 @@
      "count": 31
     },
     {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 22
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 20
-    },
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 17
     },
     {
      "id": "search-used",
@@ -664,7 +664,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-tiktok",
@@ -680,7 +680,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1640
+     "count": 1674
     },
     {
      "label": "جوجل",
@@ -688,11 +688,11 @@
     },
     {
      "label": "Bing",
-     "count": 7
+     "count": 9
     },
     {
      "label": "App",
-     "count": 5
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -710,11 +710,15 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1673
+     "count": 1706
     },
     {
      "label": "أمريكا",
-     "count": 16
+     "count": 19
+    },
+    {
+     "label": "United Kingdom",
+     "count": 1
     },
     {
      "label": "إيطاليا",
@@ -728,15 +732,15 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1261
+     "count": 1284
     },
     {
      "label": "iOS",
-     "count": 375
+     "count": 386
     },
     {
      "label": "Windows",
-     "count": 51
+     "count": 54
     },
     {
      "label": "Linux",
@@ -750,11 +754,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1314
+     "count": 1340
     },
     {
      "label": "Safari",
-     "count": 376
+     "count": 387
     },
     {
      "label": "",
@@ -764,7 +768,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1632
+     "count": 1666
     },
     {
      "label": "تابلت",
@@ -772,7 +776,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 52
+     "count": 55
     }
    ],
    "search_terms": [
@@ -800,15 +804,15 @@
    "search_none": []
   },
   "today": {
-   "visits": 224,
-   "clicks": 45,
+   "visits": 261,
+   "clicks": 47,
    "searches": 1,
    "phone_pct": 93,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 17
+     "count": 22
     },
     {
      "id": "click-reviews",
@@ -828,16 +832,16 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
+     "count": 6
+    },
+    {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
      "count": 4
     },
     {
      "id": "click-hotline",
      "label": "الخط الساخن",
-     "count": 3
-    },
-    {
-     "id": "app-open",
-     "label": "فتح المنيو من الأيقونة",
      "count": 3
     },
     {
@@ -879,49 +883,57 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 218
+     "count": 252
     },
     {
      "label": "App",
-     "count": 4
+     "count": 5
     },
     {
      "label": "جوجل",
+     "count": 2
+    },
+    {
+     "label": "Bing",
      "count": 2
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 223
+     "count": 256
     },
     {
      "label": "أمريكا",
+     "count": 4
+    },
+    {
+     "label": "United Kingdom",
      "count": 1
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 157
+     "count": 180
     },
     {
      "label": "iOS",
-     "count": 51
+     "count": 62
     },
     {
      "label": "Windows",
-     "count": 16
+     "count": 19
     }
    ],
    "browsers": [
     {
      "label": "Chrome",
-     "count": 173
+     "count": 199
     },
     {
      "label": "Safari",
-     "count": 50
+     "count": 61
     },
     {
      "label": "",
@@ -931,11 +943,11 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 208
+     "count": 242
     },
     {
      "label": "كمبيوتر",
-     "count": 16
+     "count": 19
     }
    ],
    "search_terms": [
@@ -947,8 +959,8 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1662,
-   "clicks": 237,
+   "visits": 1699,
+   "clicks": 239,
    "searches": 11,
    "phone_pct": 98,
    "events": [
@@ -970,7 +982,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 33
+     "count": 35
     },
     {
      "id": "click-hotline",
@@ -978,14 +990,14 @@
      "count": 31
     },
     {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 22
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 20
-    },
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 17
     },
     {
      "id": "search-used",
@@ -1010,7 +1022,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-tiktok",
@@ -1026,7 +1038,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1633
+     "count": 1667
     },
     {
      "label": "جوجل",
@@ -1034,11 +1046,11 @@
     },
     {
      "label": "App",
-     "count": 5
+     "count": 6
     },
     {
      "label": "Bing",
-     "count": 4
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -1056,11 +1068,15 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1664
+     "count": 1697
     },
     {
      "label": "أمريكا",
-     "count": 10
+     "count": 13
+    },
+    {
+     "label": "United Kingdom",
+     "count": 1
     },
     {
      "label": "إيطاليا",
@@ -1074,15 +1090,15 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1256
+     "count": 1279
     },
     {
      "label": "iOS",
-     "count": 373
+     "count": 384
     },
     {
      "label": "Windows",
-     "count": 44
+     "count": 47
     },
     {
      "label": "macOS",
@@ -1096,11 +1112,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1301
+     "count": 1327
     },
     {
      "label": "Safari",
-     "count": 374
+     "count": 385
     },
     {
      "label": "",
@@ -1110,7 +1126,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1625
+     "count": 1659
     },
     {
      "label": "تابلت",
@@ -1118,7 +1134,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 44
+     "count": 47
     }
    ],
    "search_terms": [
@@ -1146,8 +1162,8 @@
    "search_none": []
   },
   "30d": {
-   "visits": 1677,
-   "clicks": 237,
+   "visits": 1714,
+   "clicks": 239,
    "searches": 11,
    "phone_pct": 97,
    "events": [
@@ -1169,7 +1185,7 @@
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 33
+     "count": 35
     },
     {
      "id": "click-hotline",
@@ -1177,14 +1193,14 @@
      "count": 31
     },
     {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 22
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 20
-    },
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 17
     },
     {
      "id": "search-used",
@@ -1209,7 +1225,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-tiktok",
@@ -1225,7 +1241,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1640
+     "count": 1674
     },
     {
      "label": "جوجل",
@@ -1233,11 +1249,11 @@
     },
     {
      "label": "Bing",
-     "count": 7
+     "count": 9
     },
     {
      "label": "App",
-     "count": 5
+     "count": 6
     },
     {
      "label": "بحث هواوي",
@@ -1255,11 +1271,15 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1673
+     "count": 1706
     },
     {
      "label": "أمريكا",
-     "count": 16
+     "count": 19
+    },
+    {
+     "label": "United Kingdom",
+     "count": 1
     },
     {
      "label": "إيطاليا",
@@ -1273,15 +1293,15 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1261
+     "count": 1284
     },
     {
      "label": "iOS",
-     "count": 375
+     "count": 386
     },
     {
      "label": "Windows",
-     "count": 51
+     "count": 54
     },
     {
      "label": "macOS",
@@ -1295,11 +1315,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1314
+     "count": 1340
     },
     {
      "label": "Safari",
-     "count": 376
+     "count": 387
     },
     {
      "label": "",
@@ -1309,7 +1329,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1632
+     "count": 1666
     },
     {
      "label": "تابلت",
@@ -1317,7 +1337,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 52
+     "count": 55
     }
    ],
    "search_terms": [
