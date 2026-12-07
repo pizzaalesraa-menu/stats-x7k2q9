@@ -13,7 +13,7 @@ def get(p, start, extra=""):
     r = urllib.request.Request(f"{B}/{p}?{q}", headers={"Authorization": "Bearer " + T, "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(r, timeout=30))
 
-LABELS = {"click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","click-credit-whatsapp":"واتساب (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك","app-install":"تثبيت الأيقونة","app-open":"فتح المنيو من الأيقونة"}
+LABELS = {"click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","click-credit-whatsapp":"واتساب (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك","app-install":"تثبيت الأيقونة","app-open":"فتح المنيو من الأيقونة","video-play":"تشغيل الفيديو"}
 RN = {"":"مباشر / غير معروف","Google":"جوجل","www.bing.com":"Bing","search-dra.dt.dbankcloud.com":"بحث هواوي","www.facebook.com":"فيسبوك","www.petalsearch.com":"Petal"}
 CN = {"Egypt":"مصر","United States":"أمريكا","Italy":"إيطاليا"}
 SZ = {"phone":"موبايل","tablet":"تابلت","desktop":"كمبيوتر","desktophd":"كمبيوتر HD","unknown":"غير معروف"}
@@ -242,6 +242,9 @@ if today_clicks:
     S.append(f"• نسبة الضغط: {conv} من كل 100 زائر")
 else:
     S.append("• مفيش ضغطات أزرار النهارده لحد دلوقتي")
+vid_today = today_ev.get("video-play", 0)
+if vid_today:
+    S.append(f"• الفيديو: {vid_today} واحد شغّل الفيديو اللي فوق المنيو النهارده")
 app_today_i = today_ev.get("app-install", 0)
 app_today_o = today_ev.get("app-open", 0)
 if app_today_i or app_today_o:
