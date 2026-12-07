@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07 03:26",
- "generated_ts": 1796606773,
+ "generated_at": "2026-12-07 03:30",
+ "generated_ts": 1796607057,
  "insights": [
   "الأحد 7 م - 8 م — 37 زيارة",
   "الخميس 5 م - 6 م — 28 زيارة",
   "الخميس 9 م - 10 م — 27 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الاثنين 7 ديسمبر\n• الزيارات: 33 — أمس لحد نفس الوقت 16، ومتوسط الأيام اللي فاتت 24\n• ضغطات الأزرار: 12 — أعلاها التقييمات (6)\n• نسبة الضغط: 36.4 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (16 زيارة)\n• أعلى وقت في الأسبوع: الأحد 7 م - 8 م — 37 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الاثنين 7 ديسمبر\n• الزيارات: 33 — أمس لحد نفس الوقت 16، ومتوسط الأيام اللي فاتت 24\n• ضغطات الأزرار: 14 — أعلاها التقييمات (6)\n• نسبة الضغط: 42.4 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (16 زيارة)\n• أعلى وقت في الأسبوع: الأحد 7 م - 8 م — 37 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-07",
  "today": 33,
@@ -472,7 +472,7 @@
    "2026-12-04": 6,
    "2026-12-05": 0,
    "2026-12-06": 1,
-   "2026-12-07": 0
+   "2026-12-07": 1
   },
   "click-credit-call": {
    "2026-11-26": 0,
@@ -486,7 +486,7 @@
    "2026-12-04": 2,
    "2026-12-05": 0,
    "2026-12-06": 0,
-   "2026-12-07": 0
+   "2026-12-07": 1
   },
   "click-tiktok": {
    "2026-11-26": 0,
@@ -526,9 +526,9 @@
    "2026-12-02": 0,
    "2026-12-03": 2,
    "2026-12-04": 4,
-   "2026-12-05": 5,
+   "2026-12-05": 4,
    "2026-12-06": 2,
-   "2026-12-07": 0
+   "2026-12-07": 1
   },
   "click-facebook": {
    "2026-11-26": 0,
@@ -562,8 +562,8 @@
  },
  "presets": {
   "all": {
-   "visits": 1459,
-   "clicks": 204,
+   "visits": 1461,
+   "clicks": 206,
    "searches": 13,
    "phone_pct": 98,
    "events": [
@@ -605,12 +605,12 @@
     {
      "id": "click-credit-whatsapp",
      "label": "واتساب (كارت المنيو)",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 4
+     "count": 5
     },
     {
      "id": "click-tiktok",
@@ -631,7 +631,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1425
+     "count": 1428
     },
     {
      "label": "جوجل",
@@ -661,7 +661,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1453
+     "count": 1456
     },
     {
      "label": "أمريكا",
@@ -687,7 +687,7 @@
     },
     {
      "label": "Windows",
-     "count": 35
+     "count": 38
     },
     {
      "label": "Linux",
@@ -701,7 +701,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1143
+     "count": 1146
     },
     {
      "label": "Safari",
@@ -719,7 +719,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 36
+     "count": 39
     }
    ],
    "search_terms": [
@@ -736,6 +736,10 @@
      "count": 2
     },
     {
+     "term": "200",
+     "count": 1
+    },
+    {
      "term": "تشيكن",
      "count": 1
     },
@@ -748,18 +752,14 @@
     {
      "term": "اغلي بيتزا",
      "count": 1
-    },
-    {
-     "term": "اعلي اوردر بكام",
-     "count": 1
     }
    ]
   },
   "today": {
-   "visits": 3,
-   "clicks": 12,
-   "searches": 0,
-   "phone_pct": 100,
+   "visits": 6,
+   "clicks": 14,
+   "searches": 1,
+   "phone_pct": 50,
    "events": [
     {
      "id": "click-reviews",
@@ -782,24 +782,43 @@
      "count": 1
     },
     {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
+     "count": 1
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 1
+    },
+    {
      "id": "click-tiktok",
      "label": "تيك توك",
+     "count": 1
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
      "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3
+     "count": 6
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 3
+     "count": 6
     }
    ],
    "systems": [
+    {
+     "label": "Windows",
+     "count": 3
+    },
     {
      "label": "Android",
      "count": 2
@@ -812,7 +831,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2
+     "count": 5
     },
     {
      "label": "Safari",
@@ -823,14 +842,23 @@
     {
      "label": "موبايل",
      "count": 3
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 3
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "200",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "7d": {
-   "visits": 1444,
-   "clicks": 204,
+   "visits": 1446,
+   "clicks": 206,
    "searches": 13,
    "phone_pct": 98,
    "events": [
@@ -872,12 +900,12 @@
     {
      "id": "click-credit-whatsapp",
      "label": "واتساب (كارت المنيو)",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 4
+     "count": 5
     },
     {
      "id": "click-tiktok",
@@ -898,7 +926,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1418
+     "count": 1421
     },
     {
      "label": "جوجل",
@@ -928,7 +956,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1444
+     "count": 1447
     },
     {
      "label": "أمريكا",
@@ -954,7 +982,7 @@
     },
     {
      "label": "Windows",
-     "count": 28
+     "count": 31
     },
     {
      "label": "macOS",
@@ -968,7 +996,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1130
+     "count": 1133
     },
     {
      "label": "Safari",
@@ -986,7 +1014,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 28
+     "count": 31
     }
    ],
    "search_terms": [
@@ -1003,6 +1031,10 @@
      "count": 2
     },
     {
+     "term": "200",
+     "count": 1
+    },
+    {
      "term": "تشيكن",
      "count": 1
     },
@@ -1015,16 +1047,12 @@
     {
      "term": "اغلي بيتزا",
      "count": 1
-    },
-    {
-     "term": "اعلي اوردر بكام",
-     "count": 1
     }
    ]
   },
   "30d": {
-   "visits": 1459,
-   "clicks": 204,
+   "visits": 1461,
+   "clicks": 206,
    "searches": 13,
    "phone_pct": 98,
    "events": [
@@ -1066,12 +1094,12 @@
     {
      "id": "click-credit-whatsapp",
      "label": "واتساب (كارت المنيو)",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 4
+     "count": 5
     },
     {
      "id": "click-tiktok",
@@ -1092,7 +1120,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1425
+     "count": 1428
     },
     {
      "label": "جوجل",
@@ -1122,7 +1150,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1453
+     "count": 1456
     },
     {
      "label": "أمريكا",
@@ -1148,7 +1176,7 @@
     },
     {
      "label": "Windows",
-     "count": 35
+     "count": 38
     },
     {
      "label": "macOS",
@@ -1162,7 +1190,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1143
+     "count": 1146
     },
     {
      "label": "Safari",
@@ -1180,7 +1208,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 36
+     "count": 39
     }
    ],
    "search_terms": [
@@ -1197,6 +1225,10 @@
      "count": 2
     },
     {
+     "term": "200",
+     "count": 1
+    },
+    {
      "term": "تشيكن",
      "count": 1
     },
@@ -1208,10 +1240,6 @@
    "search_none": [
     {
      "term": "اغلي بيتزا",
-     "count": 1
-    },
-    {
-     "term": "اعلي اوردر بكام",
      "count": 1
     }
    ]
