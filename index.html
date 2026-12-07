@@ -132,6 +132,7 @@ body.light #sumtext{background:#f7eeee}
 <div class="card"><h2 id="daystitle">الزيارات كل يوم <small style="color:var(--mut);font-weight:400;font-size:12px">(اضغط على يوم تشوف تفاصيله)</small></h2><div class="days" id="days"></div></div>
 <div class="card" id="hcard"><h2 id="hourstitle">زيارات النهارده حسب الساعة</h2><div class="hours" id="hours"></div><div class="hinfo" id="hinfo">اضغط على أي ساعة تشوف زياراتها</div><div class="hl"><span>0</span><span>6</span><span>12</span><span>18</span><span>23</span></div></div>
 <div class="card"><h2>ضغطات الأزرار</h2><div id="events"></div></div>
+<div class="card"><h2>التطبيق على الموبايل <small style="color:var(--mut);font-weight:400;font-size:12px">(تثبيت الأيقونة وفتح المنيو منها)</small></h2><div id="appev"></div><div class="sub" id="appsub" style="margin-top:6px"></div></div>
 <div class="card"><h2>نسبة التحويل لكل زرار</h2><div class="sub" id="convsub"></div><div id="conv"></div></div>
 <div class="card"><h2>كلمات البحث في المنيو</h2><div id="sterms"></div></div>
 <div id="presetonly">
@@ -173,6 +174,8 @@ function update(){
  const ev=rangeEvents(days);
  const clicks=ev.filter(e=>e.id.startsWith('click-')).reduce((s,e)=>s+e.count,0);
  const dailyV=days.map(d=>dailyMap[d]||0);
+ const appEv=ev.filter(e=>e.id.indexOf('app-')===0);
+ const appInstalls=appEv.filter(e=>e.id==='app-install').reduce((s,e)=>s+e.count,0);
  const visitsR=dailyV.reduce((a,b)=>a+b,0);
  const hh=new Array(24).fill(0);
  days.forEach(d=>{const a=D.hourly_by_day[d];if(a)for(let i=0;i<24;i++)hh[i]+=a[i]||0});
@@ -180,7 +183,7 @@ function update(){
  const bi=dailyV.indexOf(Math.max(...dailyV));
  const kp=(CUR==='custom'||CUR==='today')?'زيارات الفترة':'إجمالي الزيارات';
  const totalV=(CUR==='custom')?visitsR:D.presets[CUR].visits;
- const kpis=[[totalV,CUR==='today'?'زيارات النهارده':kp],[clicks,'ضغطات الأزرار'],[totalV?Math.round(100*clicks/totalV)+'%':'0%','نسبة الضغط على الأزرار'],[visitsR?pk+':00':'-','ساعة الذروة'],[days.length?Math.round(visitsR/days.length):0,'متوسط الزيارات يوميًا'],[days.length&&visitsR?days[bi].slice(5)+' ('+dailyV[bi]+')':'-','أحسن يوم']];
+ const kpis=[[totalV,CUR==='today'?'زيارات النهارده':kp],[clicks,'ضغطات الأزرار'],[appInstalls,'تثبيتات الأيقونة'],[totalV?Math.round(100*clicks/totalV)+'%':'0%','نسبة الضغط على الأزرار'],[visitsR?pk+':00':'-','ساعة الذروة'],[days.length?Math.round(visitsR/days.length):0,'متوسط الزيارات يوميًا'],[days.length&&visitsR?days[bi].slice(5)+' ('+dailyV[bi]+')':'-','أحسن يوم']];
  $('kpis').innerHTML=kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
  const rows=days.map(d=>({day:d,count:dailyMap[d]||0}));
  const m=Math.max(1,...rows.map(x=>x.count));
@@ -195,7 +198,9 @@ function update(){
  $('hinfo').textContent='اضغط على أي ساعة تشوف زياراتها';
  document.querySelectorAll('#hours div').forEach(el=>el.onclick=()=>{document.querySelectorAll('#hours div').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');const i=+el.dataset.h;$('hinfo').textContent=`الساعة ${i}:00 - ${i+1}:00 → ${h[i]} زيارة`});
  $('hourstitle').textContent=(CUR==='today')?'زيارات النهارده حسب الساعة':(single?'زيارات يوم '+single+' حسب الساعة':'الزيارات حسب الساعة في الفترة');
- bars('events',ev);
+ bars('events',ev.filter(e=>e.id.indexOf('app-')!==0));
+ if(appEv.length){bars('appev',appEv)}else{$('appev').innerHTML='<div class="muted">لسه محدش ثبّت الأيقونة في الفترة دي</div>'}
+ $('appsub').textContent=(D.app&&D.app.note)?D.app.note:'';
  renderAlerts();renderHeat(days);renderConv(ev,visitsR);renderSearch();renderSummary();
  if(CUR==='custom'){
   $('presetonly').style.display='none';$('customnote').style.display='block';
