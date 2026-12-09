@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-09 03:12",
- "generated_ts": 1796778733,
+ "generated_at": "2026-12-09 03:16",
+ "generated_ts": 1796779004,
  "insights": [
   "الثلاثاء 10 م - 11 م — 38 زيارة",
   "الأحد 7 م - 8 م — 37 زيارة",
   "الثلاثاء 8 م - 9 م — 30 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأربعاء 9 ديسمبر\n• الزيارات: 21 — أمس لحد نفس الوقت 26، ومتوسط الأيام اللي فاتت 26\n• ضغطات الأزرار: 10 — أعلاها واتساب (2)\n• نسبة الضغط: 47.6 من كل 100 زائر\n• الفيديو: 3 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 38 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأربعاء 9 ديسمبر\n• الزيارات: 22 — أمس لحد نفس الوقت 26، ومتوسط الأيام اللي فاتت 26\n• ضغطات الأزرار: 10 — أعلاها واتساب (2)\n• نسبة الضغط: 45.5 من كل 100 زائر\n• الفيديو: 4 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 0 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 1 مرة\n• أعلى ساعة: 12 ص - 1 ص (8 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 38 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-09",
- "today": 21,
+ "today": 22,
  "daily": [
   {
    "day": "2026-11-26",
@@ -66,7 +66,7 @@
   },
   {
    "day": "2026-12-09",
-   "count": 21
+   "count": 22
   }
  ],
  "hourly_by_day": {
@@ -412,7 +412,7 @@
    8,
    5,
    8,
-   0,
+   1,
    0,
    0,
    0,
@@ -466,7 +466,7 @@
    "2026-12-06": 0,
    "2026-12-07": 27,
    "2026-12-08": 30,
-   "2026-12-09": 3
+   "2026-12-09": 4
   },
   "click-website": {
    "2026-11-26": 0,
@@ -578,7 +578,7 @@
    "2026-12-06": 0,
    "2026-12-07": 4,
    "2026-12-08": 3,
-   "2026-12-09": 0
+   "2026-12-09": 1
   },
   "click-facebook": {
    "2026-11-26": 0,
@@ -697,15 +697,15 @@
  },
  "app": {
   "installs_today": 0,
-  "opens_today": 0,
+  "opens_today": 1,
   "installs_total": 3,
-  "opens_total": 7,
+  "opens_total": 8,
   "first_day": "2026-12-07",
   "note": "التثبيت بيتحسب لما المتصفح يخلّص تثبيت الأيقونة، والفتح بيتحسب لما المنيو يتفتح من الأيقونة نفسها. العدّ بدأ 7 ديسمبر 2026، فأي تثبيت قبل كده مش محسوب."
  },
  "presets": {
   "all": {
-   "visits": 2055,
+   "visits": 2058,
    "clicks": 293,
    "searches": 10,
    "phone_pct": 97,
@@ -718,7 +718,7 @@
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 60
+     "count": 61
     },
     {
      "id": "click-website",
@@ -758,7 +758,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-facebook",
@@ -789,19 +789,19 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2016
+     "count": 2018
     },
     {
      "label": "جوجل",
      "count": 34
     },
     {
-     "label": "Bing",
+     "label": "App",
      "count": 9
     },
     {
-     "label": "App",
-     "count": 8
+     "label": "Bing",
+     "count": 9
     },
     {
      "label": "بحث هواوي",
@@ -819,7 +819,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2050
+     "count": 2053
     },
     {
      "label": "أمريكا",
@@ -853,7 +853,7 @@
     },
     {
      "label": "Windows",
-     "count": 63
+     "count": 66
     },
     {
      "label": "Linux",
@@ -867,7 +867,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1598
+     "count": 1601
     },
     {
      "label": "Safari",
@@ -893,7 +893,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 65
+     "count": 68
     }
    ],
    "search_terms": [
@@ -917,15 +917,15 @@
    "search_none": []
   },
   "today": {
-   "visits": 18,
+   "visits": 21,
    "clicks": 10,
    "searches": 1,
-   "phone_pct": 100,
+   "phone_pct": 86,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-whatsapp",
@@ -953,6 +953,11 @@
      "count": 1
     },
     {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
+     "count": 1
+    },
+    {
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 1
@@ -971,13 +976,17 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 18
+     "count": 20
+    },
+    {
+     "label": "App",
+     "count": 1
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 18
+     "count": 21
     }
    ],
    "systems": [
@@ -988,12 +997,16 @@
     {
      "label": "iOS",
      "count": 6
+    },
+    {
+     "label": "Windows",
+     "count": 3
     }
    ],
    "browsers": [
     {
      "label": "Chrome",
-     "count": 12
+     "count": 15
     },
     {
      "label": "Safari",
@@ -1004,6 +1017,10 @@
     {
      "label": "موبايل",
      "count": 18
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 3
     }
    ],
    "search_terms": [
@@ -1015,7 +1032,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1719,
+   "visits": 1722,
    "clicks": 293,
    "searches": 10,
    "phone_pct": 98,
@@ -1028,7 +1045,7 @@
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 60
+     "count": 61
     },
     {
      "id": "click-website",
@@ -1068,7 +1085,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-facebook",
@@ -1099,7 +1116,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1695
+     "count": 1697
     },
     {
      "label": "جوجل",
@@ -1107,7 +1124,7 @@
     },
     {
      "label": "App",
-     "count": 8
+     "count": 9
     },
     {
      "label": "Bing",
@@ -1125,7 +1142,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1721
+     "count": 1724
     },
     {
      "label": "أمريكا",
@@ -1155,7 +1172,7 @@
     },
     {
      "label": "Windows",
-     "count": 48
+     "count": 51
     },
     {
      "label": "Linux",
@@ -1165,7 +1182,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1344
+     "count": 1347
     },
     {
      "label": "Safari",
@@ -1191,7 +1208,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 49
+     "count": 52
     }
    ],
    "search_terms": [
@@ -1215,7 +1232,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 2055,
+   "visits": 2058,
    "clicks": 293,
    "searches": 10,
    "phone_pct": 97,
@@ -1228,7 +1245,7 @@
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 60
+     "count": 61
     },
     {
      "id": "click-website",
@@ -1268,7 +1285,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 7
+     "count": 8
     },
     {
      "id": "click-facebook",
@@ -1299,19 +1316,19 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2016
+     "count": 2018
     },
     {
      "label": "جوجل",
      "count": 34
     },
     {
-     "label": "Bing",
+     "label": "App",
      "count": 9
     },
     {
-     "label": "App",
-     "count": 8
+     "label": "Bing",
+     "count": 9
     },
     {
      "label": "بحث هواوي",
@@ -1329,7 +1346,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2050
+     "count": 2053
     },
     {
      "label": "أمريكا",
@@ -1363,7 +1380,7 @@
     },
     {
      "label": "Windows",
-     "count": 63
+     "count": 66
     },
     {
      "label": "Linux",
@@ -1377,7 +1394,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1598
+     "count": 1601
     },
     {
      "label": "Safari",
@@ -1403,7 +1420,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 65
+     "count": 68
     }
    ],
    "search_terms": [
