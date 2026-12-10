@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-10 16:53",
- "generated_ts": 1796914437,
+ "generated_at": "2026-12-10 16:58",
+ "generated_ts": 1796914718,
  "insights": [
   "الثلاثاء 10 م - 11 م — 38 زيارة",
-  "الأحد 7 م - 8 م — 37 زيارة",
-  "الأربعاء 6 م - 7 م — 36 زيارة"
+  "الخميس 4 م - 5 م — 37 زيارة",
+  "الأحد 7 م - 8 م — 37 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الخميس 10 ديسمبر\n• الزيارات: 90 — أمس لحد نفس الوقت 55، ومتوسط الأيام اللي فاتت 95\n• ضغطات الأزرار: 10 — أعلاها الموقع (3)\n• نسبة الضغط: 11.1 من كل 100 زائر\n• الفيديو: 12 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• أعلى ساعة: 12 ص - 1 ص (12 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 38 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الخميس 10 ديسمبر\n• الزيارات: 93 — أمس لحد نفس الوقت 55، ومتوسط الأيام اللي فاتت 95\n• ضغطات الأزرار: 12 — أعلاها الموقع (4)\n• نسبة الضغط: 12.9 من كل 100 زائر\n• الفيديو: 12 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• أعلى ساعة: 12 ص - 1 ص (12 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 38 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-10",
- "today": 90,
+ "today": 93,
  "daily": [
   {
    "day": "2026-11-26",
@@ -70,7 +70,7 @@
   },
   {
    "day": "2026-12-10",
-   "count": 90
+   "count": 93
   }
  ],
  "hourly_by_day": {
@@ -455,7 +455,7 @@
    6,
    9,
    11,
-   9,
+   12,
    0,
    0,
    0,
@@ -515,7 +515,7 @@
    "2026-12-07": 7,
    "2026-12-08": 8,
    "2026-12-09": 5,
-   "2026-12-10": 3
+   "2026-12-10": 4
   },
   "click-location": {
    "2026-11-26": 0,
@@ -532,7 +532,7 @@
    "2026-12-07": 6,
    "2026-12-08": 4,
    "2026-12-09": 10,
-   "2026-12-10": 1
+   "2026-12-10": 2
   },
   "click-reviews": {
    "2026-11-26": 0,
@@ -750,10 +750,10 @@
  },
  "presets": {
   "all": {
-   "visits": 2359,
-   "clicks": 334,
+   "visits": 2364,
+   "clicks": 336,
    "searches": 10,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
@@ -768,12 +768,12 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 54
+     "count": 55
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 50
+     "count": 51
     },
     {
      "id": "click-reviews",
@@ -834,7 +834,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2312
+     "count": 2320
     },
     {
      "label": "جوجل",
@@ -864,7 +864,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2350
+     "count": 2358
     },
     {
      "label": "أمريكا",
@@ -902,7 +902,7 @@
     },
     {
      "label": "iOS",
-     "count": 551
+     "count": 558
     },
     {
      "label": "Windows",
@@ -924,7 +924,7 @@
     },
     {
      "label": "Safari",
-     "count": 552
+     "count": 559
     },
     {
      "label": "Firefox",
@@ -938,7 +938,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2298
+     "count": 2305
     },
     {
      "label": "تابلت",
@@ -961,18 +961,17 @@
     {
      "term": "تش",
      "count": 2
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "بيتزا نص ونص",
+     "term": "مرج",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "today": {
-   "visits": 87,
-   "clicks": 10,
+   "visits": 94,
+   "clicks": 12,
    "searches": 1,
    "phone_pct": 97,
    "events": [
@@ -984,7 +983,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-whatsapp",
@@ -992,14 +991,14 @@
      "count": 2
     },
     {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
      "count": 2
     },
     {
-     "id": "click-location",
-     "label": "لوكيشن الفرع",
-     "count": 1
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 2
     },
     {
      "id": "click-reviews",
@@ -1020,7 +1019,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 83
+     "count": 90
     },
     {
      "label": "Bing",
@@ -1034,7 +1033,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 84
+     "count": 91
     },
     {
      "label": "أمريكا",
@@ -1048,7 +1047,7 @@
     },
     {
      "label": "iOS",
-     "count": 18
+     "count": 25
     },
     {
      "label": "Windows",
@@ -1066,30 +1065,30 @@
     },
     {
      "label": "Safari",
-     "count": 18
+     "count": 25
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 84
+     "count": 91
     },
     {
      "label": "كمبيوتر",
      "count": 3
     }
    ],
-   "search_terms": [],
-   "search_none": [
+   "search_terms": [
     {
-     "term": "بيتزا نص ونص",
+     "term": "مرج",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "7d": {
-   "visits": 1724,
-   "clicks": 295,
+   "visits": 1728,
+   "clicks": 297,
    "searches": 8,
    "phone_pct": 98,
    "events": [
@@ -1106,12 +1105,12 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 49
+     "count": 50
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 44
+     "count": 45
     },
     {
      "id": "click-reviews",
@@ -1172,7 +1171,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1698
+     "count": 1705
     },
     {
      "label": "جوجل",
@@ -1194,7 +1193,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1723
+     "count": 1730
     },
     {
      "label": "أمريكا",
@@ -1228,7 +1227,7 @@
     },
     {
      "label": "iOS",
-     "count": 396
+     "count": 403
     },
     {
      "label": "Windows",
@@ -1246,7 +1245,7 @@
     },
     {
      "label": "Safari",
-     "count": 395
+     "count": 402
     },
     {
      "label": "Firefox",
@@ -1260,7 +1259,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1687
+     "count": 1694
     },
     {
      "label": "تابلت",
@@ -1283,20 +1282,19 @@
     {
      "term": "تش",
      "count": 2
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "بيتزا نص ونص",
+     "term": "مرج",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "30d": {
-   "visits": 2360,
-   "clicks": 334,
+   "visits": 2364,
+   "clicks": 336,
    "searches": 10,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
@@ -1311,12 +1309,12 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 54
+     "count": 55
     },
     {
      "id": "click-location",
      "label": "لوكيشن الفرع",
-     "count": 50
+     "count": 51
     },
     {
      "id": "click-reviews",
@@ -1377,7 +1375,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2313
+     "count": 2320
     },
     {
      "label": "جوجل",
@@ -1407,7 +1405,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2351
+     "count": 2358
     },
     {
      "label": "أمريكا",
@@ -1445,7 +1443,7 @@
     },
     {
      "label": "iOS",
-     "count": 551
+     "count": 558
     },
     {
      "label": "Windows",
@@ -1467,7 +1465,7 @@
     },
     {
      "label": "Safari",
-     "count": 552
+     "count": 559
     },
     {
      "label": "Firefox",
@@ -1481,7 +1479,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2298
+     "count": 2305
     },
     {
      "label": "تابلت",
@@ -1504,14 +1502,13 @@
     {
      "term": "تش",
      "count": 2
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "بيتزا نص ونص",
+     "term": "مرج",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   }
  }
 }
