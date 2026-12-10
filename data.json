@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10 23:16",
- "generated_ts": 1796937363,
+ "generated_at": "2026-12-10 23:20",
+ "generated_ts": 1796937646,
  "insights": [
   "الخميس 4 م - 5 م — 38 زيارة",
   "الثلاثاء 10 م - 11 م — 38 زيارة",
@@ -1322,7 +1322,7 @@
    "visits": 2433,
    "clicks": 351,
    "searches": 10,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
@@ -1489,7 +1489,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1880
+     "count": 1881
     },
     {
      "label": "Safari",
@@ -1507,7 +1507,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2372
+     "count": 2373
     },
     {
      "label": "تابلت",
