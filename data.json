@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11 18:23",
- "generated_ts": 1797006183,
+ "generated_at": "2026-12-11 18:27",
+ "generated_ts": 1797006452,
  "insights": [
   "الخميس 4 م - 5 م — 38 زيارة",
   "الثلاثاء 10 م - 11 م — 38 زيارة",
@@ -879,7 +879,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2498
+     "count": 2499
     },
     {
      "label": "جوجل",
@@ -909,7 +909,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2542
+     "count": 2543
     },
     {
      "label": "أمريكا",
@@ -947,7 +947,7 @@
     },
     {
      "label": "iOS",
-     "count": 602
+     "count": 603
     },
     {
      "label": "Windows",
@@ -969,7 +969,7 @@
     },
     {
      "label": "Safari",
-     "count": 603
+     "count": 604
     },
     {
      "label": "Firefox",
@@ -983,7 +983,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2490
+     "count": 2491
     },
     {
      "label": "تابلت",
@@ -1006,17 +1006,16 @@
     {
      "term": "تش",
      "count": 2
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "تيشكن رانش",
+     "term": "وينجز",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "today": {
-   "visits": 78,
+   "visits": 79,
    "clicks": 22,
    "searches": 1,
    "phone_pct": 100,
@@ -1075,7 +1074,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 71
+     "count": 72
     },
     {
      "label": "جوجل",
@@ -1089,7 +1088,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 77
+     "count": 78
     },
     {
      "label": "إيطاليا",
@@ -1103,7 +1102,7 @@
     },
     {
      "label": "iOS",
-     "count": 25
+     "count": 26
     }
    ],
    "browsers": [
@@ -1113,7 +1112,7 @@
     },
     {
      "label": "Safari",
-     "count": 25
+     "count": 26
     },
     {
      "label": "Firefox",
@@ -1123,16 +1122,16 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 78
+     "count": 79
     }
    ],
-   "search_terms": [],
-   "search_none": [
+   "search_terms": [
     {
-     "term": "تيشكن رانش",
+     "term": "وينجز",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "7d": {
    "visits": 1611,
@@ -1219,7 +1218,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1580
+     "count": 1581
     },
     {
      "label": "جوجل",
@@ -1245,7 +1244,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1604
+     "count": 1605
     },
     {
      "label": "أمريكا",
@@ -1283,7 +1282,7 @@
     },
     {
      "label": "iOS",
-     "count": 377
+     "count": 378
     },
     {
      "label": "Windows",
@@ -1301,7 +1300,7 @@
     },
     {
      "label": "Safari",
-     "count": 376
+     "count": 377
     },
     {
      "label": "Firefox",
@@ -1315,7 +1314,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1571
+     "count": 1572
     },
     {
      "label": "تابلت",
@@ -1334,14 +1333,13 @@
     {
      "term": "بيتزا",
      "count": 1
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "تيشكن رانش",
+     "term": "وينجز",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   },
   "30d": {
    "visits": 2551,
@@ -1428,7 +1426,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2498
+     "count": 2499
     },
     {
      "label": "جوجل",
@@ -1458,7 +1456,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2542
+     "count": 2543
     },
     {
      "label": "أمريكا",
@@ -1496,7 +1494,7 @@
     },
     {
      "label": "iOS",
-     "count": 602
+     "count": 603
     },
     {
      "label": "Windows",
@@ -1518,7 +1516,7 @@
     },
     {
      "label": "Safari",
-     "count": 603
+     "count": 604
     },
     {
      "label": "Firefox",
@@ -1532,7 +1530,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2490
+     "count": 2491
     },
     {
      "label": "تابلت",
@@ -1555,14 +1553,13 @@
     {
      "term": "تش",
      "count": 2
-    }
-   ],
-   "search_none": [
+    },
     {
-     "term": "تيشكن رانش",
+     "term": "وينجز",
      "count": 1
     }
-   ]
+   ],
+   "search_none": []
   }
  }
 }
