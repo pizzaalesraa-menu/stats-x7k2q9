@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11 19:19",
- "generated_ts": 1797009567,
+ "generated_at": "2026-12-11 19:23",
+ "generated_ts": 1797009838,
  "insights": [
   "الخميس 4 م - 5 م — 38 زيارة",
   "الثلاثاء 10 م - 11 م — 38 زيارة",
@@ -757,14 +757,14 @@
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 2,
-   "2026-12-04": 4,
+   "2026-12-04": 2,
    "2026-12-05": 3,
-   "2026-12-06": 0,
+   "2026-12-06": 1,
    "2026-12-07": 0,
    "2026-12-08": 1,
    "2026-12-09": 0,
    "2026-12-10": 0,
-   "2026-12-11": 1
+   "2026-12-11": 2
   }
  },
  "labels": {
@@ -879,7 +879,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2509
+     "count": 2511
     },
     {
      "label": "جوجل",
@@ -909,7 +909,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2554
+     "count": 2556
     },
     {
      "label": "أمريكا",
@@ -947,7 +947,7 @@
     },
     {
      "label": "iOS",
-     "count": 603
+     "count": 605
     },
     {
      "label": "Windows",
@@ -969,7 +969,7 @@
     },
     {
      "label": "Safari",
-     "count": 604
+     "count": 606
     },
     {
      "label": "Firefox",
@@ -983,7 +983,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2502
+     "count": 2504
     },
     {
      "label": "تابلت",
@@ -1000,24 +1000,24 @@
      "count": 2
     },
     {
+     "term": "تشيكن",
+     "count": 2
+    },
+    {
      "term": "كريب",
      "count": 2
     },
     {
      "term": "بيتزا",
      "count": 2
-    },
-    {
-     "term": "تش",
-     "count": 2
     }
    ],
    "search_none": []
   },
   "today": {
-   "visits": 90,
+   "visits": 92,
    "clicks": 24,
-   "searches": 1,
+   "searches": 2,
    "phone_pct": 100,
    "events": [
     {
@@ -1056,6 +1056,11 @@
      "count": 2
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 1
@@ -1064,17 +1069,12 @@
      "id": "click-branch-map",
      "label": "خريطة الفروع",
      "count": 1
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 82
+     "count": 84
     },
     {
      "label": "جوجل",
@@ -1088,7 +1088,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 89
+     "count": 91
     },
     {
      "label": "إيطاليا",
@@ -1102,7 +1102,7 @@
     },
     {
      "label": "iOS",
-     "count": 26
+     "count": 28
     }
    ],
    "browsers": [
@@ -1112,7 +1112,7 @@
     },
     {
      "label": "Safari",
-     "count": 26
+     "count": 28
     },
     {
      "label": "Firefox",
@@ -1122,21 +1122,25 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 90
+     "count": 92
     }
    ],
    "search_terms": [
     {
      "term": "فتة",
      "count": 1
+    },
+    {
+     "term": "تشيكن",
+     "count": 1
     }
    ],
    "search_none": []
   },
   "7d": {
-   "visits": 1622,
+   "visits": 1623,
    "clicks": 271,
-   "searches": 5,
+   "searches": 7,
    "phone_pct": 98,
    "events": [
     {
@@ -1185,6 +1189,11 @@
      "count": 8
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 7
+    },
+    {
      "id": "click-credit-whatsapp",
      "label": "واتساب (كارت المنيو)",
      "count": 6
@@ -1193,11 +1202,6 @@
      "id": "click-facebook",
      "label": "فيسبوك",
      "count": 6
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 5
     },
     {
      "id": "click-hours",
@@ -1218,7 +1222,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1591
+     "count": 1593
     },
     {
      "label": "جوجل",
@@ -1244,7 +1248,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1616
+     "count": 1618
     },
     {
      "label": "أمريكا",
@@ -1282,7 +1286,7 @@
     },
     {
      "label": "iOS",
-     "count": 378
+     "count": 380
     },
     {
      "label": "Windows",
@@ -1300,7 +1304,7 @@
     },
     {
      "label": "Safari",
-     "count": 377
+     "count": 379
     },
     {
      "label": "Firefox",
@@ -1314,7 +1318,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1583
+     "count": 1585
     },
     {
      "label": "تابلت",
@@ -1328,6 +1332,10 @@
    "search_terms": [
     {
      "term": "فتة",
+     "count": 2
+    },
+    {
+     "term": "تشيكن",
      "count": 2
     },
     {
@@ -1426,7 +1434,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2509
+     "count": 2511
     },
     {
      "label": "جوجل",
@@ -1456,7 +1464,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2554
+     "count": 2556
     },
     {
      "label": "أمريكا",
@@ -1494,7 +1502,7 @@
     },
     {
      "label": "iOS",
-     "count": 603
+     "count": 605
     },
     {
      "label": "Windows",
@@ -1516,7 +1524,7 @@
     },
     {
      "label": "Safari",
-     "count": 604
+     "count": 606
     },
     {
      "label": "Firefox",
@@ -1530,7 +1538,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2502
+     "count": 2504
     },
     {
      "label": "تابلت",
@@ -1547,15 +1555,15 @@
      "count": 2
     },
     {
+     "term": "تشيكن",
+     "count": 2
+    },
+    {
      "term": "كريب",
      "count": 2
     },
     {
      "term": "بيتزا",
-     "count": 2
-    },
-    {
-     "term": "تش",
      "count": 2
     }
    ],
