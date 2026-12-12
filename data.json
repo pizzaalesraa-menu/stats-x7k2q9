@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12 21:42",
- "generated_ts": 1797104542,
+ "generated_at": "2026-12-12 21:46",
+ "generated_ts": 1797104810,
  "insights": [
   "الخميس 4 م - 5 م — 38 زيارة",
   "الثلاثاء 10 م - 11 م — 38 زيارة",
@@ -1063,7 +1063,7 @@
    "visits": 94,
    "clicks": 16,
    "searches": 0,
-   "phone_pct": 99,
+   "phone_pct": 100,
    "events": [
     {
      "id": "video-play",
@@ -1166,7 +1166,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 93
+     "count": 94
     },
     {
      "label": "كمبيوتر",
@@ -1177,7 +1177,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1601,
+   "visits": 1602,
    "clicks": 269,
    "searches": 4,
    "phone_pct": 98,
@@ -1261,7 +1261,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1565
+     "count": 1566
     },
     {
      "label": "جوجل",
@@ -1287,7 +1287,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1596
+     "count": 1597
     },
     {
      "label": "أمريكا",
@@ -1321,7 +1321,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1174
+     "count": 1175
     },
     {
      "label": "iOS",
@@ -1339,7 +1339,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1218
+     "count": 1219
     },
     {
      "label": "Safari",
@@ -1357,7 +1357,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1564
+     "count": 1565
     },
     {
      "label": "تابلت",
@@ -1381,7 +1381,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 2728,
+   "visits": 2729,
    "clicks": 400,
    "searches": 11,
    "phone_pct": 98,
@@ -1465,7 +1465,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 2674
+     "count": 2675
     },
     {
      "label": "جوجل",
@@ -1495,7 +1495,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 2729
+     "count": 2730
     },
     {
      "label": "أمريكا",
@@ -1529,7 +1529,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2023
+     "count": 2024
     },
     {
      "label": "iOS",
@@ -1551,7 +1551,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2097
+     "count": 2098
     },
     {
      "label": "Safari",
@@ -1569,7 +1569,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2674
+     "count": 2675
     },
     {
      "label": "تابلت",
