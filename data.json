@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14 00:54",
- "generated_ts": 1797202453,
+ "generated_at": "2026-12-14 00:58",
+ "generated_ts": 1797202728,
  "insights": [
   "الأحد 7 م - 8 م — 42 زيارة",
   "الخميس 4 م - 5 م — 38 زيارة",
@@ -1504,7 +1504,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2130
+     "count": 2131
     },
     {
      "label": "iOS",
@@ -1526,7 +1526,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2211
+     "count": 2212
     },
     {
      "label": "Safari",
@@ -1544,7 +1544,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 2834
+     "count": 2835
     },
     {
      "label": "تابلت",
