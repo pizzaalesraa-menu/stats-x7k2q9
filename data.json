@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 00:25",
- "generated_ts": 1797373521,
+ "generated_at": "2026-12-16 00:29",
+ "generated_ts": 1797373799,
  "insights": [
   "الثلاثاء 10 م - 11 م — 48 زيارة",
   "الثلاثاء 9 م - 10 م — 46 زيارة",
@@ -1260,7 +1260,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 996,
+   "visits": 999,
    "clicks": 163,
    "searches": 2,
    "phone_pct": 99,
@@ -1339,7 +1339,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 961
+     "count": 964
     },
     {
      "label": "جوجل",
@@ -1365,7 +1365,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 994
+     "count": 997
     },
     {
      "label": "أمريكا",
@@ -1383,11 +1383,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 718
+     "count": 720
     },
     {
      "label": "iOS",
-     "count": 266
+     "count": 267
     },
     {
      "label": "Windows",
@@ -1401,11 +1401,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 736
+     "count": 738
     },
     {
      "label": "Safari",
-     "count": 266
+     "count": 267
     },
     {
      "label": "Firefox",
@@ -1415,7 +1415,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 983
+     "count": 986
     },
     {
      "label": "تابلت",
@@ -1439,7 +1439,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3265,
+   "visits": 3268,
    "clicks": 487,
    "searches": 11,
    "phone_pct": 98,
@@ -1523,7 +1523,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3191
+     "count": 3194
     },
     {
      "label": "جوجل",
@@ -1553,7 +1553,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3261
+     "count": 3264
     },
     {
      "label": "أمريكا",
@@ -1587,11 +1587,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2403
+     "count": 2405
     },
     {
      "label": "iOS",
-     "count": 799
+     "count": 800
     },
     {
      "label": "Windows",
@@ -1609,11 +1609,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2490
+     "count": 2492
     },
     {
      "label": "Safari",
-     "count": 800
+     "count": 801
     },
     {
      "label": "Firefox",
@@ -1627,7 +1627,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3197
+     "count": 3200
     },
     {
      "label": "تابلت",
