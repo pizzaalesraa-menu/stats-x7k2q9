@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 18:52",
- "generated_ts": 1797439930,
+ "generated_at": "2026-12-16 18:56",
+ "generated_ts": 1797440216,
  "insights": [
   "الثلاثاء 10 م - 11 م — 48 زيارة",
   "الثلاثاء 9 م - 10 م — 46 زيارة",
@@ -1243,7 +1243,7 @@
    "visits": 67,
    "clicks": 16,
    "searches": 0,
-   "phone_pct": 94,
+   "phone_pct": 96,
    "events": [
     {
      "id": "click-reviews",
@@ -1329,7 +1329,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 63
+     "count": 64
     },
     {
      "label": "تابلت",
@@ -1344,7 +1344,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1089,
+   "visits": 1090,
    "clicks": 177,
    "searches": 2,
    "phone_pct": 98,
@@ -1423,7 +1423,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1050
+     "count": 1051
     },
     {
      "label": "جوجل",
@@ -1449,7 +1449,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1087
+     "count": 1088
     },
     {
      "label": "أمريكا",
@@ -1471,7 +1471,7 @@
     },
     {
      "label": "iOS",
-     "count": 287
+     "count": 288
     },
     {
      "label": "Windows",
@@ -1489,7 +1489,7 @@
     },
     {
      "label": "Safari",
-     "count": 287
+     "count": 288
     },
     {
      "label": "Firefox",
@@ -1499,7 +1499,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1072
+     "count": 1073
     },
     {
      "label": "تابلت",
@@ -1523,7 +1523,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3358,
+   "visits": 3359,
    "clicks": 501,
    "searches": 11,
    "phone_pct": 98,
@@ -1607,7 +1607,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3280
+     "count": 3281
     },
     {
      "label": "جوجل",
@@ -1637,7 +1637,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3354
+     "count": 3355
     },
     {
      "label": "أمريكا",
@@ -1675,7 +1675,7 @@
     },
     {
      "label": "iOS",
-     "count": 820
+     "count": 821
     },
     {
      "label": "Windows",
@@ -1697,7 +1697,7 @@
     },
     {
      "label": "Safari",
-     "count": 821
+     "count": 822
     },
     {
      "label": "Firefox",
@@ -1711,7 +1711,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3286
+     "count": 3287
     },
     {
      "label": "تابلت",
