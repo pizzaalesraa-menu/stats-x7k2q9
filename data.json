@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16 20:53",
- "generated_ts": 1797447211,
+ "generated_at": "2026-12-16 20:58",
+ "generated_ts": 1797447487,
  "insights": [
   "الثلاثاء 10 م - 11 م — 48 زيارة",
-  "الثلاثاء 9 م - 10 م — 46 زيارة",
-  "الأربعاء 8 م - 9 م — 46 زيارة"
+  "الأربعاء 8 م - 9 م — 47 زيارة",
+  "الثلاثاء 9 م - 10 م — 46 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأربعاء 16 ديسمبر\n• الزيارات: 103 — أمس لحد نفس الوقت 114، ومتوسط الأيام اللي فاتت 97\n• ضغطات الأزرار: 21 — أعلاها التقييمات (9)\n• نسبة الضغط: 20.4 من كل 100 زائر\n• الفيديو: 9 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 1 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 0 مرة\n• أعلى ساعة: 8 م - 9 م (13 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 48 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأربعاء 16 ديسمبر\n• الزيارات: 104 — أمس لحد نفس الوقت 114، ومتوسط الأيام اللي فاتت 97\n• ضغطات الأزرار: 21 — أعلاها التقييمات (9)\n• نسبة الضغط: 20.2 من كل 100 زائر\n• الفيديو: 10 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 1 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 0 مرة\n• أعلى ساعة: 8 م - 9 م (14 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 10 م - 11 م — 48 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-16",
- "today": 103,
+ "today": 104,
  "daily": [
   {
    "day": "2026-11-26",
@@ -94,7 +94,7 @@
   },
   {
    "day": "2026-12-16",
-   "count": 103
+   "count": 104
   }
  ],
  "hourly_by_day": {
@@ -639,7 +639,7 @@
    7,
    6,
    11,
-   13,
+   14,
    0,
    0,
    0
@@ -667,7 +667,7 @@
    "2026-12-13": 9,
    "2026-12-14": 5,
    "2026-12-15": 29,
-   "2026-12-16": 9
+   "2026-12-16": 10
   },
   "click-whatsapp": {
    "2026-11-26": 0,
@@ -989,7 +989,7 @@
    "2026-12-13": 0,
    "2026-12-14": 0,
    "2026-12-15": 0,
-   "2026-12-16": 1
+   "2026-12-16": 2
   }
  },
  "labels": {
@@ -1020,15 +1020,15 @@
  },
  "presets": {
   "all": {
-   "visits": 3393,
+   "visits": 3396,
    "clicks": 506,
-   "searches": 12,
+   "searches": 13,
    "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 174
+     "count": 175
     },
     {
      "id": "click-whatsapp",
@@ -1071,13 +1071,13 @@
      "count": 14
     },
     {
-     "id": "app-install",
-     "label": "تثبيت الأيقونة",
-     "count": 12
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 13
+    },
+    {
+     "id": "app-install",
+     "label": "تثبيت الأيقونة",
      "count": 12
     },
     {
@@ -1104,7 +1104,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3316
+     "count": 3319
     },
     {
      "label": "جوجل",
@@ -1134,7 +1134,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3390
+     "count": 3393
     },
     {
      "label": "أمريكا",
@@ -1168,11 +1168,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2505
+     "count": 2507
     },
     {
      "label": "iOS",
-     "count": 826
+     "count": 827
     },
     {
      "label": "Windows",
@@ -1190,11 +1190,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2593
+     "count": 2595
     },
     {
      "label": "Safari",
-     "count": 827
+     "count": 828
     },
     {
      "label": "Firefox",
@@ -1208,7 +1208,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3323
+     "count": 3326
     },
     {
      "label": "تابلت",
@@ -1221,6 +1221,10 @@
    ],
    "search_terms": [
     {
+     "term": "كريب",
+     "count": 3
+    },
+    {
      "term": "بيتزا",
      "count": 3
     },
@@ -1231,24 +1235,20 @@
     {
      "term": "تشيكن",
      "count": 2
-    },
-    {
-     "term": "كريب",
-     "count": 2
     }
    ],
    "search_none": []
   },
   "today": {
-   "visits": 104,
+   "visits": 107,
    "clicks": 21,
-   "searches": 1,
+   "searches": 2,
    "phone_pct": 96,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 9
+     "count": 10
     },
     {
      "id": "click-reviews",
@@ -1271,6 +1271,11 @@
      "count": 2
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 2
+    },
+    {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 1
@@ -1284,17 +1289,12 @@
      "id": "app-install",
      "label": "تثبيت الأيقونة",
      "count": 1
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 101
+     "count": 104
     },
     {
      "label": "جوجل",
@@ -1304,7 +1304,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 103
+     "count": 106
     },
     {
      "label": "Saudi Arabia",
@@ -1314,11 +1314,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 82
+     "count": 84
     },
     {
      "label": "iOS",
-     "count": 21
+     "count": 22
     },
     {
      "label": "Windows",
@@ -1328,17 +1328,17 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 83
+     "count": 85
     },
     {
      "label": "Safari",
-     "count": 21
+     "count": 22
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 100
+     "count": 103
     },
     {
      "label": "تابلت",
@@ -1351,6 +1351,10 @@
    ],
    "search_terms": [
     {
+     "term": "كريب",
+     "count": 1
+    },
+    {
      "term": "بيتزا",
      "count": 1
     }
@@ -1358,15 +1362,15 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1123,
+   "visits": 1125,
    "clicks": 182,
-   "searches": 3,
+   "searches": 4,
    "phone_pct": 99,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 96
+     "count": 97
     },
     {
      "id": "click-whatsapp",
@@ -1409,13 +1413,13 @@
      "count": 7
     },
     {
-     "id": "click-credit-whatsapp",
-     "label": "واتساب (كارت المنيو)",
-     "count": 3
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 4
+    },
+    {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
      "count": 3
     },
     {
@@ -1437,7 +1441,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1086
+     "count": 1089
     },
     {
      "label": "جوجل",
@@ -1463,7 +1467,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1123
+     "count": 1126
     },
     {
      "label": "أمريكا",
@@ -1481,11 +1485,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 820
+     "count": 822
     },
     {
      "label": "iOS",
-     "count": 293
+     "count": 294
     },
     {
      "label": "Windows",
@@ -1499,11 +1503,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 839
+     "count": 841
     },
     {
      "label": "Safari",
-     "count": 293
+     "count": 294
     },
     {
      "label": "Firefox",
@@ -1513,7 +1517,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1109
+     "count": 1112
     },
     {
      "label": "تابلت",
@@ -1525,6 +1529,10 @@
     }
    ],
    "search_terms": [
+    {
+     "term": "كريب",
+     "count": 1
+    },
     {
      "term": "بيتزا",
      "count": 1
@@ -1541,15 +1549,15 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3393,
+   "visits": 3396,
    "clicks": 506,
-   "searches": 12,
+   "searches": 13,
    "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
-     "count": 174
+     "count": 175
     },
     {
      "id": "click-whatsapp",
@@ -1592,13 +1600,13 @@
      "count": 14
     },
     {
-     "id": "app-install",
-     "label": "تثبيت الأيقونة",
-     "count": 12
-    },
-    {
      "id": "search-used",
      "label": "البحث في المنيو",
+     "count": 13
+    },
+    {
+     "id": "app-install",
+     "label": "تثبيت الأيقونة",
      "count": 12
     },
     {
@@ -1625,7 +1633,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3316
+     "count": 3319
     },
     {
      "label": "جوجل",
@@ -1655,7 +1663,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3390
+     "count": 3393
     },
     {
      "label": "أمريكا",
@@ -1689,11 +1697,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2505
+     "count": 2507
     },
     {
      "label": "iOS",
-     "count": 826
+     "count": 827
     },
     {
      "label": "Windows",
@@ -1711,11 +1719,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2593
+     "count": 2595
     },
     {
      "label": "Safari",
-     "count": 827
+     "count": 828
     },
     {
      "label": "Firefox",
@@ -1729,7 +1737,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3323
+     "count": 3326
     },
     {
      "label": "تابلت",
@@ -1742,6 +1750,10 @@
    ],
    "search_terms": [
     {
+     "term": "كريب",
+     "count": 3
+    },
+    {
      "term": "بيتزا",
      "count": 3
     },
@@ -1751,10 +1763,6 @@
     },
     {
      "term": "تشيكن",
-     "count": 2
-    },
-    {
-     "term": "كريب",
      "count": 2
     }
    ],
