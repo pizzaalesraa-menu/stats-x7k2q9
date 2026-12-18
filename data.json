@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18 21:43",
- "generated_ts": 1797622989,
+ "generated_at": "2026-12-18 21:48",
+ "generated_ts": 1797623296,
  "insights": [
   "الخميس 4 م - 5 م — 48 زيارة",
   "الثلاثاء 10 م - 11 م — 48 زيارة",
   "الأربعاء 8 م - 9 م — 47 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الجمعة 18 ديسمبر\n• الزيارات: 120 — أمس لحد نفس الوقت 106، ومتوسط الأيام اللي فاتت 105\n• ضغطات الأزرار: 40 — أعلاها الموقع (10)\n• نسبة الضغط: 33.3 من كل 100 زائر\n• الفيديو: 13 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 3 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 4 م - 5 م (14 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الجمعة 18 ديسمبر\n• الزيارات: 121 — أمس لحد نفس الوقت 106، ومتوسط الأيام اللي فاتت 105\n• ضغطات الأزرار: 40 — أعلاها الموقع (10)\n• نسبة الضغط: 33.1 من كل 100 زائر\n• الفيديو: 13 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 3 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 5 مرة\n• أعلى ساعة: 4 م - 5 م (14 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-18",
- "today": 120,
+ "today": 121,
  "daily": [
   {
    "day": "2026-11-26",
@@ -102,7 +102,7 @@
   },
   {
    "day": "2026-12-18",
-   "count": 120
+   "count": 121
   }
  ],
  "hourly_by_day": {
@@ -700,7 +700,7 @@
    12,
    13,
    11,
-   12,
+   13,
    0,
    0
   ]
@@ -904,7 +904,7 @@
    "2026-12-15": 2,
    "2026-12-16": 0,
    "2026-12-17": 2,
-   "2026-12-18": 4
+   "2026-12-18": 5
   },
   "app-install": {
    "2026-11-26": 0,
@@ -1102,15 +1102,15 @@
  },
  "app": {
   "installs_today": 3,
-  "opens_today": 4,
+  "opens_today": 5,
   "installs_total": 17,
-  "opens_total": 26,
+  "opens_total": 27,
   "first_day": "2026-12-07",
   "note": "التثبيت بيتحسب لما المتصفح يخلّص تثبيت الأيقونة، والفتح بيتحسب لما المنيو يتفتح من الأيقونة نفسها. العدّ بدأ 7 ديسمبر 2026، فأي تثبيت قبل كده مش محسوب."
  },
  "presets": {
   "all": {
-   "visits": 3760,
+   "visits": 3762,
    "clicks": 574,
    "searches": 13,
    "phone_pct": 98,
@@ -1153,7 +1153,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 26
+     "count": 27
     },
     {
      "id": "app-install",
@@ -1194,7 +1194,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3680
+     "count": 3682
     },
     {
      "label": "جوجل",
@@ -1202,7 +1202,7 @@
     },
     {
      "label": "App",
-     "count": 19
+     "count": 20
     },
     {
      "label": "Bing",
@@ -1224,7 +1224,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3773
+     "count": 3776
     },
     {
      "label": "أمريكا",
@@ -1258,7 +1258,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2785
+     "count": 2786
     },
     {
      "label": "iOS",
@@ -1266,7 +1266,7 @@
     },
     {
      "label": "Windows",
-     "count": 90
+     "count": 92
     },
     {
      "label": "Linux",
@@ -1280,7 +1280,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2877
+     "count": 2880
     },
     {
      "label": "Safari",
@@ -1298,7 +1298,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3697
+     "count": 3698
     },
     {
      "label": "تابلت",
@@ -1306,7 +1306,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 97
+     "count": 99
     }
    ],
    "search_terms": [
@@ -1330,10 +1330,10 @@
    "search_none": []
   },
   "today": {
-   "visits": 164,
+   "visits": 166,
    "clicks": 40,
    "searches": 0,
-   "phone_pct": 99,
+   "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
@@ -1368,7 +1368,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 4
+     "count": 5
     },
     {
      "id": "app-install",
@@ -1384,7 +1384,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 155
+     "count": 157
     },
     {
      "label": "جوجل",
@@ -1392,13 +1392,13 @@
     },
     {
      "label": "App",
-     "count": 2
+     "count": 3
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 165
+     "count": 168
     },
     {
      "label": "Saudi Arabia",
@@ -1408,18 +1408,18 @@
    "systems": [
     {
      "label": "Android",
-     "count": 115
+     "count": 116
     },
     {
      "label": "iOS",
      "count": 46
     },
     {
-     "label": "macOS",
-     "count": 2
+     "label": "Windows",
+     "count": 4
     },
     {
-     "label": "Windows",
+     "label": "macOS",
      "count": 2
     },
     {
@@ -1430,7 +1430,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 116
+     "count": 119
     },
     {
      "label": "Safari",
@@ -1444,7 +1444,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 162
+     "count": 163
     },
     {
      "label": "تابلت",
@@ -1452,14 +1452,14 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 2
+     "count": 4
     }
    ],
    "search_terms": [],
    "search_none": []
   },
   "7d": {
-   "visits": 1131,
+   "visits": 1133,
    "clicks": 190,
    "searches": 2,
    "phone_pct": 99,
@@ -1502,7 +1502,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 11
+     "count": 12
     },
     {
      "id": "app-install",
@@ -1533,7 +1533,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1096
+     "count": 1098
     },
     {
      "label": "جوجل",
@@ -1541,7 +1541,7 @@
     },
     {
      "label": "App",
-     "count": 7
+     "count": 8
     },
     {
      "label": "Bing",
@@ -1555,7 +1555,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1138
+     "count": 1141
     },
     {
      "label": "Saudi Arabia",
@@ -1569,7 +1569,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 837
+     "count": 838
     },
     {
      "label": "iOS",
@@ -1577,7 +1577,7 @@
     },
     {
      "label": "Windows",
-     "count": 17
+     "count": 19
     },
     {
      "label": "Linux",
@@ -1591,7 +1591,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 855
+     "count": 858
     },
     {
      "label": "Safari",
@@ -1605,7 +1605,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1116
+     "count": 1117
     },
     {
      "label": "تابلت",
@@ -1613,7 +1613,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 20
+     "count": 22
     }
    ],
    "search_terms": [
@@ -1629,7 +1629,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3760,
+   "visits": 3762,
    "clicks": 574,
    "searches": 13,
    "phone_pct": 98,
@@ -1672,7 +1672,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 26
+     "count": 27
     },
     {
      "id": "app-install",
@@ -1713,7 +1713,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3680
+     "count": 3682
     },
     {
      "label": "جوجل",
@@ -1721,7 +1721,7 @@
     },
     {
      "label": "App",
-     "count": 19
+     "count": 20
     },
     {
      "label": "Bing",
@@ -1743,7 +1743,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3773
+     "count": 3776
     },
     {
      "label": "أمريكا",
@@ -1777,7 +1777,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2785
+     "count": 2786
     },
     {
      "label": "iOS",
@@ -1785,7 +1785,7 @@
     },
     {
      "label": "Windows",
-     "count": 90
+     "count": 92
     },
     {
      "label": "Linux",
@@ -1799,7 +1799,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2877
+     "count": 2880
     },
     {
      "label": "Safari",
@@ -1817,7 +1817,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3697
+     "count": 3698
     },
     {
      "label": "تابلت",
@@ -1825,7 +1825,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 97
+     "count": 99
     }
    ],
    "search_terms": [
