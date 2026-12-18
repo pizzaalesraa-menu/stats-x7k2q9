@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19 01:19",
- "generated_ts": 1797635988,
+ "generated_at": "2026-12-19 01:24",
+ "generated_ts": 1797636278,
  "insights": [
   "الخميس 4 م - 5 م — 48 زيارة",
   "الثلاثاء 10 م - 11 م — 48 زيارة",
@@ -1348,7 +1348,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3739
+     "count": 3740
     },
     {
      "label": "تابلت",
@@ -1400,7 +1400,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1033,
+   "visits": 1034,
    "clicks": 181,
    "searches": 2,
    "phone_pct": 99,
@@ -1474,7 +1474,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 999
+     "count": 1000
     },
     {
      "label": "جوجل",
@@ -1492,7 +1492,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1040
+     "count": 1041
     },
     {
      "label": "Saudi Arabia",
@@ -1510,7 +1510,7 @@
     },
     {
      "label": "iOS",
-     "count": 262
+     "count": 263
     },
     {
      "label": "Windows",
@@ -1532,7 +1532,7 @@
     },
     {
      "label": "Safari",
-     "count": 264
+     "count": 265
     },
     {
      "label": "Firefox",
@@ -1542,7 +1542,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1022
+     "count": 1023
     },
     {
      "label": "تابلت",
@@ -1566,7 +1566,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3803,
+   "visits": 3804,
    "clicks": 585,
    "searches": 13,
    "phone_pct": 98,
@@ -1650,7 +1650,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3720
+     "count": 3721
     },
     {
      "label": "جوجل",
@@ -1680,7 +1680,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3816
+     "count": 3817
     },
     {
      "label": "أمريكا",
@@ -1718,7 +1718,7 @@
     },
     {
      "label": "iOS",
-     "count": 930
+     "count": 931
     },
     {
      "label": "Windows",
@@ -1740,7 +1740,7 @@
     },
     {
      "label": "Safari",
-     "count": 933
+     "count": 934
     },
     {
      "label": "Firefox",
@@ -1754,7 +1754,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3739
+     "count": 3740
     },
     {
      "label": "تابلت",
