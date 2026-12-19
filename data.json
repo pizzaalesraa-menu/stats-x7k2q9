@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20 01:38",
- "generated_ts": 1797723495,
+ "generated_at": "2026-12-20 01:42",
+ "generated_ts": 1797723776,
  "insights": [
   "الخميس 4 م - 5 م — 48 زيارة",
   "الثلاثاء 10 م - 11 م — 48 زيارة",
   "الأربعاء 8 م - 9 م — 47 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأحد 20 ديسمبر\n• الزيارات: 9 — أمس لحد نفس الوقت 9، ومتوسط الأيام اللي فاتت 14\n• ضغطات الأزرار: 2 — أعلاها الموقع (2)\n• نسبة الضغط: 22.2 من كل 100 زائر\n• أعلى ساعة: 1 ص - 2 ص (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأحد 20 ديسمبر\n• الزيارات: 9 — أمس لحد نفس الوقت 9، ومتوسط الأيام اللي فاتت 14\n• ضغطات الأزرار: 3 — أعلاها الموقع (3)\n• نسبة الضغط: 33.3 من كل 100 زائر\n• أعلى ساعة: 1 ص - 2 ص (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-20",
  "today": 9,
@@ -845,7 +845,7 @@
    "2026-12-17": 6,
    "2026-12-18": 12,
    "2026-12-19": 4,
-   "2026-12-20": 2
+   "2026-12-20": 3
   },
   "click-location": {
    "2026-11-26": 0,
@@ -1200,8 +1200,8 @@
  },
  "presets": {
   "all": {
-   "visits": 3921,
-   "clicks": 605,
+   "visits": 3922,
+   "clicks": 606,
    "searches": 13,
    "phone_pct": 98,
    "events": [
@@ -1218,7 +1218,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 113
+     "count": 114
     },
     {
      "id": "click-location",
@@ -1284,7 +1284,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3837
+     "count": 3838
     },
     {
      "label": "جوجل",
@@ -1314,7 +1314,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3935
+     "count": 3936
     },
     {
      "label": "أمريكا",
@@ -1360,7 +1360,7 @@
     },
     {
      "label": "Linux",
-     "count": 20
+     "count": 21
     },
     {
      "label": "macOS",
@@ -1370,7 +1370,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2994
+     "count": 2995
     },
     {
      "label": "Safari",
@@ -1396,7 +1396,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 102
+     "count": 103
     }
    ],
    "search_terms": [
@@ -1421,14 +1421,14 @@
   },
   "today": {
    "visits": 0,
-   "clicks": 2,
+   "clicks": 3,
    "searches": 0,
    "phone_pct": 0,
    "events": [
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 2
+     "count": 3
     }
    ],
    "refs": [],
@@ -1440,8 +1440,8 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1024,
-   "clicks": 180,
+   "visits": 1025,
+   "clicks": 181,
    "searches": 2,
    "phone_pct": 99,
    "events": [
@@ -1458,7 +1458,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 37
+     "count": 38
     },
     {
      "id": "click-location",
@@ -1509,7 +1509,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 994
+     "count": 995
     },
     {
      "label": "جوجل",
@@ -1531,7 +1531,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1033
+     "count": 1034
     },
     {
      "label": "Saudi Arabia",
@@ -1557,7 +1557,7 @@
     },
     {
      "label": "Linux",
-     "count": 9
+     "count": 10
     },
     {
      "label": "macOS",
@@ -1567,7 +1567,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 779
+     "count": 780
     },
     {
      "label": "Safari",
@@ -1589,7 +1589,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 19
+     "count": 20
     }
    ],
    "search_terms": [
@@ -1605,8 +1605,8 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3921,
-   "clicks": 605,
+   "visits": 3922,
+   "clicks": 606,
    "searches": 13,
    "phone_pct": 98,
    "events": [
@@ -1623,7 +1623,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 113
+     "count": 114
     },
     {
      "id": "click-location",
@@ -1689,7 +1689,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3837
+     "count": 3838
     },
     {
      "label": "جوجل",
@@ -1719,7 +1719,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3935
+     "count": 3936
     },
     {
      "label": "أمريكا",
@@ -1765,7 +1765,7 @@
     },
     {
      "label": "Linux",
-     "count": 20
+     "count": 21
     },
     {
      "label": "macOS",
@@ -1775,7 +1775,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 2994
+     "count": 2995
     },
     {
      "label": "Safari",
@@ -1801,7 +1801,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 102
+     "count": 103
     }
    ],
    "search_terms": [
