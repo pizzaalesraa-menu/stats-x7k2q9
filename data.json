@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-20 13:32",
- "generated_ts": 1797766352,
+ "generated_at": "2026-12-20 13:37",
+ "generated_ts": 1797766652,
  "insights": [
   "الخميس 4 م - 5 م — 48 زيارة",
   "الثلاثاء 10 م - 11 م — 48 زيارة",
   "الأربعاء 8 م - 9 م — 47 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأحد 20 ديسمبر\n• الزيارات: 25 — أمس لحد نفس الوقت 25، ومتوسط الأيام اللي فاتت 38\n• ضغطات الأزرار: 9 — أعلاها الموقع (3)\n• نسبة الضغط: 36.0 من كل 100 زائر\n• الفيديو: 3 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 1 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 2 مرة\n• أعلى ساعة: 1 ص - 2 ص (7 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأحد 20 ديسمبر\n• الزيارات: 26 — أمس لحد نفس الوقت 25، ومتوسط الأيام اللي فاتت 38\n• ضغطات الأزرار: 9 — أعلاها الموقع (3)\n• نسبة الضغط: 34.6 من كل 100 زائر\n• الفيديو: 3 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 1 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 2 مرة\n• أعلى ساعة: 1 ص - 2 ص (7 زيارة)\n• أعلى وقت في الأسبوع: الخميس 4 م - 5 م — 48 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-20",
- "today": 25,
+ "today": 26,
  "daily": [
   {
    "day": "2026-11-26",
@@ -110,7 +110,7 @@
   },
   {
    "day": "2026-12-20",
-   "count": 25
+   "count": 26
   }
  ],
  "hourly_by_day": {
@@ -752,7 +752,7 @@
    2,
    6,
    1,
-   0,
+   1,
    0,
    0,
    0,
@@ -1169,7 +1169,7 @@
    "2026-12-17": 0,
    "2026-12-18": 0,
    "2026-12-19": 0,
-   "2026-12-20": 0
+   "2026-12-20": 1
   }
  },
  "labels": {
@@ -1200,9 +1200,9 @@
  },
  "presets": {
   "all": {
-   "visits": 3950,
+   "visits": 3952,
    "clicks": 612,
-   "searches": 13,
+   "searches": 14,
    "phone_pct": 98,
    "events": [
     {
@@ -1258,7 +1258,7 @@
     {
      "id": "search-used",
      "label": "البحث في المنيو",
-     "count": 13
+     "count": 14
     },
     {
      "id": "click-facebook",
@@ -1284,7 +1284,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3866
+     "count": 3868
     },
     {
      "label": "جوجل",
@@ -1314,7 +1314,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3964
+     "count": 3966
     },
     {
      "label": "أمريكا",
@@ -1348,7 +1348,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2920
+     "count": 2922
     },
     {
      "label": "iOS",
@@ -1370,7 +1370,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3020
+     "count": 3022
     },
     {
      "label": "Safari",
@@ -1388,7 +1388,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3884
+     "count": 3886
     },
     {
      "label": "تابلت",
@@ -1401,6 +1401,10 @@
    ],
    "search_terms": [
     {
+     "term": "تشيكن",
+     "count": 3
+    },
+    {
      "term": "كريب",
      "count": 3
     },
@@ -1411,19 +1415,15 @@
     {
      "term": "فتة",
      "count": 2
-    },
-    {
-     "term": "تشيكن",
-     "count": 2
     }
    ],
    "search_none": []
   },
   "today": {
-   "visits": 27,
+   "visits": 29,
    "clicks": 9,
-   "searches": 0,
-   "phone_pct": 96,
+   "searches": 1,
+   "phone_pct": 97,
    "events": [
     {
      "id": "video-play",
@@ -1474,24 +1474,29 @@
      "id": "click-hours",
      "label": "مواعيد العمل",
      "count": 1
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 27
+     "count": 29
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 27
+     "count": 29
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 24
+     "count": 26
     },
     {
      "label": "iOS",
@@ -1505,7 +1510,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 25
+     "count": 27
     },
     {
      "label": "Safari",
@@ -1515,20 +1520,25 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 26
+     "count": 28
     },
     {
      "label": "كمبيوتر",
      "count": 1
     }
    ],
-   "search_terms": [],
+   "search_terms": [
+    {
+     "term": "تشيكن",
+     "count": 1
+    }
+   ],
    "search_none": []
   },
   "7d": {
-   "visits": 1052,
+   "visits": 1053,
    "clicks": 187,
-   "searches": 2,
+   "searches": 3,
    "phone_pct": 99,
    "events": [
     {
@@ -1577,6 +1587,11 @@
      "count": 11
     },
     {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 3
+    },
+    {
      "id": "click-credit-whatsapp",
      "label": "واتساب (كارت المنيو)",
      "count": 2
@@ -1584,11 +1599,6 @@
     {
      "id": "click-facebook",
      "label": "فيسبوك",
-     "count": 2
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
      "count": 2
     },
     {
@@ -1600,7 +1610,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1023
+     "count": 1025
     },
     {
      "label": "جوجل",
@@ -1622,7 +1632,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1062
+     "count": 1064
     },
     {
      "label": "Saudi Arabia",
@@ -1636,7 +1646,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 786
+     "count": 788
     },
     {
      "label": "iOS",
@@ -1658,7 +1668,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 806
+     "count": 807
     },
     {
      "label": "Safari",
@@ -1672,7 +1682,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1044
+     "count": 1045
     },
     {
      "label": "تابلت",
@@ -1685,6 +1695,10 @@
    ],
    "search_terms": [
     {
+     "term": "تشيكن",
+     "count": 1
+    },
+    {
      "term": "كريب",
      "count": 1
     },
@@ -1696,9 +1710,9 @@
    "search_none": []
   },
   "30d": {
-   "visits": 3951,
+   "visits": 3952,
    "clicks": 612,
-   "searches": 13,
+   "searches": 14,
    "phone_pct": 98,
    "events": [
     {
@@ -1754,7 +1768,7 @@
     {
      "id": "search-used",
      "label": "البحث في المنيو",
-     "count": 13
+     "count": 14
     },
     {
      "id": "click-facebook",
@@ -1780,7 +1794,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 3867
+     "count": 3868
     },
     {
      "label": "جوجل",
@@ -1810,7 +1824,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 3965
+     "count": 3966
     },
     {
      "label": "أمريكا",
@@ -1844,7 +1858,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 2921
+     "count": 2922
     },
     {
      "label": "iOS",
@@ -1866,7 +1880,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3021
+     "count": 3022
     },
     {
      "label": "Safari",
@@ -1884,7 +1898,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3885
+     "count": 3886
     },
     {
      "label": "تابلت",
@@ -1897,6 +1911,10 @@
    ],
    "search_terms": [
     {
+     "term": "تشيكن",
+     "count": 3
+    },
+    {
      "term": "كريب",
      "count": 3
     },
@@ -1906,10 +1924,6 @@
     },
     {
      "term": "فتة",
-     "count": 2
-    },
-    {
-     "term": "تشيكن",
      "count": 2
     }
    ],
