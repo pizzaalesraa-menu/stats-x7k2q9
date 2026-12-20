@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 17:09",
- "generated_ts": 1797779387,
+ "generated_at": "2026-12-20 17:14",
+ "generated_ts": 1797779672,
  "insights": [
   "الخميس 4 م - 5 م — 48 زيارة",
   "الثلاثاء 10 م - 11 م — 48 زيارة",
@@ -1884,7 +1884,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3045
+     "count": 3046
     },
     {
      "label": "Safari",
@@ -1902,7 +1902,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 3911
+     "count": 3912
     },
     {
      "label": "تابلت",
