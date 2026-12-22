@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22 13:09",
- "generated_ts": 1797937778,
+ "generated_at": "2026-12-22 13:14",
+ "generated_ts": 1797938059,
  "insights": [
   "الأحد 7 م - 8 م — 50 زيارة",
   "الخميس 4 م - 5 م — 48 زيارة",
@@ -1513,7 +1513,7 @@
    "visits": 33,
    "clicks": 6,
    "searches": 0,
-   "phone_pct": 91,
+   "phone_pct": 94,
    "events": [
     {
      "id": "video-play",
@@ -1564,7 +1564,7 @@
     },
     {
      "label": "iOS",
-     "count": 9
+     "count": 10
     },
     {
      "label": "Windows",
@@ -1578,13 +1578,13 @@
     },
     {
      "label": "Safari",
-     "count": 9
+     "count": 10
     }
    ],
    "sizes": [
     {
      "label": "موبايل",
-     "count": 30
+     "count": 31
     },
     {
      "label": "تابلت",
@@ -1599,7 +1599,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 985,
+   "visits": 986,
    "clicks": 171,
    "searches": 3,
    "phone_pct": 99,
@@ -1673,7 +1673,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 952
+     "count": 953
     },
     {
      "label": "جوجل",
@@ -1691,7 +1691,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 997
+     "count": 998
     },
     {
      "label": "Saudi Arabia",
@@ -1709,7 +1709,7 @@
     },
     {
      "label": "iOS",
-     "count": 259
+     "count": 260
     },
     {
      "label": "Windows",
@@ -1731,7 +1731,7 @@
     },
     {
      "label": "Safari",
-     "count": 261
+     "count": 262
     },
     {
      "label": "Firefox",
@@ -1741,7 +1741,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 972
+     "count": 973
     },
     {
      "label": "تابلت",
@@ -1769,7 +1769,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 4272,
+   "visits": 4273,
    "clicks": 656,
    "searches": 14,
    "phone_pct": 98,
@@ -1853,7 +1853,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4167
+     "count": 4168
     },
     {
      "label": "جوجل",
@@ -1883,7 +1883,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 4284
+     "count": 4285
     },
     {
      "label": "أمريكا",
@@ -1921,7 +1921,7 @@
     },
     {
      "label": "iOS",
-     "count": 1064
+     "count": 1065
     },
     {
      "label": "Windows",
@@ -1943,7 +1943,7 @@
     },
     {
      "label": "Safari",
-     "count": 1067
+     "count": 1068
     },
     {
      "label": "Firefox",
@@ -1957,7 +1957,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4195
+     "count": 4196
     },
     {
      "label": "تابلت",
