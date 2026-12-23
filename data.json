@@ -1,21 +1,16 @@
 {
- "generated_at": "2026-12-23 11:06",
- "generated_ts": 1798016788,
+ "generated_at": "2026-12-23 11:11",
+ "generated_ts": 1798017068,
  "insights": [
   "الثلاثاء 9 م - 10 م — 56 زيارة",
   "الثلاثاء 10 م - 11 م — 56 زيارة",
   "الأحد 7 م - 8 م — 50 زيارة"
  ],
- "alerts": [
-  {
-   "level": "bad",
-   "text": "مفيش زيارات خالص في آخر ساعتين."
-  }
- ],
- "summary": "📊 ملخص منيو الإسراء — الأربعاء 23 ديسمبر\n• الزيارات: 21 — أمس لحد نفس الوقت 35، ومتوسط الأيام اللي فاتت 26\n• ضغطات الأزرار: 3 — أعلاها واتساب (1)\n• نسبة الضغط: 14.3 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (11 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 9 م - 10 م — 56 زيارة\n⚠️ مفيش زيارات خالص في آخر ساعتين.",
+ "alerts": [],
+ "summary": "📊 ملخص منيو الإسراء — الأربعاء 23 ديسمبر\n• الزيارات: 22 — أمس لحد نفس الوقت 35، ومتوسط الأيام اللي فاتت 27\n• ضغطات الأزرار: 3 — أعلاها واتساب (1)\n• نسبة الضغط: 13.6 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (11 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 9 م - 10 م — 56 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-23",
- "today": 21,
+ "today": 22,
  "daily": [
   {
    "day": "2026-11-26",
@@ -127,7 +122,7 @@
   },
   {
    "day": "2026-12-23",
-   "count": 21
+   "count": 22
   }
  ],
  "hourly_by_day": {
@@ -845,7 +840,7 @@
    0,
    1,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -1340,7 +1335,7 @@
  },
  "presets": {
   "all": {
-   "visits": 4406,
+   "visits": 4407,
    "clicks": 666,
    "searches": 14,
    "phone_pct": 98,
@@ -1424,7 +1419,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4293
+     "count": 4294
     },
     {
      "label": "جوجل",
@@ -1477,6 +1472,10 @@
      "count": 1
     },
     {
+     "label": "Kuwait",
+     "count": 1
+    },
+    {
      "label": "Libya",
      "count": 1
     },
@@ -1492,7 +1491,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3235
+     "count": 3236
     },
     {
      "label": "iOS",
@@ -1514,7 +1513,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3345
+     "count": 3346
     },
     {
      "label": "Safari",
@@ -1532,7 +1531,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4327
+     "count": 4328
     },
     {
      "label": "تابلت",
@@ -1564,7 +1563,7 @@
    "search_none": []
   },
   "today": {
-   "visits": 6,
+   "visits": 7,
    "clicks": 3,
    "searches": 0,
    "phone_pct": 100,
@@ -1588,7 +1587,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 6
+     "count": 7
     }
    ],
    "countries": [
@@ -1599,12 +1598,16 @@
     {
      "label": "France",
      "count": 2
+    },
+    {
+     "label": "Kuwait",
+     "count": 1
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 4
+     "count": 5
     },
     {
      "label": "iOS",
@@ -1614,7 +1617,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4
+     "count": 5
     },
     {
      "label": "Safari",
@@ -1624,14 +1627,14 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 6
+     "count": 7
     }
    ],
    "search_terms": [],
    "search_none": []
   },
   "7d": {
-   "visits": 981,
+   "visits": 982,
    "clicks": 157,
    "searches": 1,
    "phone_pct": 98,
@@ -1710,7 +1713,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 940
+     "count": 941
     },
     {
      "label": "جوجل",
@@ -1741,12 +1744,16 @@
     {
      "label": "أمريكا",
      "count": 2
+    },
+    {
+     "label": "Kuwait",
+     "count": 1
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 705
+     "count": 706
     },
     {
      "label": "iOS",
@@ -1768,7 +1775,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 725
+     "count": 726
     },
     {
      "label": "Safari",
@@ -1782,7 +1789,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 965
+     "count": 966
     },
     {
      "label": "تابلت",
@@ -1802,7 +1809,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 4406,
+   "visits": 4407,
    "clicks": 666,
    "searches": 14,
    "phone_pct": 98,
@@ -1886,7 +1893,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4293
+     "count": 4294
     },
     {
      "label": "جوجل",
@@ -1939,6 +1946,10 @@
      "count": 1
     },
     {
+     "label": "Kuwait",
+     "count": 1
+    },
+    {
      "label": "Libya",
      "count": 1
     },
@@ -1954,7 +1965,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3235
+     "count": 3236
     },
     {
      "label": "iOS",
@@ -1976,7 +1987,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3345
+     "count": 3346
     },
     {
      "label": "Safari",
@@ -1994,7 +2005,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4327
+     "count": 4328
     },
     {
      "label": "تابلت",
