@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23 09:15",
- "generated_ts": 1798010127,
+ "generated_at": "2026-12-23 09:20",
+ "generated_ts": 1798010440,
  "insights": [
   "الثلاثاء 9 م - 10 م — 56 زيارة",
   "الثلاثاء 10 م - 11 م — 56 زيارة",
   "الأحد 7 م - 8 م — 50 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الأربعاء 23 ديسمبر\n• الزيارات: 21 — أمس لحد نفس الوقت 26، ومتوسط الأيام اللي فاتت 21\n• ضغطات الأزرار: 2 — أعلاها واتساب (1)\n• نسبة الضغط: 9.5 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (11 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 9 م - 10 م — 56 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الأربعاء 23 ديسمبر\n• الزيارات: 21 — أمس لحد نفس الوقت 26، ومتوسط الأيام اللي فاتت 21\n• ضغطات الأزرار: 3 — أعلاها واتساب (1)\n• نسبة الضغط: 14.3 من كل 100 زائر\n• أعلى ساعة: 12 ص - 1 ص (11 زيارة)\n• أعلى وقت في الأسبوع: الثلاثاء 9 م - 10 م — 56 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-23",
  "today": 21,
@@ -1244,7 +1244,7 @@
    "2026-12-20": 0,
    "2026-12-21": 0,
    "2026-12-22": 0,
-   "2026-12-23": 0
+   "2026-12-23": 1
   },
   "click-tiktok": {
    "2026-11-26": 0,
@@ -1335,8 +1335,8 @@
  },
  "presets": {
   "all": {
-   "visits": 4405,
-   "clicks": 665,
+   "visits": 4406,
+   "clicks": 666,
    "searches": 14,
    "phone_pct": 98,
    "events": [
@@ -1408,7 +1408,7 @@
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 6
+     "count": 7
     },
     {
      "id": "click-tiktok",
@@ -1419,7 +1419,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4292
+     "count": 4293
     },
     {
      "label": "جوجل",
@@ -1460,12 +1460,12 @@
      "count": 11
     },
     {
-     "label": "إيطاليا",
+     "label": "France",
      "count": 2
     },
     {
-     "label": "France",
-     "count": 1
+     "label": "إيطاليا",
+     "count": 2
     },
     {
      "label": "United Kingdom",
@@ -1487,7 +1487,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3234
+     "count": 3235
     },
     {
      "label": "iOS",
@@ -1509,7 +1509,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3344
+     "count": 3345
     },
     {
      "label": "Safari",
@@ -1527,7 +1527,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4326
+     "count": 4327
     },
     {
      "label": "تابلت",
@@ -1559,8 +1559,8 @@
    "search_none": []
   },
   "today": {
-   "visits": 5,
-   "clicks": 2,
+   "visits": 6,
+   "clicks": 3,
    "searches": 0,
    "phone_pct": 100,
    "events": [
@@ -1573,12 +1573,17 @@
      "id": "click-reviews",
      "label": "التقييمات",
      "count": 1
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 5
+     "count": 6
     }
    ],
    "countries": [
@@ -1588,13 +1593,13 @@
     },
     {
      "label": "France",
-     "count": 1
+     "count": 2
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 3
+     "count": 4
     },
     {
      "label": "iOS",
@@ -1604,7 +1609,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3
+     "count": 4
     },
     {
      "label": "Safari",
@@ -1614,7 +1619,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5
+     "count": 6
     }
    ],
    "search_terms": [],
@@ -1622,7 +1627,7 @@
   },
   "7d": {
    "visits": 981,
-   "clicks": 156,
+   "clicks": 157,
    "searches": 1,
    "phone_pct": 98,
    "events": [
@@ -1687,6 +1692,11 @@
      "count": 1
     },
     {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 1
+    },
+    {
      "id": "search-used",
      "label": "البحث في المنيو",
      "count": 1
@@ -1695,7 +1705,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 939
+     "count": 940
     },
     {
      "label": "جوجل",
@@ -1720,18 +1730,18 @@
      "count": 5
     },
     {
-     "label": "أمريكا",
+     "label": "France",
      "count": 2
     },
     {
-     "label": "France",
-     "count": 1
+     "label": "أمريكا",
+     "count": 2
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 704
+     "count": 705
     },
     {
      "label": "iOS",
@@ -1753,7 +1763,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 724
+     "count": 725
     },
     {
      "label": "Safari",
@@ -1767,7 +1777,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 964
+     "count": 965
     },
     {
      "label": "تابلت",
@@ -1787,8 +1797,8 @@
    "search_none": []
   },
   "30d": {
-   "visits": 4405,
-   "clicks": 665,
+   "visits": 4406,
+   "clicks": 666,
    "searches": 14,
    "phone_pct": 98,
    "events": [
@@ -1860,7 +1870,7 @@
     {
      "id": "click-credit-call",
      "label": "اتصال (كارت المنيو)",
-     "count": 6
+     "count": 7
     },
     {
      "id": "click-tiktok",
@@ -1871,7 +1881,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4292
+     "count": 4293
     },
     {
      "label": "جوجل",
@@ -1912,12 +1922,12 @@
      "count": 11
     },
     {
-     "label": "إيطاليا",
+     "label": "France",
      "count": 2
     },
     {
-     "label": "France",
-     "count": 1
+     "label": "إيطاليا",
+     "count": 2
     },
     {
      "label": "United Kingdom",
@@ -1939,7 +1949,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3234
+     "count": 3235
     },
     {
      "label": "iOS",
@@ -1961,7 +1971,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3344
+     "count": 3345
     },
     {
      "label": "Safari",
@@ -1979,7 +1989,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4326
+     "count": 4327
     },
     {
      "label": "تابلت",
