@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24 23:29",
- "generated_ts": 1798147747,
+ "generated_at": "2026-12-24 23:34",
+ "generated_ts": 1798148052,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الخميس 7 م - 8 م — 62 زيارة",
   "الخميس 10 م - 11 م — 62 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الخميس 24 ديسمبر\n• الزيارات: 260 — أمس لحد نفس الوقت 132، ومتوسط الأيام اللي فاتت 141\n• ضغطات الأزرار: 64 — أعلاها واتساب (16)\n• نسبة الضغط: 24.6 من كل 100 زائر\n• الفيديو: 27 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 3 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 10 م - 11 م (33 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الخميس 24 ديسمبر\n• الزيارات: 263 — أمس لحد نفس الوقت 132، ومتوسط الأيام اللي فاتت 142\n• ضغطات الأزرار: 64 — أعلاها واتساب (16)\n• نسبة الضغط: 24.3 من كل 100 زائر\n• الفيديو: 27 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 4 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 10 م - 11 م (33 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-24",
- "today": 260,
+ "today": 263,
  "daily": [
   {
    "day": "2026-11-26",
@@ -126,7 +126,7 @@
   },
   {
    "day": "2026-12-24",
-   "count": 260
+   "count": 263
   }
  ],
  "hourly_by_day": {
@@ -882,7 +882,7 @@
    30,
    19,
    33,
-   7
+   10
   ]
  },
  "events_daily": {
@@ -1163,7 +1163,7 @@
    "2026-12-21": 2,
    "2026-12-22": 0,
    "2026-12-23": 2,
-   "2026-12-24": 3
+   "2026-12-24": 4
   },
   "click-credit-whatsapp": {
    "2026-11-26": 0,
@@ -1371,16 +1371,16 @@
   "video-play": "تشغيل الفيديو"
  },
  "app": {
-  "installs_today": 3,
+  "installs_today": 4,
   "opens_today": 4,
-  "installs_total": 27,
+  "installs_total": 28,
   "opens_total": 39,
   "first_day": "2026-12-07",
   "note": "التثبيت بيتحسب لما المتصفح يخلّص تثبيت الأيقونة، والفتح بيتحسب لما المنيو يتفتح من الأيقونة نفسها. العدّ بدأ 7 ديسمبر 2026، فأي تثبيت قبل كده مش محسوب."
  },
  "presets": {
   "all": {
-   "visits": 4905,
+   "visits": 4909,
    "clicks": 746,
    "searches": 15,
    "phone_pct": 98,
@@ -1428,7 +1428,7 @@
     {
      "id": "app-install",
      "label": "تثبيت الأيقونة",
-     "count": 27
+     "count": 28
     },
     {
      "id": "click-credit-whatsapp",
@@ -1464,7 +1464,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4770
+     "count": 4773
     },
     {
      "label": "جوجل",
@@ -1472,7 +1472,7 @@
     },
     {
      "label": "App",
-     "count": 23
+     "count": 24
     },
     {
      "label": "Bing",
@@ -1494,11 +1494,11 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 4906
+     "count": 4909
     },
     {
      "label": "أمريكا",
-     "count": 39
+     "count": 40
     },
     {
      "label": "Saudi Arabia",
@@ -1540,7 +1540,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3632
+     "count": 3636
     },
     {
      "label": "iOS",
@@ -1562,7 +1562,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3749
+     "count": 3753
     },
     {
      "label": "Safari",
@@ -1580,7 +1580,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4817
+     "count": 4821
     },
     {
      "label": "تابلت",
@@ -1612,7 +1612,7 @@
    "search_none": []
   },
   "today": {
-   "visits": 340,
+   "visits": 344,
    "clicks": 64,
    "searches": 1,
    "phone_pct": 99,
@@ -1660,7 +1660,7 @@
     {
      "id": "app-install",
      "label": "تثبيت الأيقونة",
-     "count": 3
+     "count": 4
     },
     {
      "id": "click-credit-whatsapp",
@@ -1686,7 +1686,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 326
+     "count": 329
     },
     {
      "label": "جوجل",
@@ -1697,6 +1697,10 @@
      "count": 4
     },
     {
+     "label": "App",
+     "count": 1
+    },
+    {
      "label": "بحث هواوي",
      "count": 1
     }
@@ -1704,11 +1708,11 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 331
+     "count": 334
     },
     {
      "label": "أمريكا",
-     "count": 6
+     "count": 7
     },
     {
      "label": "Iraq",
@@ -1722,7 +1726,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 278
+     "count": 282
     },
     {
      "label": "iOS",
@@ -1736,7 +1740,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 281
+     "count": 285
     },
     {
      "label": "Safari",
@@ -1746,7 +1750,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 335
+     "count": 339
     },
     {
      "label": "تابلت",
@@ -1766,7 +1770,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1303,
+   "visits": 1307,
    "clicks": 212,
    "searches": 2,
    "phone_pct": 98,
@@ -1814,7 +1818,7 @@
     {
      "id": "app-install",
      "label": "تثبيت الأيقونة",
-     "count": 13
+     "count": 14
     },
     {
      "id": "click-hours",
@@ -1845,7 +1849,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1245
+     "count": 1248
     },
     {
      "label": "جوجل",
@@ -1853,7 +1857,7 @@
     },
     {
      "label": "App",
-     "count": 6
+     "count": 7
     },
     {
      "label": "Bing",
@@ -1871,11 +1875,11 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1298
+     "count": 1301
     },
     {
      "label": "أمريكا",
-     "count": 9
+     "count": 10
     },
     {
      "label": "Saudi Arabia",
@@ -1901,7 +1905,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 962
+     "count": 966
     },
     {
      "label": "iOS",
@@ -1923,7 +1927,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 988
+     "count": 992
     },
     {
      "label": "Safari",
@@ -1941,7 +1945,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1282
+     "count": 1286
     },
     {
      "label": "تابلت",
@@ -1965,7 +1969,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 4905,
+   "visits": 4909,
    "clicks": 746,
    "searches": 15,
    "phone_pct": 98,
@@ -2013,7 +2017,7 @@
     {
      "id": "app-install",
      "label": "تثبيت الأيقونة",
-     "count": 27
+     "count": 28
     },
     {
      "id": "click-credit-whatsapp",
@@ -2049,7 +2053,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 4770
+     "count": 4773
     },
     {
      "label": "جوجل",
@@ -2057,7 +2061,7 @@
     },
     {
      "label": "App",
-     "count": 23
+     "count": 24
     },
     {
      "label": "Bing",
@@ -2079,11 +2083,11 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 4906
+     "count": 4909
     },
     {
      "label": "أمريكا",
-     "count": 39
+     "count": 40
     },
     {
      "label": "Saudi Arabia",
@@ -2125,7 +2129,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 3632
+     "count": 3636
     },
     {
      "label": "iOS",
@@ -2147,7 +2151,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 3749
+     "count": 3753
     },
     {
      "label": "Safari",
@@ -2165,7 +2169,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 4817
+     "count": 4822
     },
     {
      "label": "تابلت",
