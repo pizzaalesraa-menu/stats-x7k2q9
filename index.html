@@ -178,6 +178,7 @@ function update(){
  const appEv=ev.filter(e=>e.id.indexOf('app-')===0);
  const appInstalls=appEv.filter(e=>e.id==='app-install').reduce((s,e)=>s+e.count,0);
  const videoPlays=ev.filter(e=>e.id==='video-play').reduce((s,e)=>s+e.count,0);
+ const orders=ev.filter(e=>e.id==='order').reduce((s,e)=>s+e.count,0);
  const visitsR=dailyV.reduce((a,b)=>a+b,0);
  const hh=new Array(24).fill(0);
  days.forEach(d=>{const a=D.hourly_by_day[d];if(a)for(let i=0;i<24;i++)hh[i]+=a[i]||0});
@@ -185,7 +186,7 @@ function update(){
  const bi=dailyV.indexOf(Math.max(...dailyV));
  const kp=(CUR==='custom'||CUR==='today')?'زيارات الفترة':'إجمالي الزيارات';
  const totalV=(CUR==='custom')?visitsR:D.presets[CUR].visits;
- const kpis=[[totalV,CUR==='today'?'زيارات النهارده':kp],[clicks,'ضغطات الأزرار'],[appInstalls,'تثبيتات الأيقونة'],[videoPlays,'تشغيل الفيديو'],[totalV?Math.round(100*clicks/totalV)+'%':'0%','نسبة الضغط على الأزرار'],[visitsR?pk+':00':'-','ساعة الذروة'],[days.length?Math.round(visitsR/days.length):0,'متوسط الزيارات يوميًا'],[days.length&&visitsR?days[bi].slice(5)+' ('+dailyV[bi]+')':'-','أحسن يوم']];
+ const kpis=[[totalV,CUR==='today'?'زيارات النهارده':kp],[clicks,'ضغطات الأزرار'],[orders,'أوردرات'],[appInstalls,'تثبيتات الأيقونة'],[videoPlays,'تشغيل الفيديو'],[totalV?Math.round(100*clicks/totalV)+'%':'0%','نسبة الضغط على الأزرار'],[visitsR?pk+':00':'-','ساعة الذروة'],[days.length?Math.round(visitsR/days.length):0,'متوسط الزيارات يوميًا'],[days.length&&visitsR?days[bi].slice(5)+' ('+dailyV[bi]+')':'-','أحسن يوم']];
  $('kpis').innerHTML=kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
  const rows=days.map(d=>({day:d,count:dailyMap[d]||0}));
  const m=Math.max(1,...rows.map(x=>x.count));

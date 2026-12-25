@@ -13,7 +13,7 @@ def get(p, start, extra=""):
     r = urllib.request.Request(f"{B}/{p}?{q}", headers={"Authorization": "Bearer " + T, "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(r, timeout=30))
 
-LABELS = {"click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","click-credit-whatsapp":"واتساب (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك","app-install":"تثبيت الأيقونة","app-open":"فتح المنيو من الأيقونة","video-play":"تشغيل الفيديو"}
+LABELS = {"order":"أوردر","click-whatsapp":"واتساب","click-hotline":"الخط الساخن","click-location":"لوكيشن الفرع","click-website":"الموقع","click-branch-map":"خريطة الفروع","click-credit-call":"اتصال (كارت المنيو)","click-credit-whatsapp":"واتساب (كارت المنيو)","search-used":"البحث في المنيو","click-hours":"مواعيد العمل","click-reviews":"التقييمات","click-facebook":"فيسبوك","click-instagram":"انستجرام","click-tiktok":"تيك توك","app-install":"تثبيت الأيقونة","app-open":"فتح المنيو من الأيقونة","video-play":"تشغيل الفيديو"}
 RN = {"":"مباشر / غير معروف","Google":"جوجل","www.bing.com":"Bing","search-dra.dt.dbankcloud.com":"بحث هواوي","www.facebook.com":"فيسبوك","www.petalsearch.com":"Petal"}
 CN = {"Egypt":"مصر","United States":"أمريكا","Italy":"إيطاليا"}
 SZ = {"phone":"موبايل","tablet":"تابلت","desktop":"كمبيوتر","desktophd":"كمبيوتر HD","unknown":"غير معروف"}
@@ -111,6 +111,7 @@ for key, st in PRESETS.items():
     presets[key] = {
         "visits": total,
         "clicks": sum(e["count"] for e in events if e["id"].startswith("click-")),
+        "orders": sum(e["count"] for e in events if e["id"] == "order"),
         "searches": sum(e["count"] for e in events if e["id"].startswith("search-")),
         "phone_pct": round(100 * phone / total) if total else 0,
         "events": events,
@@ -242,6 +243,9 @@ if today_clicks:
     S.append(f"• نسبة الضغط: {conv} من كل 100 زائر")
 else:
     S.append("• مفيش ضغطات أزرار النهارده لحد دلوقتي")
+ord_today = today_ev.get("order", 0)
+if ord_today:
+    S.append(f"• الأوردرات: {ord_today} أوردر اتبعت على واتساب النهارده")
 vid_today = today_ev.get("video-play", 0)
 if vid_today:
     S.append(f"• الفيديو: {vid_today} واحد شغّل الفيديو اللي فوق المنيو النهارده")
@@ -313,7 +317,7 @@ def build_xlsx(key, fname):
     ws.append(["المؤشر", "القيمة"])
     for c in ws[1]:
         c.font = Font(bold=True, color="FFFFFF"); c.fill = PatternFill("solid", fgColor="C8102E")
-    for r in [("الفترة", f"{pdays[0] if pdays else st} إلى {today_s}"), ("آخر تحديث", data["generated_at"]), ("إجمالي الزيارات", p["visits"]), ("زيارات اليوم", data["today"]), ("إجمالي ضغطات الأزرار", p["clicks"]), ("عمليات البحث", p["searches"]), ("نسبة الموبايل %", p["phone_pct"])]:
+    for r in [("الفترة", f"{pdays[0] if pdays else st} إلى {today_s}"), ("آخر تحديث", data["generated_at"]), ("إجمالي الزيارات", p["visits"]), ("زيارات اليوم", data["today"]), ("إجمالي ضغطات الأزرار", p["clicks"]), ("الأوردرات", p["orders"]), ("عمليات البحث", p["searches"]), ("نسبة الموبايل %", p["phone_pct"])]:
         ws.append(list(r))
     ws.column_dimensions["A"].width = 28; ws.column_dimensions["B"].width = 26
     sheet(wb, "الزيارات اليومية", [(d, byday[d]["daily"]) for d in pdays], ["اليوم", "الزيارات", "النسبة"], p["visits"])
