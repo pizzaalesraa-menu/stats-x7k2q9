@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26 00:45",
- "generated_ts": 1798238718,
+ "generated_at": "2026-12-26 00:50",
+ "generated_ts": 1798239012,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الجمعة 5 م - 6 م — 66 زيارة",
@@ -1568,7 +1568,7 @@
     },
     {
      "label": "Bing",
-     "count": 18
+     "count": 19
     },
     {
      "label": "بحث هواوي",
@@ -1590,7 +1590,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 42
+     "count": 43
     },
     {
      "label": "Saudi Arabia",
@@ -1644,7 +1644,7 @@
     },
     {
      "label": "Windows",
-     "count": 115
+     "count": 116
     },
     {
      "label": "Linux",
@@ -1658,7 +1658,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4035
+     "count": 4036
     },
     {
      "label": "Safari",
@@ -1684,7 +1684,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 124
+     "count": 125
     },
     {
      "label": "كمبيوتر HD",
@@ -1830,11 +1830,11 @@
      "count": 65
     },
     {
-     "label": "App",
-     "count": 4
+     "label": "Bing",
+     "count": 5
     },
     {
-     "label": "Bing",
+     "label": "App",
      "count": 4
     },
     {
@@ -1853,7 +1853,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 11
+     "count": 12
     },
     {
      "label": "France",
@@ -1891,7 +1891,7 @@
     },
     {
      "label": "Windows",
-     "count": 22
+     "count": 23
     },
     {
      "label": "Linux",
@@ -1905,7 +1905,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1040
+     "count": 1041
     },
     {
      "label": "Safari",
@@ -1931,7 +1931,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 21
+     "count": 22
     },
     {
      "label": "كمبيوتر HD",
@@ -2048,7 +2048,7 @@
     },
     {
      "label": "Bing",
-     "count": 18
+     "count": 19
     },
     {
      "label": "بحث هواوي",
@@ -2070,7 +2070,7 @@
     },
     {
      "label": "أمريكا",
-     "count": 42
+     "count": 43
     },
     {
      "label": "Saudi Arabia",
@@ -2124,7 +2124,7 @@
     },
     {
      "label": "Windows",
-     "count": 115
+     "count": 116
     },
     {
      "label": "Linux",
@@ -2138,7 +2138,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4035
+     "count": 4036
     },
     {
      "label": "Safari",
@@ -2164,7 +2164,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 124
+     "count": 125
     },
     {
      "label": "كمبيوتر HD",
