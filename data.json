@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 14:11",
- "generated_ts": 1798459901,
+ "generated_at": "2026-12-28 14:16",
+ "generated_ts": 1798460187,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الجمعة 5 م - 6 م — 66 زيارة",
   "الجمعة 6 م - 7 م — 64 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 39 — أمس لحد نفس الوقت 56، ومتوسط الأيام اللي فاتت 63\n• ضغطات الأزرار: 3 — أعلاها واتساب (1)\n• نسبة الضغط: 7.7 من كل 100 زائر\n• الفيديو: 4 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 2 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 11 ص - 12 م (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 39 — أمس لحد نفس الوقت 56، ومتوسط الأيام اللي فاتت 63\n• ضغطات الأزرار: 4 — أعلاها واتساب (1)\n• نسبة الضغط: 10.3 من كل 100 زائر\n• الفيديو: 4 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 2 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 11 ص - 12 م (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-28",
  "today": 39,
@@ -1109,7 +1109,7 @@
    "2026-12-25": 17,
    "2026-12-26": 5,
    "2026-12-27": 6,
-   "2026-12-28": 0
+   "2026-12-28": 1
   },
   "click-location": {
    "2026-11-26": 0,
@@ -1561,8 +1561,8 @@
  },
  "presets": {
   "all": {
-   "visits": 5761,
-   "clicks": 865,
+   "visits": 5762,
+   "clicks": 866,
    "orders": 0,
    "searches": 17,
    "phone_pct": 98,
@@ -1580,7 +1580,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 173
+     "count": 174
     },
     {
      "id": "click-location",
@@ -1650,7 +1650,7 @@
     },
     {
      "label": "جوجل",
-     "count": 193
+     "count": 194
     },
     {
      "label": "App",
@@ -1676,7 +1676,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5768
+     "count": 5769
     },
     {
      "label": "أمريكا",
@@ -1730,7 +1730,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4270
+     "count": 4271
     },
     {
      "label": "iOS",
@@ -1752,7 +1752,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4405
+     "count": 4406
     },
     {
      "label": "Safari",
@@ -1770,7 +1770,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5667
+     "count": 5668
     },
     {
      "label": "تابلت",
@@ -1810,11 +1810,11 @@
    "search_none": []
   },
   "today": {
-   "visits": 39,
-   "clicks": 3,
+   "visits": 40,
+   "clicks": 4,
    "orders": 0,
    "searches": 0,
-   "phone_pct": 97,
+   "phone_pct": 98,
    "events": [
     {
      "id": "video-play",
@@ -1837,6 +1837,11 @@
      "count": 1
     },
     {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 1
+    },
+    {
      "id": "click-location",
      "label": "لوكيشن الفرع",
      "count": 1
@@ -1854,7 +1859,7 @@
     },
     {
      "label": "جوجل",
-     "count": 6
+     "count": 7
     },
     {
      "label": "App",
@@ -1864,13 +1869,13 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 39
+     "count": 40
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 33
+     "count": 34
     },
     {
      "label": "iOS",
@@ -1884,7 +1889,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 32
+     "count": 33
     },
     {
      "label": "Safari",
@@ -1898,7 +1903,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 38
+     "count": 39
     },
     {
      "label": "تابلت",
@@ -1909,8 +1914,8 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1526,
-   "clicks": 215,
+   "visits": 1527,
+   "clicks": 216,
    "orders": 0,
    "searches": 4,
    "phone_pct": 98,
@@ -1928,7 +1933,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 50
+     "count": 51
     },
     {
      "id": "click-hotline",
@@ -1993,7 +1998,7 @@
     },
     {
      "label": "جوجل",
-     "count": 77
+     "count": 78
     },
     {
      "label": "Bing",
@@ -2015,7 +2020,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1517
+     "count": 1518
     },
     {
      "label": "أمريكا",
@@ -2049,7 +2054,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1151
+     "count": 1152
     },
     {
      "label": "iOS",
@@ -2071,7 +2076,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1180
+     "count": 1181
     },
     {
      "label": "Safari",
@@ -2089,7 +2094,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1502
+     "count": 1503
     },
     {
      "label": "تابلت",
@@ -2125,8 +2130,8 @@
    "search_none": []
   },
   "30d": {
-   "visits": 5756,
-   "clicks": 865,
+   "visits": 5757,
+   "clicks": 866,
    "orders": 0,
    "searches": 17,
    "phone_pct": 98,
@@ -2144,7 +2149,7 @@
     {
      "id": "click-website",
      "label": "الموقع",
-     "count": 173
+     "count": 174
     },
     {
      "id": "click-location",
@@ -2214,7 +2219,7 @@
     },
     {
      "label": "جوجل",
-     "count": 192
+     "count": 193
     },
     {
      "label": "App",
@@ -2240,7 +2245,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5766
+     "count": 5767
     },
     {
      "label": "أمريكا",
@@ -2294,7 +2299,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4270
+     "count": 4271
     },
     {
      "label": "iOS",
@@ -2316,7 +2321,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4401
+     "count": 4402
     },
     {
      "label": "Safari",
@@ -2334,7 +2339,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5666
+     "count": 5667
     },
     {
      "label": "تابلت",
