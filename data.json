@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28 15:47",
- "generated_ts": 1798465648,
+ "generated_at": "2026-12-28 15:52",
+ "generated_ts": 1798465952,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الجمعة 5 م - 6 م — 66 زيارة",
   "الجمعة 6 م - 7 م — 64 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 46 — أمس لحد نفس الوقت 63، ومتوسط الأيام اللي فاتت 74\n• ضغطات الأزرار: 6 — أعلاها واتساب (2)\n• نسبة الضغط: 13.0 من كل 100 زائر\n• الفيديو: 4 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 2 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 4 مرة\n• أعلى ساعة: 11 ص - 12 م (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 47 — أمس لحد نفس الوقت 63، ومتوسط الأيام اللي فاتت 74\n• ضغطات الأزرار: 9 — أعلاها واتساب (3)\n• نسبة الضغط: 19.1 من كل 100 زائر\n• الفيديو: 4 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 2 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 5 مرة\n• أعلى ساعة: 11 ص - 12 م (6 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-28",
- "today": 46,
+ "today": 47,
  "daily": [
   {
    "day": "2026-11-26",
@@ -142,7 +142,7 @@
   },
   {
    "day": "2026-12-28",
-   "count": 46
+   "count": 47
   }
  ],
  "hourly_by_day": {
@@ -994,7 +994,7 @@
    4,
    5,
    5,
-   2,
+   3,
    0,
    0,
    0,
@@ -1074,7 +1074,7 @@
    "2026-12-25": 20,
    "2026-12-26": 8,
    "2026-12-27": 9,
-   "2026-12-28": 2
+   "2026-12-28": 3
   },
   "click-website": {
    "2026-11-26": 0,
@@ -1179,7 +1179,7 @@
    "2026-12-25": 8,
    "2026-12-26": 3,
    "2026-12-27": 2,
-   "2026-12-28": 0
+   "2026-12-28": 1
   },
   "click-reviews": {
    "2026-11-26": 0,
@@ -1284,7 +1284,7 @@
    "2026-12-25": 1,
    "2026-12-26": 5,
    "2026-12-27": 4,
-   "2026-12-28": 4
+   "2026-12-28": 5
   },
   "app-install": {
    "2026-11-26": 0,
@@ -1389,7 +1389,7 @@
    "2026-12-25": 1,
    "2026-12-26": 1,
    "2026-12-27": 0,
-   "2026-12-28": 0
+   "2026-12-28": 1
   },
   "click-credit-call": {
    "2026-11-26": 0,
@@ -1553,16 +1553,16 @@
  },
  "app": {
   "installs_today": 2,
-  "opens_today": 4,
+  "opens_today": 5,
   "installs_total": 40,
-  "opens_total": 54,
+  "opens_total": 55,
   "first_day": "2026-12-07",
   "note": "التثبيت بيتحسب لما المتصفح يخلّص تثبيت الأيقونة، والفتح بيتحسب لما المنيو يتفتح من الأيقونة نفسها. العدّ بدأ 7 ديسمبر 2026، فأي تثبيت قبل كده مش محسوب."
  },
  "presets": {
   "all": {
-   "visits": 5771,
-   "clicks": 868,
+   "visits": 5776,
+   "clicks": 871,
    "orders": 0,
    "searches": 17,
    "phone_pct": 98,
@@ -1575,7 +1575,7 @@
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 234
+     "count": 235
     },
     {
      "id": "click-website",
@@ -1590,7 +1590,7 @@
     {
      "id": "click-hotline",
      "label": "الخط الساخن",
-     "count": 107
+     "count": 108
     },
     {
      "id": "click-reviews",
@@ -1605,7 +1605,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 54
+     "count": 55
     },
     {
      "id": "app-install",
@@ -1625,7 +1625,7 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 12
+     "count": 13
     },
     {
      "id": "click-credit-call",
@@ -1646,7 +1646,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 5591
+     "count": 5595
     },
     {
      "label": "جوجل",
@@ -1654,7 +1654,7 @@
     },
     {
      "label": "App",
-     "count": 30
+     "count": 31
     },
     {
      "label": "Bing",
@@ -1676,7 +1676,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5778
+     "count": 5783
     },
     {
      "label": "أمريكا",
@@ -1730,11 +1730,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4279
+     "count": 4283
     },
     {
      "label": "iOS",
-     "count": 1409
+     "count": 1410
     },
     {
      "label": "Windows",
@@ -1752,11 +1752,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4414
+     "count": 4418
     },
     {
      "label": "Safari",
-     "count": 1412
+     "count": 1413
     },
     {
      "label": "Firefox",
@@ -1770,7 +1770,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5676
+     "count": 5681
     },
     {
      "label": "تابلت",
@@ -1810,26 +1810,26 @@
    "search_none": []
   },
   "today": {
-   "visits": 49,
-   "clicks": 6,
+   "visits": 54,
+   "clicks": 9,
    "orders": 0,
    "searches": 0,
    "phone_pct": 96,
    "events": [
+    {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
+     "count": 5
+    },
     {
      "id": "video-play",
      "label": "تشغيل الفيديو",
      "count": 4
     },
     {
-     "id": "app-open",
-     "label": "فتح المنيو من الأيقونة",
-     "count": 4
-    },
-    {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 2
+     "count": 3
     },
     {
      "id": "click-location",
@@ -1847,15 +1847,25 @@
      "count": 1
     },
     {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 1
+    },
+    {
      "id": "click-branch-map",
      "label": "خريطة الفروع",
+     "count": 1
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
      "count": 1
     }
    ],
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 40
+     "count": 44
     },
     {
      "label": "جوجل",
@@ -1863,23 +1873,23 @@
     },
     {
      "label": "App",
-     "count": 2
+     "count": 3
     }
    ],
    "countries": [
     {
      "label": "مصر",
-     "count": 49
+     "count": 54
     }
    ],
    "systems": [
     {
      "label": "Android",
-     "count": 42
+     "count": 46
     },
     {
      "label": "iOS",
-     "count": 6
+     "count": 7
     },
     {
      "label": "macOS",
@@ -1889,11 +1899,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 41
+     "count": 45
     },
     {
      "label": "Safari",
-     "count": 7
+     "count": 8
     },
     {
      "label": "Firefox",
@@ -1903,7 +1913,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 47
+     "count": 52
     },
     {
      "label": "تابلت",
@@ -1914,8 +1924,8 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1536,
-   "clicks": 218,
+   "visits": 1541,
+   "clicks": 221,
    "orders": 0,
    "searches": 4,
    "phone_pct": 98,
@@ -1928,7 +1938,7 @@
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 67
+     "count": 68
     },
     {
      "id": "click-website",
@@ -1938,7 +1948,7 @@
     {
      "id": "click-hotline",
      "label": "الخط الساخن",
-     "count": 27
+     "count": 28
     },
     {
      "id": "click-location",
@@ -1946,13 +1956,13 @@
      "count": 24
     },
     {
-     "id": "click-reviews",
-     "label": "التقييمات",
-     "count": 21
-    },
-    {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
+     "count": 22
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
      "count": 21
     },
     {
@@ -1973,7 +1983,7 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 4
+     "count": 5
     },
     {
      "id": "search-used",
@@ -1994,19 +2004,19 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1455
+     "count": 1459
     },
     {
      "label": "جوجل",
      "count": 78
     },
     {
-     "label": "Bing",
+     "label": "App",
      "count": 9
     },
     {
-     "label": "App",
-     "count": 8
+     "label": "Bing",
+     "count": 9
     },
     {
      "label": "بحث هواوي",
@@ -2020,7 +2030,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1527
+     "count": 1532
     },
     {
      "label": "أمريكا",
@@ -2054,11 +2064,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 1160
+     "count": 1164
     },
     {
      "label": "iOS",
-     "count": 354
+     "count": 355
     },
     {
      "label": "Windows",
@@ -2076,11 +2086,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 1189
+     "count": 1193
     },
     {
      "label": "Safari",
-     "count": 354
+     "count": 355
     },
     {
      "label": "Firefox",
@@ -2094,7 +2104,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 1511
+     "count": 1516
     },
     {
      "label": "تابلت",
@@ -2130,8 +2140,8 @@
    "search_none": []
   },
   "30d": {
-   "visits": 5766,
-   "clicks": 868,
+   "visits": 5771,
+   "clicks": 871,
    "orders": 0,
    "searches": 17,
    "phone_pct": 98,
@@ -2144,7 +2154,7 @@
     {
      "id": "click-whatsapp",
      "label": "واتساب",
-     "count": 234
+     "count": 235
     },
     {
      "id": "click-website",
@@ -2159,7 +2169,7 @@
     {
      "id": "click-hotline",
      "label": "الخط الساخن",
-     "count": 107
+     "count": 108
     },
     {
      "id": "click-reviews",
@@ -2174,7 +2184,7 @@
     {
      "id": "app-open",
      "label": "فتح المنيو من الأيقونة",
-     "count": 54
+     "count": 55
     },
     {
      "id": "app-install",
@@ -2194,7 +2204,7 @@
     {
      "id": "click-hours",
      "label": "مواعيد العمل",
-     "count": 12
+     "count": 13
     },
     {
      "id": "click-credit-call",
@@ -2215,7 +2225,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 5588
+     "count": 5592
     },
     {
      "label": "جوجل",
@@ -2223,7 +2233,7 @@
     },
     {
      "label": "App",
-     "count": 30
+     "count": 31
     },
     {
      "label": "Bing",
@@ -2245,7 +2255,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5776
+     "count": 5781
     },
     {
      "label": "أمريكا",
@@ -2299,11 +2309,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4279
+     "count": 4283
     },
     {
      "label": "iOS",
-     "count": 1408
+     "count": 1409
     },
     {
      "label": "Windows",
@@ -2321,11 +2331,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4410
+     "count": 4414
     },
     {
      "label": "Safari",
-     "count": 1411
+     "count": 1412
     },
     {
      "label": "Firefox",
@@ -2339,7 +2349,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5675
+     "count": 5680
     },
     {
      "label": "تابلت",
