@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28 23:49",
- "generated_ts": 1798494578,
+ "generated_at": "2026-12-28 23:54",
+ "generated_ts": 1798494861,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الجمعة 5 م - 6 م — 66 زيارة",
   "الجمعة 6 م - 7 م — 64 زيارة"
  ],
  "alerts": [],
- "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 137 — أمس لحد نفس الوقت 153، ومتوسط الأيام اللي فاتت 182\n• ضغطات الأزرار: 28 — أعلاها واتساب (9)\n• نسبة الضغط: 20.4 من كل 100 زائر\n• الفيديو: 9 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 3 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 7 مرة\n• أعلى ساعة: 8 م - 9 م (21 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
+ "summary": "📊 ملخص منيو الإسراء — الاثنين 28 ديسمبر\n• الزيارات: 138 — أمس لحد نفس الوقت 153، ومتوسط الأيام اللي فاتت 182\n• ضغطات الأزرار: 28 — أعلاها واتساب (9)\n• نسبة الضغط: 20.3 من كل 100 زائر\n• الفيديو: 9 واحد شغّل الفيديو اللي فوق المنيو النهارده\n• الأيقونة: 3 تثبيت جديد النهارده — المنيو اتفتح من الأيقونة 7 مرة\n• أعلى ساعة: 8 م - 9 م (21 زيارة)\n• أعلى وقت في الأسبوع: الخميس 8 م - 9 م — 71 زيارة\n✅ مفيش تنبيهات",
  "start": "2026-11-26",
  "end": "2026-12-28",
- "today": 137,
+ "today": 138,
  "daily": [
   {
    "day": "2026-11-26",
@@ -142,7 +142,7 @@
   },
   {
    "day": "2026-12-28",
-   "count": 137
+   "count": 138
   }
  ],
  "hourly_by_day": {
@@ -1002,7 +1002,7 @@
    21,
    13,
    20,
-   6
+   7
   ]
  },
  "events_daily": {
@@ -1561,7 +1561,608 @@
  },
  "presets": {
   "all": {
-   "visits": 5893,
+   "visits": 5894,
+   "clicks": 890,
+   "orders": 0,
+   "searches": 17,
+   "phone_pct": 98,
+   "events": [
+    {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 346
+    },
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 241
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 179
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 125
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 109
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 103
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 73
+    },
+    {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
+     "count": 57
+    },
+    {
+     "id": "app-install",
+     "label": "تثبيت الأيقونة",
+     "count": 41
+    },
+    {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
+     "count": 22
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 17
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 13
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 10
+    },
+    {
+     "id": "click-facebook",
+     "label": "فيسبوك",
+     "count": 9
+    },
+    {
+     "id": "click-tiktok",
+     "label": "تيك توك",
+     "count": 6
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 5709
+    },
+    {
+     "label": "جوجل",
+     "count": 197
+    },
+    {
+     "label": "App",
+     "count": 32
+    },
+    {
+     "label": "Bing",
+     "count": 23
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 5
+    },
+    {
+     "label": "Petal",
+     "count": 5
+    },
+    {
+     "label": "فيسبوك",
+     "count": 4
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 5900
+    },
+    {
+     "label": "أمريكا",
+     "count": 48
+    },
+    {
+     "label": "Saudi Arabia",
+     "count": 12
+    },
+    {
+     "label": "France",
+     "count": 2
+    },
+    {
+     "label": "United Kingdom",
+     "count": 2
+    },
+    {
+     "label": "Iraq",
+     "count": 2
+    },
+    {
+     "label": "إيطاليا",
+     "count": 2
+    },
+    {
+     "label": "Netherlands",
+     "count": 2
+    },
+    {
+     "label": "United Arab Emirates",
+     "count": 1
+    },
+    {
+     "label": "Kuwait",
+     "count": 1
+    },
+    {
+     "label": "Libya",
+     "count": 1
+    },
+    {
+     "label": "Poland",
+     "count": 1
+    },
+    {
+     "label": "Sweden",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 4371
+    },
+    {
+     "label": "iOS",
+     "count": 1440
+    },
+    {
+     "label": "Windows",
+     "count": 134
+    },
+    {
+     "label": "Linux",
+     "count": 24
+    },
+    {
+     "label": "macOS",
+     "count": 6
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 4506
+    },
+    {
+     "label": "Safari",
+     "count": 1442
+    },
+    {
+     "label": "Firefox",
+     "count": 23
+    },
+    {
+     "label": "",
+     "count": 4
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 5797
+    },
+    {
+     "label": "تابلت",
+     "count": 34
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 143
+    },
+    {
+     "label": "كمبيوتر HD",
+     "count": 1
+    }
+   ],
+   "search_terms": [
+    {
+     "term": "تشيكن",
+     "count": 4
+    },
+    {
+     "term": "بيتزا",
+     "count": 4
+    },
+    {
+     "term": "كريب",
+     "count": 3
+    },
+    {
+     "term": "تشيكن رانش",
+     "count": 3
+    },
+    {
+     "term": "تش",
+     "count": 3
+    }
+   ],
+   "search_none": []
+  },
+  "today": {
+   "visits": 172,
+   "clicks": 28,
+   "orders": 0,
+   "searches": 0,
+   "phone_pct": 98,
+   "events": [
+    {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 9
+    },
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 9
+    },
+    {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
+     "count": 7
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 6
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 5
+    },
+    {
+     "id": "app-install",
+     "label": "تثبيت الأيقونة",
+     "count": 3
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 2
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 2
+    },
+    {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
+     "count": 2
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 1
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 158
+    },
+    {
+     "label": "جوجل",
+     "count": 10
+    },
+    {
+     "label": "App",
+     "count": 4
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 171
+    },
+    {
+     "label": "Saudi Arabia",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 134
+    },
+    {
+     "label": "iOS",
+     "count": 37
+    },
+    {
+     "label": "macOS",
+     "count": 1
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 133
+    },
+    {
+     "label": "Safari",
+     "count": 37
+    },
+    {
+     "label": "",
+     "count": 1
+    },
+    {
+     "label": "Firefox",
+     "count": 1
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 168
+    },
+    {
+     "label": "تابلت",
+     "count": 4
+    }
+   ],
+   "search_terms": [],
+   "search_none": []
+  },
+  "7d": {
+   "visits": 1661,
+   "clicks": 240,
+   "orders": 0,
+   "searches": 4,
+   "phone_pct": 98,
+   "events": [
+    {
+     "id": "video-play",
+     "label": "تشغيل الفيديو",
+     "count": 113
+    },
+    {
+     "id": "click-whatsapp",
+     "label": "واتساب",
+     "count": 74
+    },
+    {
+     "id": "click-website",
+     "label": "الموقع",
+     "count": 56
+    },
+    {
+     "id": "click-hotline",
+     "label": "الخط الساخن",
+     "count": 29
+    },
+    {
+     "id": "click-location",
+     "label": "لوكيشن الفرع",
+     "count": 27
+    },
+    {
+     "id": "app-open",
+     "label": "فتح المنيو من الأيقونة",
+     "count": 24
+    },
+    {
+     "id": "click-reviews",
+     "label": "التقييمات",
+     "count": 21
+    },
+    {
+     "id": "app-install",
+     "label": "تثبيت الأيقونة",
+     "count": 19
+    },
+    {
+     "id": "click-branch-map",
+     "label": "خريطة الفروع",
+     "count": 15
+    },
+    {
+     "id": "click-credit-whatsapp",
+     "label": "واتساب (كارت المنيو)",
+     "count": 8
+    },
+    {
+     "id": "click-hours",
+     "label": "مواعيد العمل",
+     "count": 5
+    },
+    {
+     "id": "click-credit-call",
+     "label": "اتصال (كارت المنيو)",
+     "count": 4
+    },
+    {
+     "id": "search-used",
+     "label": "البحث في المنيو",
+     "count": 4
+    },
+    {
+     "id": "click-tiktok",
+     "label": "تيك توك",
+     "count": 1
+    }
+   ],
+   "refs": [
+    {
+     "label": "مباشر / غير معروف",
+     "count": 1575
+    },
+    {
+     "label": "جوجل",
+     "count": 81
+    },
+    {
+     "label": "App",
+     "count": 10
+    },
+    {
+     "label": "Bing",
+     "count": 9
+    },
+    {
+     "label": "بحث هواوي",
+     "count": 1
+    },
+    {
+     "label": "فيسبوك",
+     "count": 1
+    }
+   ],
+   "countries": [
+    {
+     "label": "مصر",
+     "count": 1651
+    },
+    {
+     "label": "أمريكا",
+     "count": 16
+    },
+    {
+     "label": "France",
+     "count": 2
+    },
+    {
+     "label": "Iraq",
+     "count": 2
+    },
+    {
+     "label": "Netherlands",
+     "count": 2
+    },
+    {
+     "label": "United Arab Emirates",
+     "count": 1
+    },
+    {
+     "label": "United Kingdom",
+     "count": 1
+    },
+    {
+     "label": "Kuwait",
+     "count": 1
+    },
+    {
+     "label": "Saudi Arabia",
+     "count": 1
+    }
+   ],
+   "systems": [
+    {
+     "label": "Android",
+     "count": 1254
+    },
+    {
+     "label": "iOS",
+     "count": 385
+    },
+    {
+     "label": "Windows",
+     "count": 34
+    },
+    {
+     "label": "Linux",
+     "count": 2
+    },
+    {
+     "label": "macOS",
+     "count": 2
+    }
+   ],
+   "browsers": [
+    {
+     "label": "Chrome",
+     "count": 1283
+    },
+    {
+     "label": "Safari",
+     "count": 384
+    },
+    {
+     "label": "Firefox",
+     "count": 7
+    },
+    {
+     "label": "",
+     "count": 3
+    }
+   ],
+   "sizes": [
+    {
+     "label": "موبايل",
+     "count": 1634
+    },
+    {
+     "label": "تابلت",
+     "count": 10
+    },
+    {
+     "label": "كمبيوتر",
+     "count": 32
+    },
+    {
+     "label": "كمبيوتر HD",
+     "count": 1
+    }
+   ],
+   "search_terms": [
+    {
+     "term": "تشيكن",
+     "count": 1
+    },
+    {
+     "term": "بيتزا",
+     "count": 1
+    },
+    {
+     "term": "تشيكن رانش",
+     "count": 1
+    },
+    {
+     "term": "تش",
+     "count": 1
+    }
+   ],
+   "search_none": []
+  },
+  "30d": {
+   "visits": 5891,
    "clicks": 890,
    "orders": 0,
    "searches": 17,
@@ -1650,607 +2251,6 @@
     },
     {
      "label": "جوجل",
-     "count": 197
-    },
-    {
-     "label": "App",
-     "count": 32
-    },
-    {
-     "label": "Bing",
-     "count": 23
-    },
-    {
-     "label": "بحث هواوي",
-     "count": 5
-    },
-    {
-     "label": "Petal",
-     "count": 5
-    },
-    {
-     "label": "فيسبوك",
-     "count": 4
-    }
-   ],
-   "countries": [
-    {
-     "label": "مصر",
-     "count": 5899
-    },
-    {
-     "label": "أمريكا",
-     "count": 48
-    },
-    {
-     "label": "Saudi Arabia",
-     "count": 12
-    },
-    {
-     "label": "France",
-     "count": 2
-    },
-    {
-     "label": "United Kingdom",
-     "count": 2
-    },
-    {
-     "label": "Iraq",
-     "count": 2
-    },
-    {
-     "label": "إيطاليا",
-     "count": 2
-    },
-    {
-     "label": "Netherlands",
-     "count": 2
-    },
-    {
-     "label": "United Arab Emirates",
-     "count": 1
-    },
-    {
-     "label": "Kuwait",
-     "count": 1
-    },
-    {
-     "label": "Libya",
-     "count": 1
-    },
-    {
-     "label": "Poland",
-     "count": 1
-    },
-    {
-     "label": "Sweden",
-     "count": 1
-    }
-   ],
-   "systems": [
-    {
-     "label": "Android",
-     "count": 4371
-    },
-    {
-     "label": "iOS",
-     "count": 1439
-    },
-    {
-     "label": "Windows",
-     "count": 134
-    },
-    {
-     "label": "Linux",
-     "count": 24
-    },
-    {
-     "label": "macOS",
-     "count": 6
-    }
-   ],
-   "browsers": [
-    {
-     "label": "Chrome",
-     "count": 4506
-    },
-    {
-     "label": "Safari",
-     "count": 1441
-    },
-    {
-     "label": "Firefox",
-     "count": 23
-    },
-    {
-     "label": "",
-     "count": 4
-    }
-   ],
-   "sizes": [
-    {
-     "label": "موبايل",
-     "count": 5796
-    },
-    {
-     "label": "تابلت",
-     "count": 34
-    },
-    {
-     "label": "كمبيوتر",
-     "count": 143
-    },
-    {
-     "label": "كمبيوتر HD",
-     "count": 1
-    }
-   ],
-   "search_terms": [
-    {
-     "term": "تشيكن",
-     "count": 4
-    },
-    {
-     "term": "بيتزا",
-     "count": 4
-    },
-    {
-     "term": "كريب",
-     "count": 3
-    },
-    {
-     "term": "تشيكن رانش",
-     "count": 3
-    },
-    {
-     "term": "تش",
-     "count": 3
-    }
-   ],
-   "search_none": []
-  },
-  "today": {
-   "visits": 171,
-   "clicks": 28,
-   "orders": 0,
-   "searches": 0,
-   "phone_pct": 98,
-   "events": [
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 9
-    },
-    {
-     "id": "click-whatsapp",
-     "label": "واتساب",
-     "count": 9
-    },
-    {
-     "id": "app-open",
-     "label": "فتح المنيو من الأيقونة",
-     "count": 7
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 6
-    },
-    {
-     "id": "click-location",
-     "label": "لوكيشن الفرع",
-     "count": 5
-    },
-    {
-     "id": "app-install",
-     "label": "تثبيت الأيقونة",
-     "count": 3
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 2
-    },
-    {
-     "id": "click-branch-map",
-     "label": "خريطة الفروع",
-     "count": 2
-    },
-    {
-     "id": "click-credit-whatsapp",
-     "label": "واتساب (كارت المنيو)",
-     "count": 2
-    },
-    {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 1
-    },
-    {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 1
-    }
-   ],
-   "refs": [
-    {
-     "label": "مباشر / غير معروف",
-     "count": 157
-    },
-    {
-     "label": "جوجل",
-     "count": 10
-    },
-    {
-     "label": "App",
-     "count": 4
-    }
-   ],
-   "countries": [
-    {
-     "label": "مصر",
-     "count": 170
-    },
-    {
-     "label": "Saudi Arabia",
-     "count": 1
-    }
-   ],
-   "systems": [
-    {
-     "label": "Android",
-     "count": 134
-    },
-    {
-     "label": "iOS",
-     "count": 36
-    },
-    {
-     "label": "macOS",
-     "count": 1
-    }
-   ],
-   "browsers": [
-    {
-     "label": "Chrome",
-     "count": 133
-    },
-    {
-     "label": "Safari",
-     "count": 36
-    },
-    {
-     "label": "",
-     "count": 1
-    },
-    {
-     "label": "Firefox",
-     "count": 1
-    }
-   ],
-   "sizes": [
-    {
-     "label": "موبايل",
-     "count": 167
-    },
-    {
-     "label": "تابلت",
-     "count": 4
-    }
-   ],
-   "search_terms": [],
-   "search_none": []
-  },
-  "7d": {
-   "visits": 1658,
-   "clicks": 240,
-   "orders": 0,
-   "searches": 4,
-   "phone_pct": 98,
-   "events": [
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 113
-    },
-    {
-     "id": "click-whatsapp",
-     "label": "واتساب",
-     "count": 74
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 56
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 29
-    },
-    {
-     "id": "click-location",
-     "label": "لوكيشن الفرع",
-     "count": 27
-    },
-    {
-     "id": "app-open",
-     "label": "فتح المنيو من الأيقونة",
-     "count": 24
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
-     "count": 21
-    },
-    {
-     "id": "app-install",
-     "label": "تثبيت الأيقونة",
-     "count": 19
-    },
-    {
-     "id": "click-branch-map",
-     "label": "خريطة الفروع",
-     "count": 15
-    },
-    {
-     "id": "click-credit-whatsapp",
-     "label": "واتساب (كارت المنيو)",
-     "count": 8
-    },
-    {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 5
-    },
-    {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 4
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 4
-    },
-    {
-     "id": "click-tiktok",
-     "label": "تيك توك",
-     "count": 1
-    }
-   ],
-   "refs": [
-    {
-     "label": "مباشر / غير معروف",
-     "count": 1572
-    },
-    {
-     "label": "جوجل",
-     "count": 81
-    },
-    {
-     "label": "App",
-     "count": 10
-    },
-    {
-     "label": "Bing",
-     "count": 9
-    },
-    {
-     "label": "بحث هواوي",
-     "count": 1
-    },
-    {
-     "label": "فيسبوك",
-     "count": 1
-    }
-   ],
-   "countries": [
-    {
-     "label": "مصر",
-     "count": 1648
-    },
-    {
-     "label": "أمريكا",
-     "count": 16
-    },
-    {
-     "label": "France",
-     "count": 2
-    },
-    {
-     "label": "Iraq",
-     "count": 2
-    },
-    {
-     "label": "Netherlands",
-     "count": 2
-    },
-    {
-     "label": "United Arab Emirates",
-     "count": 1
-    },
-    {
-     "label": "United Kingdom",
-     "count": 1
-    },
-    {
-     "label": "Kuwait",
-     "count": 1
-    },
-    {
-     "label": "Saudi Arabia",
-     "count": 1
-    }
-   ],
-   "systems": [
-    {
-     "label": "Android",
-     "count": 1252
-    },
-    {
-     "label": "iOS",
-     "count": 384
-    },
-    {
-     "label": "Windows",
-     "count": 34
-    },
-    {
-     "label": "Linux",
-     "count": 2
-    },
-    {
-     "label": "macOS",
-     "count": 2
-    }
-   ],
-   "browsers": [
-    {
-     "label": "Chrome",
-     "count": 1281
-    },
-    {
-     "label": "Safari",
-     "count": 383
-    },
-    {
-     "label": "Firefox",
-     "count": 7
-    },
-    {
-     "label": "",
-     "count": 3
-    }
-   ],
-   "sizes": [
-    {
-     "label": "موبايل",
-     "count": 1631
-    },
-    {
-     "label": "تابلت",
-     "count": 10
-    },
-    {
-     "label": "كمبيوتر",
-     "count": 32
-    },
-    {
-     "label": "كمبيوتر HD",
-     "count": 1
-    }
-   ],
-   "search_terms": [
-    {
-     "term": "تشيكن",
-     "count": 1
-    },
-    {
-     "term": "بيتزا",
-     "count": 1
-    },
-    {
-     "term": "تشيكن رانش",
-     "count": 1
-    },
-    {
-     "term": "تش",
-     "count": 1
-    }
-   ],
-   "search_none": []
-  },
-  "30d": {
-   "visits": 5888,
-   "clicks": 890,
-   "orders": 0,
-   "searches": 17,
-   "phone_pct": 98,
-   "events": [
-    {
-     "id": "video-play",
-     "label": "تشغيل الفيديو",
-     "count": 346
-    },
-    {
-     "id": "click-whatsapp",
-     "label": "واتساب",
-     "count": 241
-    },
-    {
-     "id": "click-website",
-     "label": "الموقع",
-     "count": 179
-    },
-    {
-     "id": "click-location",
-     "label": "لوكيشن الفرع",
-     "count": 125
-    },
-    {
-     "id": "click-hotline",
-     "label": "الخط الساخن",
-     "count": 109
-    },
-    {
-     "id": "click-reviews",
-     "label": "التقييمات",
-     "count": 103
-    },
-    {
-     "id": "click-branch-map",
-     "label": "خريطة الفروع",
-     "count": 73
-    },
-    {
-     "id": "app-open",
-     "label": "فتح المنيو من الأيقونة",
-     "count": 57
-    },
-    {
-     "id": "app-install",
-     "label": "تثبيت الأيقونة",
-     "count": 41
-    },
-    {
-     "id": "click-credit-whatsapp",
-     "label": "واتساب (كارت المنيو)",
-     "count": 22
-    },
-    {
-     "id": "search-used",
-     "label": "البحث في المنيو",
-     "count": 17
-    },
-    {
-     "id": "click-hours",
-     "label": "مواعيد العمل",
-     "count": 13
-    },
-    {
-     "id": "click-credit-call",
-     "label": "اتصال (كارت المنيو)",
-     "count": 10
-    },
-    {
-     "id": "click-facebook",
-     "label": "فيسبوك",
-     "count": 9
-    },
-    {
-     "id": "click-tiktok",
-     "label": "تيك توك",
-     "count": 6
-    }
-   ],
-   "refs": [
-    {
-     "label": "مباشر / غير معروف",
-     "count": 5705
-    },
-    {
-     "label": "جوجل",
      "count": 196
     },
     {
@@ -2277,7 +2277,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5897
+     "count": 5900
     },
     {
      "label": "أمريكا",
@@ -2331,11 +2331,11 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4371
+     "count": 4373
     },
     {
      "label": "iOS",
-     "count": 1438
+     "count": 1439
     },
     {
      "label": "Windows",
@@ -2353,11 +2353,11 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4502
+     "count": 4504
     },
     {
      "label": "Safari",
-     "count": 1440
+     "count": 1441
     },
     {
      "label": "Firefox",
@@ -2371,7 +2371,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5795
+     "count": 5798
     },
     {
      "label": "تابلت",
