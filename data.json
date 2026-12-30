@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 14:04",
- "generated_ts": 1798632253,
+ "generated_at": "2026-12-30 14:09",
+ "generated_ts": 1798632555,
  "insights": [
   "الخميس 8 م - 9 م — 71 زيارة",
   "الجمعة 5 م - 6 م — 66 زيارة",
@@ -2392,7 +2392,7 @@
    "systems": [
     {
      "label": "Android",
-     "count": 4468
+     "count": 4469
     },
     {
      "label": "iOS",
@@ -2414,7 +2414,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4599
+     "count": 4600
     },
     {
      "label": "Safari",
@@ -2432,7 +2432,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5922
+     "count": 5923
     },
     {
      "label": "تابلت",
