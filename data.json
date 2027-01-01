@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 17:52",
- "generated_ts": 1798818769,
+ "generated_at": "2027-01-01 17:57",
+ "generated_ts": 1798819037,
  "insights": [
   "الخميس 10 م - 11 م — 88 زيارة",
   "الخميس 8 م - 9 م — 86 زيارة",
@@ -2304,7 +2304,7 @@
    "clicks": 936,
    "orders": 0,
    "searches": 19,
-   "phone_pct": 98,
+   "phone_pct": 99,
    "events": [
     {
      "id": "video-play",
@@ -2415,7 +2415,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5890
+     "count": 5891
     },
     {
      "label": "أمريكا",
@@ -2477,7 +2477,7 @@
     },
     {
      "label": "iOS",
-     "count": 1439
+     "count": 1440
     },
     {
      "label": "Windows",
@@ -2499,7 +2499,7 @@
     },
     {
      "label": "Safari",
-     "count": 1440
+     "count": 1441
     },
     {
      "label": "Firefox",
@@ -2513,7 +2513,7 @@
    "sizes": [
     {
      "label": "موبايل",
-     "count": 5785
+     "count": 5786
     },
     {
      "label": "تابلت",
