@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02 00:34",
- "generated_ts": 1798842877,
+ "generated_at": "2027-01-02 00:39",
+ "generated_ts": 1798843164,
  "insights": [
   "الخميس 10 م - 11 م — 88 زيارة",
   "الخميس 8 م - 9 م — 86 زيارة",
@@ -2070,7 +2070,7 @@
    "search_none": []
   },
   "7d": {
-   "visits": 1092,
+   "visits": 1093,
    "clicks": 156,
    "orders": 0,
    "searches": 5,
@@ -2155,7 +2155,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 1051
+     "count": 1052
     },
     {
      "label": "جوجل",
@@ -2173,7 +2173,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 1087
+     "count": 1088
     },
     {
      "label": "Netherlands",
@@ -2211,7 +2211,7 @@
     },
     {
      "label": "Windows",
-     "count": 30
+     "count": 31
     },
     {
      "label": "Linux",
@@ -2225,7 +2225,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 828
+     "count": 829
     },
     {
      "label": "Safari",
@@ -2251,7 +2251,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 31
+     "count": 32
     },
     {
      "label": "كمبيوتر HD",
@@ -2279,7 +2279,7 @@
    "search_none": []
   },
   "30d": {
-   "visits": 5688,
+   "visits": 5689,
    "clicks": 888,
    "orders": 0,
    "searches": 15,
@@ -2364,7 +2364,7 @@
    "refs": [
     {
      "label": "مباشر / غير معروف",
-     "count": 5506
+     "count": 5507
     },
     {
      "label": "جوجل",
@@ -2394,7 +2394,7 @@
    "countries": [
     {
      "label": "مصر",
-     "count": 5697
+     "count": 5698
     },
     {
      "label": "أمريكا",
@@ -2460,7 +2460,7 @@
     },
     {
      "label": "Windows",
-     "count": 131
+     "count": 132
     },
     {
      "label": "Linux",
@@ -2474,7 +2474,7 @@
    "browsers": [
     {
      "label": "Chrome",
-     "count": 4337
+     "count": 4338
     },
     {
      "label": "Safari",
@@ -2500,7 +2500,7 @@
     },
     {
      "label": "كمبيوتر",
-     "count": 140
+     "count": 141
     },
     {
      "label": "كمبيوتر HD",
